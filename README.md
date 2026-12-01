@@ -564,11 +564,12 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-generative-personalization-with-textual-and-non-textual-data"></a>
 
-- Yin, Mingzhang, Ruijiang Gao, and Ziwei Cong. "Personalizing Language Models for Generative Targeting." SSRN 5329729 (2025-06). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329729)
+- Yin, Mingzhang, Ruijiang Gao, and Ziwei Cong. "Generative Personalization with Textual and Non-textual Data." SSRN 5329729 (2025-06). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329729)
 
+<a id="paper-from-what-works-to-why-it-works-knowledge-guided-fine-tuning-for-content-generation"></a>
 <a id="paper-why-it-works-can-llm-hypotheses-improve-ai-generated-marketing-content"></a>
 
-- Wang, Tong, K. Sudhir, and Hengguang Zhou. "Why it Works: Can LLM Hypotheses Improve AI Generated Marketing Content?" SSRN 5437276 (2025-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5437276)
+- Wang, Tong, K. Sudhir, and Hengguang Zhou. "From What Works to Why It Works: Knowledge-Guided Fine-Tuning for Content Generation." SSRN 5437276 (2025-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5437276)
 
 <a id="paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce"></a>
 

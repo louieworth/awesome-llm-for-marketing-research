@@ -155,11 +155,37 @@ def doi_of(c):
 
 
 def fill_abstracts(cands, cfg):
-    """Fill missing journal abstracts from OpenAlex, then Semantic Scholar (Crossref lacks them for some publishers)."""
+    """Fill missing journal abstracts (Crossref lacks them for some publishers)."""
     wanted = [n.lower() for n in cfg["crossref"]["abstract_fill_journals"]]
     todo = [c for c in cands if c["source"] == "journal" and not c["abstract"]
             and any(w in c["venue"].lower() for w in wanted)]
-    by_doi = {doi_of(c): c for c in todo}
+    doi_fill(todo)
+    return len(todo), sum(bool(c["abstract"]) for c in todo)
+
+
+def fill_ssrn_abstracts(cands):
+    """Fill missing SSRN abstracts: by DOI, then from another version of the same work.
+
+    Crossref has abstracts for nearly all recent SSRN papers but only for a minority of
+    2023-2025 ones, and a paper screened on its title alone is easily misjudged.
+    """
+    todo = [c for c in cands if c["source"] == "ssrn" and not c.get("abstract") and any(
+        i.startswith("doi:") for i in c["ids"])]
+    doi_fill(todo)
+    for c in todo:
+        if not c["abstract"] and not other_version_fill(c):
+            break
+    return len(todo), sum(bool(c["abstract"]) for c in todo)
+
+
+def _openalex_abstract(w):
+    words = sorted((p, t) for t, ps in (w.get("abstract_inverted_index") or {}).items() for p in ps)
+    return " ".join(t for _, t in words)
+
+
+def doi_fill(todo):
+    """Abstracts by DOI from OpenAlex (50 per request), then Semantic Scholar."""
+    by_doi = {doi_of(c).lower(): c for c in todo}
     dois = list(by_doi)
     for k in range(0, len(dois), 50):
         batch = dois[k:k + 50]
@@ -171,9 +197,8 @@ def fill_abstracts(cands, cfg):
             break
         for w in data["results"]:
             c = by_doi.get((w.get("doi") or "").lower().removeprefix("https://doi.org/"))
-            if c and w.get("abstract_inverted_index"):
-                words = sorted((p, t) for t, ps in w["abstract_inverted_index"].items() for p in ps)
-                c["abstract"] = " ".join(t for _, t in words)
+            if c and not c["abstract"] and _openalex_abstract(w):
+                c["abstract"], c["abstract_source"] = _openalex_abstract(w), "openalex"
         time.sleep(1.5)
     rest = [c for c in todo if not c["abstract"]]
     if rest:
@@ -181,7 +206,37 @@ def fill_abstracts(cands, cfg):
             s2_fill(rest)
         except Exception as e:
             print(f"semantic scholar abstract fill stopped: {e}", file=sys.stderr)
-    return len(todo), sum(bool(c["abstract"]) for c in todo)
+
+
+def _surnames(names):
+    return {normalize_title(n).split()[-1] for n in names if normalize_title(n)}
+
+
+def other_version_fill(c):
+    """Abstract of another version of the same work (journal article, other preprint) found by
+    an OpenAlex title search. Needs the same normalized title and a shared author surname.
+
+    Returns False when the search itself failed (after http_get's retries), so the caller stops."""
+    try:
+        data = http_json("https://api.openalex.org/works", {
+            "search": c["title"], "per-page": 10,
+            "select": "id,doi,title,abstract_inverted_index,authorships"})
+    except Exception as e:
+        print(f"openalex version search stopped: {e}", file=sys.stderr)
+        return False
+    finally:
+        time.sleep(1)
+    want, mine = normalize_title(c["title"]), _surnames(c.get("authors", []))
+    for w in data.get("results", []):
+        if normalize_title(w.get("title") or "") != want or not _openalex_abstract(w):
+            continue
+        theirs = _surnames(a.get("author", {}).get("display_name", "") for a in w.get("authorships", []))
+        if mine and not mine & theirs:
+            continue
+        c["abstract"] = _openalex_abstract(w)
+        c["abstract_source"] = f"other version: {w.get('doi') or w['id']}"
+        break
+    return True
 
 
 def s2_fill(cands):
@@ -206,7 +261,7 @@ def s2_fill(cands):
             if not r:
                 continue
             if not c["abstract"] and r.get("abstract"):
-                c["abstract"] = r["abstract"]
+                c["abstract"], c["abstract_source"] = r["abstract"], "semantic_scholar"
             if c.get("citations") is None:
                 c["citations"] = r.get("citationCount")
         time.sleep(2)
@@ -363,6 +418,7 @@ def main():
             seen |= set(c["ids"])
             carried += 1
     stats["carried_over"] = carried
+    stats["ssrn_abstracts_missing"], stats["ssrn_abstracts_filled"] = fill_ssrn_abstracts(fresh)
 
     for c in fresh:
         c["prefilter_score"] = score(c, cfg, llm_re)

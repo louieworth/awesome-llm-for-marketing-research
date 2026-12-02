@@ -4,7 +4,7 @@
 
 ```
 每周 routine：/scan-papers
-  fetch_candidates.py ── arXiv API + Crossref（SSRN 前缀 10.2139 + 营销期刊 ISSN），期刊缺摘要时用 OpenAlex、Semantic Scholar 补
+  fetch_candidates.py ── arXiv API + Crossref（SSRN 前缀 10.2139 + 营销期刊 ISSN），期刊和 SSRN 缺摘要时按 DOI 用 OpenAlex、Semantic Scholar 补；SSRN 仍缺的再用 OpenAlex 按标题找同一工作的其他版本
      │                   去重：README、docs、以往扫描记录（main 和所有 origin/scan/* 分支）
      ▼
   paper-screener ×N    并行，判断收录 / 待定 / 排除，附中文理由

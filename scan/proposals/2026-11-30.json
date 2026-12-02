@@ -1,0 +1,653 @@
+{
+ "scan_date": "2026-11-30",
+ "window": [
+  "2026-11-21",
+  "2026-11-30"
+ ],
+ "stats": {
+  "mode": "weekly",
+  "fetched_arxiv": 145,
+  "fetched_ssrn": 1126,
+  "fetched_journals": 63,
+  "abstracts_missing": 7,
+  "abstracts_filled": 0,
+  "keyword_match": 86,
+  "already_in_collection": 0,
+  "already_screened": 63,
+  "new": 23,
+  "to_screen": 23,
+  "over_cap": 0
+ },
+ "items": [
+  {
+   "cid": "C001",
+   "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+   "ids": [
+    "arxiv:2611.35882"
+   ],
+   "norm_title": "beyond persona prompting latent conditioned language models as psychometrically valid synthetic respondents",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.35882",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue or at least 100 citations (50 a year); this is unpublished with 0 citations. Trains LLMs to act as synthetic survey respondents and tests whether they reproduce human factor structure and nomological links. No marketing setting, so it is track B.",
+   "track": "human_simulation",
+   "llm_use": "Latent-conditioned (soft prefix + adapters) open LLMs act as synthetic Big Five respondents",
+   "human_data": "Human Big Five factor scores and item responses (IPIP, BFI-2), plus grit, self-esteem, leadership and procrastination literature correlates",
+   "evidence": "full-text",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded",
+   "section": "1.3",
+   "dataset_section": null,
+   "classification": "Proposes a new latent-conditioned training method (soft prefix plus low-rank adapters, logit-based Likert readout, covariance-sampled synthetic population) and validates it psychometrically, so 1.3 rather than 1.2, similar to the existing entry 'From Values to Opinions' (value-injected LLMs).",
+   "confidence": "medium",
+   "verified": true,
+   "published": false,
+   "verification": "Title, author order and first posting date (2026-11-26) checked against the lookup and arXiv abstract page; affiliations and 27-page length read from the PDF first page; no Crossref match or journal_ref.",
+   "issues": [],
+   "meta": {
+    "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+    "authors": [
+     {
+      "given": "Nicola",
+      "family": "Milano"
+     },
+     {
+      "given": "Davide",
+      "family": "Marocco"
+     }
+    ],
+    "venue": "arXiv:2611.35882",
+    "date": "2026-11",
+    "url": "https://arxiv.org/abs/2611.35882"
+   },
+   "dataset": null,
+   "affiliations": [
+    {
+     "author": "Nicola Milano",
+     "affiliation": "Natural and Artificial Cognition Laboratory, Department of Humanities, University of Naples Federico II"
+    },
+    {
+     "author": "Davide Marocco",
+     "affiliation": "Natural and Artificial Cognition Laboratory, Department of Humanities, University of Naples Federico II"
+    }
+   ],
+   "business_school": false,
+   "pages": 27
+  },
+  {
+   "cid": "C002",
+   "title": "MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation",
+   "ids": [
+    "arxiv:2611.36894"
+   ],
+   "norm_title": "mas4be an llm driven multi agent sandbox for b2b ecosystem simulation",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36894",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Only 9 pages in the arXiv PDF, references and appendices included; arXiv papers need at least 20. LLM customer agents simulate merchants' purchase and conversion dynamics for sales-resource allocation, validated against real conversion trajectories and an A/B test. Fits consumer or customer simulation in a commercial setting.",
+   "track": "consumer_simulation",
+   "llm_use": "LLM-driven stateful customer and sales agents simulate B2B merchant purchase behavior",
+   "human_data": "Real B2B sales operational logs and a randomized online A/B test",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded",
+   "section": "1.1",
+   "dataset_section": null,
+   "classification": "Deployed LLM customer-agent sandbox for B2B sales allocation validated by offline reproduction and an online A/B test is a use-case demonstration like 'Customer Digital Twins in the Field', so 1.1 rather than 1.3 or category 3.",
+   "confidence": "medium",
+   "verified": true,
+   "published": false,
+   "verification": "Title, author order and first posting date (2026-11-27) checked against the lookup and arXiv page; affiliations read from the PDF first page (9 pages); arXiv comment says KDD 2027 ADS Track but no proceedings record exists.",
+   "issues": [
+    "Only 9 pages, below the 20-page arXiv threshold in CONTRIBUTING.md",
+    "Zeyu Wang's Zhejiang University department is not stated, so business-school status is unknown (the other two authors are at Alibaba)",
+    "KDD 2027 ADS Track is only an arXiv comment; acceptance and publication not verified"
+   ],
+   "meta": {
+    "title": "MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation",
+    "authors": [
+     {
+      "given": "Zeyu",
+      "family": "Wang"
+     },
+     {
+      "given": "Yao",
+      "family": "Zhao"
+     },
+     {
+      "given": "Tengyue",
+      "family": "Ma"
+     }
+    ],
+    "venue": "arXiv:2611.36894",
+    "date": "2026-11",
+    "url": "https://arxiv.org/abs/2611.36894"
+   },
+   "dataset": null,
+   "affiliations": [
+    {
+     "author": "Zeyu Wang",
+     "affiliation": "Zhejiang University (department not stated)"
+    },
+    {
+     "author": "Yao Zhao",
+     "affiliation": "Alibaba Group"
+    },
+    {
+     "author": "Tengyue Ma",
+     "affiliation": "Alibaba Group"
+    }
+   ],
+   "business_school": null,
+   "pages": 9
+  },
+  {
+   "cid": "C003",
+   "title": "Building Conversational Digital Twins of Natural Ecosystems with Reactive Artificial Intelligence",
+   "ids": [
+    "arxiv:2611.36169"
+   ],
+   "norm_title": "building conversational digital twins of natural ecosystems with reactive artificial intelligence",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36169",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "Conversational digital twin of a natural ecosystem. It has no marketing setting and does not simulate people.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C004",
+   "title": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+   "ids": [
+    "arxiv:2611.36697"
+   ],
+   "norm_title": "measuring ai search visibility for aeo and geo what citation metrics from chatgpt google ai overviews and perplexity measure",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36697",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "Measurement theory for AI-search citation metrics (AEO/GEO). It treats the LLM answer engine as the market being measured, which is on the always-exclude list.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C005",
+   "title": "The Value of Personalization in Large Language Model Responses",
+   "ids": [
+    "arxiv:2611.37536"
+   ],
+   "norm_title": "the value of personalization in large language model responses",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37536",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Estimates user preferences to route among LLM responses. The LLM is the product being personalized, and no consumers are simulated.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C006",
+   "title": "The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning",
+   "ids": [
+    "arxiv:2611.37140"
+   ],
+   "norm_title": "the resolution blind spot how proxy metrics and llm as a judge mask forgetting and reject pareto superior models in low resource 7b fine tuning",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37140",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Technical audit of 7B fine-tuning and LLM-as-judge evaluation. It is general ML with no marketing setting.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C007",
+   "title": "EXPRESS: The Evolution of Empirical Scholarship in Operations Management",
+   "ids": [
+    "doi:10.1177/10591478261513978"
+   ],
+   "norm_title": "express the evolution of empirical scholarship in operations management",
+   "source": "journal",
+   "url": "https://doi.org/10.1177/10591478261513978",
+   "date": "2026-11-30",
+   "decision": "exclude",
+   "reason": "Bibliometric review of operations management journals that uses an LLM only as a classifier. No marketing setting and no simulation of people.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C008",
+   "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+   "ids": [
+    "arxiv:2611.35227"
+   ],
+   "norm_title": "please reach out evaluating llm referrals to professional support after mental health disclosures",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.35227",
+   "date": "2026-11-25",
+   "decision": "exclude",
+   "reason": "Evaluates how LLMs refer mental-health disclosures to professional support. It studies LLM behavior and does not simulate people.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C009",
+   "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+   "ids": [
+    "arxiv:2611.35190"
+   ],
+   "norm_title": "benign reinforcement learning can amplify latent backdoors",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.35190",
+   "date": "2026-11-25",
+   "decision": "exclude",
+   "reason": "LLM security paper on RL amplifying backdoors. Brand preference appears only as an example of an instilled bias.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C010",
+   "title": "Human-Like Generalization of Risk Preferences in LLMs",
+   "ids": [
+    "arxiv:2611.36627"
+   ],
+   "norm_title": "human like generalization of risk preferences in llms",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36627",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "Measures the risk preferences of 54 LLMs themselves and compares how they generalize with human patterns. The LLMs do not stand in for human respondents, and there is no marketing setting.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C011",
+   "title": "WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits",
+   "ids": [
+    "arxiv:2611.36398"
+   ],
+   "norm_title": "weightrec evolving sequential recommenders with llm guided weight edits",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36398",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "LLM-guided weight editing for sequential recommenders. It is recommender engineering on generic datasets, with no commercial data or marketing outcome.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C012",
+   "title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation",
+   "ids": [
+    "arxiv:2611.36031"
+   ],
+   "norm_title": "beyond post hoc rationales improving reasoning sft for llm based recommendation",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36031",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "Reasoning SFT for LLM-based generative recommendation, evaluated on a generic benchmark. It is recommender engineering without a marketing outcome.",
+   "track": "none",
+   "llm_use": "",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C013",
+   "title": "Experience-Driven Online Learning for Agentic Recommender Systems",
+   "ids": [
+    "arxiv:2611.36008"
+   ],
+   "norm_title": "experience driven online learning for agentic recommender systems",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36008",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "General agentic recommender-system engineering on benchmarks; no marketing outcome and no simulation of people compared with human data.",
+   "track": "none",
+   "llm_use": "LLM agents for recommendation and user simulation",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C014",
+   "title": "Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs",
+   "ids": [
+    "arxiv:2611.35594"
+   ],
+   "norm_title": "do llms speak the user s language a study of personalized language selection in multilingual llms",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.35594",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "NLP benchmark on multilingual response language; no marketing setting and no simulation of people.",
+   "track": "none",
+   "llm_use": "Personalized response-language selection",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C015",
+   "title": "From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search",
+   "ids": [
+    "arxiv:2611.35508"
+   ],
+   "norm_title": "from visual similarity to exact match joint mining of product and user interactions for vlm ranking in e commerce multimodal search",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.35508",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "Search-ranking engineering at an e-commerce platform; retrieval relevance and GMV, not a marketing research method.",
+   "track": "none",
+   "llm_use": "Multimodal LLM for attribute reasoning in e-commerce image search ranking",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C016",
+   "title": "HistXLS: Cross-Lingual Text Summarization of Historical Documents",
+   "ids": [
+    "arxiv:2611.37746"
+   ],
+   "norm_title": "histxls cross lingual text summarization of historical documents",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37746",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Historical document summarization; no marketing setting or people simulation.",
+   "track": "none",
+   "llm_use": "Summarization of medieval charters",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C017",
+   "title": "Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability",
+   "ids": [
+    "arxiv:2611.37472"
+   ],
+   "norm_title": "prompt geometry pullback fisher metrics for llm interpretability",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37472",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "General LLM interpretability method; the bank-chatbot data is only an artificial test bed.",
+   "track": "none",
+   "llm_use": "Prompt-distance metrics for interpretability",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C018",
+   "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+   "ids": [
+    "arxiv:2611.37216"
+   ],
+   "norm_title": "redundancy is not independence measuring and delaying opinion homogenization in multi agent llm systems",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37216",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Studies opinion homogenization in multi-agent LLM systems for safety; explicitly not about people and no human comparison.",
+   "track": "none",
+   "llm_use": "Persona-driven LLM agent groups debating topics",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C019",
+   "title": "Checkpoint-Aware Coordination of LLM Training Loads for Power Grid Flexibility",
+   "ids": [
+    "arxiv:2611.36850"
+   ],
+   "norm_title": "checkpoint aware coordination of llm training loads for power grid flexibility",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36850",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Power-grid optimization for LLM training loads; no marketing or people simulation.",
+   "track": "none",
+   "llm_use": "None (power grid scheduling)",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C020",
+   "title": "Using Language Models to Predict Group Experiment Results",
+   "ids": [
+    "arxiv:2611.36776"
+   ],
+   "norm_title": "using language models to predict group experiment results",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36776",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue or at least 100 citations (50 a year); this is unpublished with 0 citations. Compares LLM simulated participants with human responses to the same treatments in group and individual experiments, assessing whether treatment directions are recovered. Social-science simulation fitting track B.",
+   "track": "human_simulation",
+   "llm_use": "LLM silicon subjects simulate participants in foreign-policy survey experiments",
+   "human_data": "Kertzer et al. (2022) foreign-policy experiments with human participants",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded",
+   "section": "1.2",
+   "dataset_section": null,
+   "classification": "Compares silicon subjects with human participants on treatment directions and effect-size calibration in group experiments without a new method, similar to 'Large language models can predict the results of social science experiments' (though that sits in 1.1), so 1.2 as a group/causal validity study.",
+   "confidence": "medium",
+   "verified": true,
+   "published": false,
+   "verification": "Title, author order and first posting date (2026-11-27) checked against the lookup and arXiv page; affiliations and 60-page length read from the PDF first page; no marketing setting seen (foreign-policy experiments), so it fits only the digital-twin exception if influence criteria are met.",
+   "issues": [],
+   "meta": {
+    "title": "Using Language Models to Predict Group Experiment Results",
+    "authors": [
+     {
+      "given": "Yifei",
+      "family": "Zhu"
+     },
+     {
+      "given": "Jingtian",
+      "family": "Hu"
+     },
+     {
+      "given": "Yinzhi",
+      "family": "Lin"
+     },
+     {
+      "given": "Zhenhua",
+      "family": "Tu"
+     },
+     {
+      "given": "Xun",
+      "family": "Pang"
+     }
+    ],
+    "venue": "arXiv:2611.36776",
+    "date": "2026-11",
+    "url": "https://arxiv.org/abs/2611.36776"
+   },
+   "dataset": null,
+   "affiliations": [
+    {
+     "author": "Yifei Zhu",
+     "affiliation": "Department of Politics and Public Administration, The University of Hong Kong"
+    },
+    {
+     "author": "Jingtian Hu",
+     "affiliation": "Department of International Relations, School of Social Science, Tsinghua University"
+    },
+    {
+     "author": "Yinzhi Lin",
+     "affiliation": "School of Government, Peking University"
+    },
+    {
+     "author": "Zhenhua Tu",
+     "affiliation": "School of International Studies, Peking University"
+    },
+    {
+     "author": "Xun Pang",
+     "affiliation": "School of International Studies, Peking University"
+    }
+   ],
+   "business_school": false,
+   "pages": 60
+  },
+  {
+   "cid": "C021",
+   "title": "Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development",
+   "ids": [
+    "arxiv:2611.36449"
+   ],
+   "norm_title": "why johnny can t vibe the competence paradox of ai assisted software development",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.36449",
+   "date": "2026-11-26",
+   "decision": "exclude",
+   "reason": "Mixed-methods study of developers vibe coding; no marketing setting and no LLM simulation of people.",
+   "track": "none",
+   "llm_use": "None (study of developers using AI coding tools)",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C022",
+   "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+   "ids": [
+    "arxiv:2611.37390"
+   ],
+   "norm_title": "don t model the price model the investors price forecasting through agent role learning with on policy distillation",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37390",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Finance price forecasting from simulated investors using 13F data; no marketing setting and not a validity study of simulated people.",
+   "track": "none",
+   "llm_use": "LLM agents imitate investor archetypes to forecast asset prices",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  },
+  {
+   "cid": "C023",
+   "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
+   "ids": [
+    "arxiv:2611.37352"
+   ],
+   "norm_title": "towards human like interaction a structured psychological computation framework for persistent personality dynamic affect and experiential learning",
+   "source": "arxiv",
+   "url": "https://arxiv.org/abs/2611.37352",
+   "date": "2026-11-27",
+   "decision": "exclude",
+   "reason": "Agent architecture for persistent personality; no human data comparison and no marketing setting.",
+   "track": "none",
+   "llm_use": "Stateful personality and affect module for LLM agents",
+   "human_data": "",
+   "evidence": "abstract-only",
+   "citations": null,
+   "notable": false,
+   "notable_reason": "",
+   "status": "excluded"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-101-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-100-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-46-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-25-9865C6?style=for-the-badge)
 
@@ -239,10 +239,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-this-human-study-did-not-involve-human-subjects-validating-llm-simulations-as-behavioral-evidence"></a>
 
 - Hullman, Jessica, et al. "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence." arXiv:2602.15785 (2026-02). [[link]](https://arxiv.org/abs/2602.15785)
-
-<a id="paper-stochastic-parrots-or-singing-in-harmony-testing-five-leading-llms-for-their-ability-to-replicate-a-human-survey-with-synthetic-data"></a>
-
-- Miklian, Jason, Kristian Hoelscher, and John E. Katsos. "Stochastic Parrots or Singing in Harmony? Testing Five Leading LLMs for their Ability to Replicate a Human Survey with Synthetic Data." arXiv:2603.00059 (2026-02). [[link]](https://arxiv.org/abs/2603.00059)
 
 <a id="paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench"></a>
 

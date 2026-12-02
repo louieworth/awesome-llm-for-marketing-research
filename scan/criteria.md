@@ -62,7 +62,7 @@ LLMs simulate consumers or customers in a marketing setting, for example:
 - responses to advertising or prices;
 - market research surveys and customer interviews.
 
-Forms include digital twins, synthetic respondents, silicon samples and personas. Simulation methods, validity tests and limitation studies all count, with public or private data. A public human-response dataset counts only when the simulated outcomes are consumer or marketing outcomes, such as the pricing and product questions in Twin-2K-500.
+Forms include digital twins, synthetic respondents, silicon samples and personas. Persona generation counts here too: an LLM that builds customer or consumer personas from purchase histories, reviews, comments or survey data is track A even when the personas then feed a recommender or a segmentation. Simulation methods, validity tests and limitation studies all count, with public or private data. A public human-response dataset counts only when the simulated outcomes are consumer or marketing outcomes, such as the pricing and product questions in Twin-2K-500.
 
 ### C. `marketing_method`: marketing content generation and analysis, or model augmentation → categories 2 and 3
 

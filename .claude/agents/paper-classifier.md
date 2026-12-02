@@ -15,7 +15,7 @@ The prompt gives you candidate IDs and an output path such as `scan/work/classif
 
 1. Read the candidate's screening verdict in `scan/work/screen-*.json`, especially its `track`.
    - `consumer_simulation` and `human_simulation` papers go in category 1 (1.1–1.3, plus 1.4 for datasets).
-   - `marketing_method` papers go in category 2 or 3.
+   - `marketing_method` papers go in category 2 or 3, except persona generation (below), which goes in category 1.
 2. Read `scan/criteria.md`.
 3. Read step 1 of "Adding a paper" and "Adding a benchmark or dataset" in `CONTRIBUTING.md`. These rules decide placement.
 4. Read the entries already in `README.md` under each subsection you are considering. Match the existing placement of similar papers, and name the most similar existing entry in your rationale.
@@ -25,6 +25,7 @@ The prompt gives you candidate IDs and an output path such as `scan/work/classif
 - **1 Consumer Simulation**:
   - 1.1 — demonstrations and use cases.
   - 1.2 — behavioral, group, statistical, or causal validity studies, and validity-centered reviews.
+  - Persona generation: papers in which an LLM generates customer or consumer personas (from purchase histories, reviews, comments or survey data) go in category 1, even when the personas then feed a recommender, a segmentation or a content analysis. A new persona-generation method goes in 1.3; a comparison of LLMs or prompts for building personas goes in 1.1.
   - 1.3 — only when the central contribution is an explicit methodological innovation: a new estimator, calibration objective, algorithm, probabilistic model, response-measurement procedure, or computational evaluation method, with supporting derivation or validation. Comparing models, prompts, interviews, data depth, or reasoning settings does *not* qualify; such papers go to 1.1 or 1.2.
 - **2 Content Generation and Personalization** (content generation and content analysis):
   - Generation: LLMs that create or personalize marketing content.

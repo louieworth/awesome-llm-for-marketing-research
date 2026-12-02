@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-104-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-105-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-48-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-29-9865C6?style=for-the-badge)
 
@@ -349,6 +349,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-a-foundation-model-to-predict-and-capture-human-cognition"></a>
 
 - Binz, Marcel, et al. "A foundation model to predict and capture human cognition." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4)
+
+<a id="paper-you-are-what-you-bought-generating-customer-personas-for-e-commerce-applications"></a>
+
+- Shi, Yimin, et al. "You Are What You Bought: Generating Customer Personas for E-commerce Applications." Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval: 1810–1819 (2025-07). [[link]](https://doi.org/10.1145/3726302.3730118)
 
 <a id="paper-large-language-models-for-market-research-a-data-augmentation-approach"></a>
 

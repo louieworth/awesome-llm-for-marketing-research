@@ -308,7 +308,8 @@ def render_body(doc, over_cap):
         "",
         f"Window {doc['window'][0]} → {doc['window'][1]} · fetched {fetched} · keyword matches {st.get('keyword_match', 0)}"
         f" · already listed {st.get('already_in_collection', 0)} · already screened {st.get('already_screened', 0)}"
-        f" · screened by agents {st.get('to_screen', 0)} ({st.get('over_cap', 0)} over the cap, not screened)",
+        f" · carried over from earlier scans {st.get('carried_over', 0)}"
+        f" · screened by agents {st.get('to_screen', 0)} ({st.get('over_cap', 0)} over the cap, carried into the next scan)",
         "",
         f"**Proposed {len(inc)} · uncertain {len(unc)} · excluded {len(exc)}**",
         "",
@@ -328,7 +329,7 @@ def render_body(doc, over_cap):
         out += [f"- {i['cid']} [{i['title']}]({i['url']}) — {i['reason']}" for i in exc]
         out += ["", "</details>", ""]
     if over_cap:
-        out += [f"<details><summary>⏭️ Over the screening cap, not sent to agents ({len(over_cap)})</summary>", ""]
+        out += [f"<details><summary>⏭️ Over the screening cap, carried into the next scan ({len(over_cap)})</summary>", ""]
         out += [f"- [{c['title']}]({c['url']})" for c in over_cap]
         out += ["", "</details>", ""]
     return "\n".join(out)
@@ -387,6 +388,8 @@ def main():
     if missing:
         sys.exit(f"screening output missing for: {', '.join(missing)}")
     doc = {"scan_date": cand["scan_date"], "window": cand["window"], "stats": cand["stats"], "items": items}
+    if cand.get("over_cap"):  # not screened, so not history: fetch_candidates.py carries them into the next scan
+        doc["deferred"] = cand["over_cap"]
     PROPOSALS_DIR.mkdir(parents=True, exist_ok=True)
     path = PROPOSALS_DIR / f"{cand['scan_date']}.json"
     path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")

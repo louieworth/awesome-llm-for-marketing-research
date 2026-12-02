@@ -372,20 +372,24 @@ def main():
         stats["abstracts_missing"], stats["abstracts_filled"] = fill_abstracts(got, cfg)
         raw += got
 
-    # Literal LLM mention everywhere; a marketing/behavior term too outside marketing journals.
+    # Literal LLM mention everywhere; a marketing/behavior term too outside the business and marketing
+    # journals. Flagship multidisciplinary journals are treated like preprints: they need a domain term,
+    # and the topical gate in backfill runs.
     dom_res = [re.compile(r"\b" + re.escape(t) + r"\b", re.I) for t in cfg["domain_terms"]]
+    flagship = {html.unescape(n).lower() for n in cfg["crossref"].get("flagship_journals", [])}
+    field_journal = lambda c: c["source"] == "journal" and html.unescape(c["venue"]).lower() not in flagship
     filtered = []
     for c in raw:
         text = f"{c['title']} {c['abstract']}"
         if not llm_re.search(text):
             continue
-        if c["source"] != "journal" and not any(r.search(text) for r in dom_res):
+        if not field_journal(c) and not any(r.search(text) for r in dom_res):
             continue
         filtered.append(c)
     stats["keyword_match"] = len(filtered)
     if backfill:
         focus = {k: re.compile(v, re.I) for k, v in cfg["backfill"]["focus"].items()}
-        filtered = [c for c in filtered if c["source"] == "journal" or in_focus(c, focus)]
+        filtered = [c for c in filtered if field_journal(c) or in_focus(c, focus)]
         stats["focus_match"] = len(filtered)
 
     merged = merge_versions(filtered)

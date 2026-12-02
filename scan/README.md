@@ -1,35 +1,61 @@
-# 论文自动扫描
+# Automated paper scan
 
-每周自动扫描 arXiv、SSRN 和主要营销期刊，找出可能适合本列表的新论文，开一个审核 PR。你在 PR 里勾选，确认后才会写进 README。
+Every week the pipeline scans arXiv, SSRN and the main marketing and management journals for papers that may belong in this list, and opens a review pull request. A paper reaches the README only after the maintainer ticks it in that PR.
 
 ```
-每周 routine：/scan-papers
-  fetch_candidates.py ── arXiv API + Crossref（SSRN 前缀 10.2139 + 营销期刊 ISSN），期刊和 SSRN 缺摘要时按 DOI 用 OpenAlex、Semantic Scholar 补；SSRN 仍缺的再用 OpenAlex 按标题找同一工作的其他版本
-     │                   去重：README、docs、以往扫描记录（main 和所有 origin/scan/* 分支）
+Weekly routine: /scan-papers
+  fetch_candidates.py ── arXiv API, plus Crossref for SSRN (DOI prefix 10.2139) and 28 journals (by ISSN)
+     │                   missing abstracts: OpenAlex and Semantic Scholar by DOI, then OpenAlex search for
+     │                   another version of the same SSRN work
+     │                   keyword filter; dedup against the README, docs and every earlier scan
+     │                   (scan/proposals on main and on all origin/scan/* branches)
      ▼
-  paper-screener ×N    并行，判断收录 / 待定 / 排除，附中文理由
-  paper-classifier     分到 1.1–3.3，必要时加 +1.4/2.3/3.3
-  citation-verifier    对照 Crossref / arXiv / 落地页核验作者、标题、venue、日期
+  paper-screener ×N    in parallel: include / uncertain / exclude, track A, B or C, with a reason
+  paper-classifier     subsection 1.1–3.3, plus +1.4 / +2.3 / +3.3 for datasets
+  citation-verifier    authors, title, venue, date, link and author affiliations, checked against
+                       Crossref, arXiv and landing pages
+  page_count.py        page count of each arXiv preprint that passed
      ▼
-  build_proposals.py ── scan/proposals/<date>.json + PR 描述（勾选清单）
+  build_proposals.py ── applies the rules in scan/criteria.md (length, journal, tiers, track B bar),
+                        writes scan/proposals/<date>.json and the PR checklist
      ▼
-  PR「论文扫描 <date>」  ⏸ 你审核：勾选、改小节编号、加 apply 标签
+  PR "Paper scan <date>: N proposed"   ⏸ maintainer ticks papers, edits section numbers, adds the apply label
      ▼
-GitHub 触发 routine：/apply-approved
-  apply_proposals.py ── 按 CONTRIBUTING 排序插入 README，更新 badge 计数
+GitHub-triggered routine: /apply-approved
+  apply_proposals.py ── inserts ticked entries into the README in CONTRIBUTING order, updates badge counts,
+                        records rejected papers so they are never proposed again
      ▼
-  push 到同一个 PR      ⏸ 你看 Files changed，然后 merge
+  push to the same PR   ⏸ maintainer checks Files changed, then merges
 ```
 
-## 一次性设置
+## Inclusion rules
 
-### 1. 云端环境网络白名单
+The rules live in [`scan/criteria.md`](criteria.md). They are narrower than CONTRIBUTING.md, and the agents read both files on every run, so a rule change needs only an edit to those files. In short:
 
-默认的 Trusted 网络访问不允许下面这些域名。设置路径：
+- **Marketing gate.** Every paper needs a marketing setting in its research question, data or evaluation. The screener assigns one of three tracks:
+  - **A, consumer simulation:** LLMs that simulate consumers or market-research respondents (category 1).
+  - **B, human simulation:** LLMs that stand in for people outside marketing, such as survey and poll respondents, psychology and economic-game participants, and values measured against human data. These count as digital-twin research and go to category 1, but only if they clear the bar below.
+  - **C, marketing methods:** LLMs that generate or analyze marketing content (category 2) or augment marketing models and algorithms (category 3).
+- **Track B bar.** A track B paper must be published in a peer-reviewed venue (a journal, or the main proceedings or Findings of a major conference), have at least 100 citations or 50 a year, or have a business-school author.
+- **Length.** An arXiv preprint needs at least 20 pages.
+- **Journals.** An article in a journal outside the UTD 24, marketing journals and flagship journals (Nature, Science, PNAS, PNAS Nexus, Nature-branded research journals) needs at least 100 citations or 50 a year.
+- **Tiers, for tracks A and C:**
+  - **Tier 1:** UTD 24 journal articles pass regardless of affiliation.
+  - **Tier 2:** other papers pass with at least one business-school author.
+  - **Tier 3:** papers without one pass if they have at least 100 citations or 50 a year, if the screener flags them as notable, or if they are main-track papers at a top CS venue (`cs_venues` in `scan_config.json`). Recommender and ad-delivery papers (ranking, retrieval, click-through prediction, auto-bidding, budget allocation, campaign forecasting) do not get the venue route.
+- **Business school, broadly.** Business schools count, and so do economics, statistics (including biostatistics) and operations research, industrial engineering and management science departments. Computer science, standalone data science, psychology and most other departments do not.
 
-1. 打开 claude.ai/code/routines，进入 routine，在名称旁的菜单里点 Edit。
-2. 进入 Advanced settings → Cloud environment，点环境名旁的设置图标。
-3. 把 Network access 改成 **Custom**，在 Allowed domains 里每行填一个：
+The citation-verifier finds affiliations: from the first page of the arXiv HTML version, from publisher pages, and for SSRN from university and faculty pages found by web search. When an affiliation stays unknown, a track A or C paper is marked uncertain instead of excluded.
+
+## One-time setup
+
+### 1. Network allowlist for the cloud environment
+
+The default Trusted network access blocks the domains below. To allow them:
+
+1. Open claude.ai/code/routines, open the routine and choose Edit from the menu next to its name.
+2. Go to Advanced settings → Cloud environment and click the settings icon next to the environment name.
+3. Set Network access to **Custom** and add one domain per line under Allowed domains:
 
 ```
 export.arxiv.org
@@ -41,38 +67,39 @@ doi.org
 papers.ssrn.com
 ```
 
-4. 勾选 **Also include default list of common package managers**，然后保存。两个 routine 用同一个环境即可。
+4. Tick **Also include default list of common package managers** and save. Both routines can share this environment.
 
-如果 citation-verifier 需要打开出版社页面（例如 pubsonline.informs.org、journals.sagepub.com），会返回 403。这不影响结果：核验主要靠 Crossref，打不开的页面它会写进 `issues`。需要的话可以把这些出版社域名也加进白名单。
+When the citation-verifier opens a publisher page such as pubsonline.informs.org or journals.sagepub.com, it may get a 403. Verification relies mainly on Crossref, so results are unaffected, and the verifier records the pages it could not open under `issues`. Publisher domains can be added to the allowlist if needed.
 
-### 2. 安装 Claude GitHub App
+### 2. Install the Claude GitHub App
 
-GitHub 触发器需要在本仓库安装 Claude GitHub App。
+The GitHub trigger needs the Claude GitHub App installed on this repository.
 
-### 3. 创建两个 routine
+### 3. Create two routines
 
-| Routine | 触发 | Prompt |
+| Routine | Trigger | Prompt |
 |---|---|---|
-| paper-scan | Schedule：每周一 09:07 | `/scan-papers` |
-| paper-apply | GitHub：Pull request → labeled，Labels 过滤 `apply` | `/apply-approved` |
+| paper-scan | Schedule: Mondays at 09:07 | `/scan-papers` |
+| paper-apply | GitHub: Pull request → labeled, filtered to the `apply` label | `/apply-approved` |
 
-两个都选本仓库，并使用第 1 步配置好的环境。也可以在 Claude Code 里用 `/schedule` 创建。
+Point both at this repository and at the environment from step 1. They can also be created from Claude Code with `/schedule`.
 
-## 每周审核流程
+## Weekly review
 
-1. 收到 PR「论文扫描 YYYY-MM-DD」。PR 描述里每篇候选包含：拟加入的条目、收录理由、分类依据、核验情况。
-2. **勾选**要收录的论文，手机上点 checkbox 就行。
-3. 要换小节，就编辑 PR 描述，把 `· 1.2` 改成别的编号。`· +1.4` 表示同时列入数据集小节，删掉就只放在主小节。
-4. 给 PR 加 **`apply`** 标签。paper-apply 会把勾选的条目写进 README，push 到这个 PR，并留一条中文总结评论。
-5. 在 **Files changed** 里检查 diff，没问题就 **merge**。
+1. A PR titled "Paper scan YYYY-MM-DD: N proposed" arrives. For each candidate it shows the proposed README entry, the reason for inclusion, the classification, the inclusion route (track, tier, citations, affiliations) and the verification notes. Large scans show a compact checklist and link to the full details in `scan/proposals/<date>.md`.
+2. **Tick** the papers to include. Ticking a checkbox on a phone is enough.
+3. To move a paper, edit the PR description and change `· 1.2` to another section number. `· +1.4` also lists the paper in the dataset subsection; delete it to keep only the main entry.
+4. Add the **`apply`** label. paper-apply writes the ticked entries into the README, pushes them to the PR, and leaves a summary comment in English.
+5. Check the diff under **Files changed** and **merge**.
 
-注意：
+Notes:
 
-- **一篇都不收，也请 merge**，不要直接关掉 PR，也不要删分支。扫描历史来自 main 和 `origin/scan/*` 上的 `scan/proposals/*.json`，记录丢了会导致同一批论文被重新推荐。
-- 没勾选的论文会记为拒绝，以后不再推荐。想重新推荐某篇，就从对应的 proposals JSON 里删掉它的记录。
-- 改完 README 后如果还想调整，可以直接在 PR 分支上改，也可以取消勾选后重新加 `apply`。注意：已经写入 README 的条目不会被自动删除。
+- **Merge the PR even if nothing is included.** Do not close it or delete the branch. Scan history comes from `scan/proposals/*.json` on main and on `origin/scan/*`, and a lost record means the same papers get proposed again.
+- Unticked papers are recorded as rejected and are not proposed again. To propose a paper again, delete its record from the proposals JSON.
+- After apply, further changes can go straight onto the PR branch, or you can untick and add `apply` again. Entries already written to the README are not removed automatically.
+- Papers that an earlier scan left over the screening cap are carried into the next scan, and re-checks of earlier exclusions under new rules are added to an open scan PR with a note in its description.
 
-## 本地使用
+## Local use
 
 ```bash
 claude "/scan-papers"
@@ -82,7 +109,7 @@ claude "/scan-papers"
 claude "/apply-approved 12"
 ```
 
-单独调试脚本：
+To debug a single script:
 
 ```bash
 python3 scripts/fetch_candidates.py --since 2026-10-01 --max-screen 20
@@ -96,22 +123,14 @@ python3 scripts/lookup.py --title "Using LLMs for Market Research"
 python3 scripts/apply_proposals.py --check
 ```
 
-## 调参
+## Tuning
 
-`scripts/scan_config.json` 里可以调：
+`scripts/scan_config.json` holds the settings:
 
-- `llm_terms` / `domain_terms` / `llm_regex`：关键词预筛。
-- `strong_terms`：排序加权。
-- `max_screen`：每周最多交给 agent 筛选的篇数。超出的列在 PR 末尾，并作为 `deferred` 记进 proposals JSON；下一次扫描会先筛这些（统计里的 `carried_over`），直到筛完为止。
-- `crossref.journals`：期刊 ISSN 列表。
-- `lookback_days`：扫描窗口。下一次运行会自动从上次扫描日期往前 2 天开始，最长 `max_lookback_days`。
-
-**收录规则**写在 [`scan/criteria.md`](criteria.md)，范围比 CONTRIBUTING 更窄，分三条路径：
-
-- A：消费者 digital twin。
-- B：用 OpinionQA 这类公开人类回答数据做的 LLM 人类模拟。
-- C：第 2、3 类营销方法，要求至少一位作者来自商学院。
-
-分类和引用格式以 `CONTRIBUTING.md` 为准。agent 每次运行都会读这两个文件，所以要调整规则，直接改文件即可，不用改 agent。
-
-作者单位由 citation-verifier 查找：arXiv 读 HTML 版首页，SSRN 用网页搜索。查不到时，第 2、3 类论文会进入「待定」。
+- `llm_terms`, `domain_terms` and `llm_regex`: the keyword filter. A record needs a language-model term, and outside the journals also a domain term.
+- `strong_terms`: ranking weights.
+- `max_screen`: the most candidates handed to the agents per scan (80). The rest are listed at the end of the PR, stored as `deferred` in the proposals JSON, and screened first in the next scan (`carried_over` in the stats) until none are left.
+- `arxiv.categories` and `crossref.journals`: the arXiv categories and journal ISSNs searched.
+- `backfill`: settings for full-window runs, including the SSRN relevance queries and the topical focus gate applied before screening.
+- `lookback_days`: the scan window. The next run starts two days before the previous scan date, up to `max_lookback_days`.
+- `min_pages`, `journal_rule`, `influence` and `cs_venues`: the length, journal, citation and CS-venue rules described above.

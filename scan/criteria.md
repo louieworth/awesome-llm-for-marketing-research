@@ -101,6 +101,8 @@ Tiers apply to tracks A and C, and every tier requires the marketing gate. Track
 - `uncertain`: in scope, but the abstract leaves the LLM's role or the track unclear. Never use uncertain because the marketing setting is unclear: a paper without one is track B if it simulates people, and excluded otherwise.
 - `exclude`: everything else.
 
+A candidate with no abstract, after the fetch script has tried Crossref, OpenAlex, Semantic Scholar and an OpenAlex search for another version of the same work, is `uncertain` and flagged ⚠️ so the maintainer can judge it from the link. It is excluded on its title alone only when the title clearly puts it out of scope: an unrelated field, or a case on the "Always exclude" list below. An unclear LLM role is never a reason to exclude a paper without an abstract.
+
 Expect a handful of proposals a week at most. A week with none is normal.
 
 ## What counts as a business school

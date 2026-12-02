@@ -4,7 +4,7 @@ Every week the pipeline scans arXiv, SSRN and the main marketing and management 
 
 ```
 Weekly routine: /scan-papers
-  fetch_candidates.py ── arXiv API, plus Crossref for SSRN (DOI prefix 10.2139) and 28 journals (by ISSN)
+  fetch_candidates.py ── arXiv API, plus Crossref for SSRN (DOI prefix 10.2139) and 45 journals (by ISSN)
      │                   missing abstracts: OpenAlex and Semantic Scholar by DOI, then OpenAlex search for
      │                   another version of the same SSRN work
      │                   keyword filter; dedup against the README, docs and every earlier scan
@@ -127,10 +127,12 @@ python3 scripts/apply_proposals.py --check
 
 `scripts/scan_config.json` holds the settings:
 
-- `llm_terms`, `domain_terms` and `llm_regex`: the keyword filter. A record needs a language-model term, and outside the journals also a domain term.
+- `llm_terms`, `domain_terms` and `llm_regex`: the keyword filter. A record needs a language-model term, and outside the business and marketing journals also a domain term.
 - `strong_terms`: ranking weights.
 - `max_screen`: the most candidates handed to the agents per scan (80). The rest are listed at the end of the PR, stored as `deferred` in the proposals JSON, and screened first in the next scan (`carried_over` in the stats) until none are left.
-- `arxiv.categories` and `crossref.journals`: the arXiv categories and journal ISSNs searched.
+- `arxiv.categories` and `crossref.journals`: the arXiv categories and the 45 journals searched (the UTD 24, 14 marketing journals and 7 flagship multidisciplinary journals).
+- `crossref.flagship_journals`: journals treated like preprints, which need a domain term and, in full-window runs, the topical gate (Nature, Science, PNAS, PNAS Nexus, and three Nature research journals).
+- `crossref.abstract_fill_journals`: journals whose missing Crossref abstracts are filled from OpenAlex and Semantic Scholar before the keyword filter.
 - `backfill`: settings for full-window runs, including the SSRN relevance queries and the topical focus gate applied before screening.
 - `lookback_days`: the scan window. The next run starts two days before the previous scan date, up to `max_lookback_days`.
 - `min_pages`, `journal_rule`, `influence` and `cs_venues`: the length, journal, citation and CS-venue rules described above.

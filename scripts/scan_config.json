@@ -13,9 +13,13 @@
     "language model agents",
     "generative AI",
     "transformer",
-    "transformers"
+    "transformers",
+    "language model",
+    "language models",
+    "generative agent",
+    "generative agents"
   ],
-  "llm_regex": "\\b(large language models?|LLMs?|GPT-?\\d\\w*|ChatGPT|Claude|Gemini|Llama|language[- ]model agents?|generative AI|GenAI|foundation models?|transformers?)\\b",
+  "llm_regex": "\\b(large language models?|LLMs?|GPT-?\\d\\w*|ChatGPT|Claude|Gemini|Llama|language[- ]model agents?|generative AI|GenAI|foundation models?|transformers?|language models?|generative agents?)\\b",
   "domain_terms": [
     "marketing",
     "consumer",
@@ -76,7 +80,8 @@
     "human surrogates",
     "human participants",
     "synthetic participants",
-    "human respondents"
+    "human respondents",
+    "human decisions"
   ],
   "strong_terms": [
     "marketing",
@@ -117,7 +122,7 @@
   },
   "crossref": {
     "mailto": "",
-    "max_records": 60000,
+    "max_records": 100000,
     "journals": {
       "Marketing Science": "0732-2399",
       "Journal of Marketing Research": "0022-2437",
@@ -146,9 +151,40 @@
       "Journal of Consumer Psychology": "1057-7408",
       "Quantitative Marketing and Economics": "1570-7156",
       "International Journal of Research in Marketing": "0167-8116",
-      "Journal of the Academy of Marketing Science": "0092-0703"
+      "Journal of the Academy of Marketing Science": "0092-0703",
+      "Journal of Retailing": "0022-4359",
+      "Journal of Advertising": "0091-3367",
+      "Journal of Advertising Research": "0021-8499",
+      "Journal of Interactive Marketing": "1094-9968",
+      "Psychology & Marketing": "0742-6046",
+      "Journal of Service Research": "1094-6705",
+      "Marketing Letters": "0923-0645",
+      "European Journal of Marketing": "0309-0566",
+      "Journal of Retailing and Consumer Services": "0969-6989",
+      "Journal of Marketing Analytics": "2050-3318",
+      "Nature": "0028-0836",
+      "Science": "0036-8075",
+      "Proceedings of the National Academy of Sciences": "0027-8424",
+      "PNAS Nexus": "2752-6542",
+      "Nature Human Behaviour": "2397-3374",
+      "Nature Computational Science": "2662-8457",
+      "Nature Machine Intelligence": "2522-5839"
     },
+    "flagship_journals": [
+      "Nature",
+      "Science",
+      "Proceedings of the National Academy of Sciences",
+      "PNAS Nexus",
+      "Nature Human Behaviour",
+      "Nature Computational Science",
+      "Nature Machine Intelligence"
+    ],
     "abstract_fill_journals": [
+      "Journal of Retailing",
+      "Journal of Advertising",
+      "Marketing Letters",
+      "Marketing Analytics",
+      "Nature",
       "Research in Marketing",
       "Academy of Marketing Science",
       "Consumer Psychology",
@@ -189,11 +225,11 @@
       "LLM personalization recommendation"
     ],
     "focus": {
-      "human_sim_strong": "\\b(digital twins?|synthetic (respondents?|participants?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|homo silicus|human[- ]surrogates?|surrogates? for (humans?|human participants|human respondents))\\b",
-      "human_sim": "\\b(simulat\\w*|surrogat\\w*|digital twins?|synthetic (respondents?|participants?|consumers?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|personas?|homo silicus|human (subjects?|participants?|respondents?)|survey (responses?|respondents?)|respondents?|replicat\\w*)\\b",
+      "human_sim_strong": "\\b(digital twins?|synthetic (respondents?|participants?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|homo silicus|human[- ]surrogates?|surrogates? for (humans?|human participants|human respondents)|human (participants|subjects|respondents)|survey (responses?|respondents?)|public opinion|opinion polls?|replicat\\w* (of )?(human|psycholog\\w*|social science|experiments?))\\b",
+      "human_sim":"\\b(simulat\\w*|surrogat\\w*|digital twins?|synthetic (respondents?|participants?|consumers?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|personas?|homo silicus|human (subjects?|participants?|respondents?)|survey (responses?|respondents?)|respondents?|replicat\\w*)\\b",
       "consumer": "\\b(consumers?|customers?|shoppers?|marketing|purchas\\w*|brands?|willingness[- ]to[- ]pay|conjoint|products?|market research|advertis\\w*|pricing|preferences?|e-commerce|choices?)\\b",
       "public_data": "\\b(OpinionQA|Twin-2K-500|World Values Survey|General Social Survey|American National Election|ANES|American Trends Panel|Pew Research|European Social Survey|Many Labs)\\b",
-      "marketing_core": "\\b(marketing|advertis\\w*|conjoint|willingness[- ]to[- ]pay|market research|brands?|consumer behaviou?r|consumers?)\\b"
+      "marketing_core": "\\b(marketing|advertis\\w*|conjoint|willingness[- ]to[- ]pay|market research|brands?|consumer behaviou?r|consumers?|A/B tests?|bandits?)\\b"
     }
   },
   "journal_sets": {

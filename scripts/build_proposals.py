@@ -21,6 +21,7 @@ TRACK_LABEL = {"consumer_simulation": "A consumer simulation", "human_simulation
                "public_data_simulation": "B public-data human simulation",
                "marketing_method": "C marketing method", "utd": "UTD journal"}
 TIER_LABEL = {1: "tier 1 UTD journal", 2: "tier 2 business-school author", 3: "tier 3 high impact",
+              "3-venue": "tier 3 top CS venue",
               "B-published": "bar: peer-reviewed", "B-cited": "bar: highly cited",
               "B-business-school": "bar: business-school author"}
 
@@ -85,12 +86,20 @@ def apply_human_sim_bar(item, cfg):
     return True
 
 
+def cs_top_venue(item, cfg):
+    """Main-track paper at a top computer-science venue (`cs_venues` in scan_config.json)."""
+    venue = html.unescape(item["meta"]["venue"])
+    cs = cfg["cs_venues"]
+    return bool(item["published"] and re.search(cs["pattern"], venue) and not re.search(cs["not_main_track"], venue, re.I))
+
+
 def apply_tier_rules(item, cfg):
     """scan/criteria.md tiers (tracks A and C; track B uses apply_human_sim_bar). Returns True when excluded.
 
     Tier 1: UTD 24 journal papers pass regardless of affiliation.
-    Tier 2: other papers need a business-school author.
-    Tier 3: without one, only influential (citations) or screener-flagged notable papers pass.
+    Tier 2: other papers need a business-school author (broad: economics, statistics and OR departments count).
+    Tier 3: without one, influential (citations) or screener-flagged notable papers pass, and so do main-track
+    papers at a top CS venue unless the screener marked them as recommender or ad-delivery papers.
     """
     if item.get("track") == "human_simulation":
         return apply_human_sim_bar(item, cfg)
@@ -102,9 +111,14 @@ def apply_tier_rules(item, cfg):
         why = f"{item.get('citations') or 0} citations" if influential(item, cfg) else f"notable: {item.get('notable_reason', '')}"
         item["issues"] = item["issues"] + [f"No business-school author; included under tier 3 ({why})"]
         return False
+    if cs_top_venue(item, cfg) and not item.get("delivery_system"):
+        item["tier"] = "3-venue"
+        return False
     if item["business_school"] is False:
         item.update(status="excluded", decision="exclude",
-                    reason=f"No business-school author and limited impact ({item.get('citations') or 0} citations); "
+                    reason=f"No business-school author, not a main-track top CS paper"
+                           f"{' (recommender and ad-delivery papers need citations or the notable flag)' if item.get('delivery_system') else ''}, "
+                           f"and limited impact ({item.get('citations') or 0} citations); "
                            f"affiliations: {affiliation_summary(item) or 'unknown'}. {item['reason']}")
         return True
     item["decision"] = "uncertain"
@@ -225,6 +239,7 @@ def build(candidates_doc):
             "evidence": evidence_of(c, s),
             "citations": cites.get(cid, c.get("citations")),
             "notable": s.get("notable", False), "notable_reason": s.get("notable_reason", ""),
+            "delivery_system": s.get("delivery_system", False),
         }
         if s["decision"] == "exclude":
             item["status"] = "excluded"

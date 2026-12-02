@@ -1834,8 +1834,8 @@
    "source": "arxiv",
    "url": "https://arxiv.org/abs/2611.33459",
    "date": "2026-11-24",
-   "decision": "exclude",
-   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue or at least 100 citations (50 a year); this is unpublished with 0 citations. Simulates online discussions with generic and persona-conditioned LLM agents grounded in Reddit and compares their positivity, toxicity, and semantic diversity against human discussions, plus a 221-person hybrid-discussion experiment. No marketing setting, so it fits Track B (human_simulation).",
+   "decision": "include",
+   "reason": "Simulates online discussions with generic and persona-conditioned LLM agents grounded in Reddit and compares their positivity, toxicity, and semantic diversity against human discussions, plus a 221-person hybrid-discussion experiment. No marketing setting, so it fits Track B (human_simulation).",
    "track": "human_simulation",
    "llm_use": "Generic and persona-conditioned LLM agents simulate discussion participants and interact in hybrid human-AI threads",
    "human_data": "Reddit discussions across four domains and a pre-registered experiment with 221 human participants across nine discussion threads",
@@ -1843,7 +1843,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "excluded",
+   "status": "proposed",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Benchmarks generic and persona-conditioned LLM agents against human Reddit discussions on positivity, toxicity, and semantic diversity alongside a hybrid-discussion experiment, placing it in 1.2 rather than 1.1 alongside Stamatogiannakis et al. (2025) \"How human is the machine? Evidence from 66,000 Conversations with Large Language Models.\"",
@@ -1888,7 +1888,9 @@
     }
    ],
    "business_school": true,
-   "pages": 57
+   "pages": 57,
+   "tier": "B-business-school",
+   "anchor": "paper-ai-human-hybrid-conversations-can-ai-agents-improve-discourse-quality"
   },
   {
    "cid": "C048",

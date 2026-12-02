@@ -665,7 +665,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-comparing-llm-based-topic-modeling-and-sentiment-analysis-with-human-evaluation-of-consumer-insights"></a>
 
-- Ponnusamy, Madhumathi, Tushar Sonvani, Benjamin Traylor, and Gaurav Nanda. "Comparing Llm-Based Topic Modeling and Sentiment Analysis with Human Evaluation of Consumer Insights." SSRN 5362200 (2025-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5362200)
+- Ponnusamy, Madhumathi, Tushar Sonvani, Benjamin Traylor, and Gaurav Nanda. "Comparing LLM-Based Topic Modeling and Sentiment Analysis with Human Evaluation of Consumer Insights." SSRN 5362200 (2025-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5362200)
 
 <a id="paper-the-impact-of-visual-generative-ai-on-advertising-effectiveness"></a>
 

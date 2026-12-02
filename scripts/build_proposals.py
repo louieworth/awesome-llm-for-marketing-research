@@ -181,6 +181,17 @@ def apply_length_rule(item, pages, cfg):
     return False
 
 
+def evidence_of(c, s):
+    """What the screening decision rests on, from where the fetch script found the abstract."""
+    if s.get("evidence") == "full-text":
+        return "full-text"
+    if not c.get("abstract"):
+        return "title-only (no abstract found)"
+    src = c.get("abstract_source", "")
+    return f"abstract of another version ({src.removeprefix('other version: ')})" if src.startswith("other version") \
+        else "abstract-only"
+
+
 def affiliation_summary(item, limit=4):
     seen = list(dict.fromkeys(a.get("affiliation") or "?" for a in item.get("affiliations", [])))
     return "; ".join(seen[:limit]) + ("…" if len(seen) > limit else "")
@@ -211,7 +222,7 @@ def build(candidates_doc):
             "source": c["source"], "url": c["url"], "date": c["date"],
             "decision": s["decision"], "reason": s.get("reason", ""), "track": s.get("track", ""),
             "llm_use": s.get("llm_use", ""), "human_data": s.get("human_data", ""),
-            "evidence": s.get("evidence", "abstract-only"),
+            "evidence": evidence_of(c, s),
             "citations": cites.get(cid, c.get("citations")),
             "notable": s.get("notable", False), "notable_reason": s.get("notable_reason", ""),
         }
@@ -233,8 +244,8 @@ def build(candidates_doc):
         item["published"] = bool(v and v.get("published"))
         item["verification"] = v.get("checks", "") if v else "Not verified: citation details come from the raw fetched record"
         item["issues"] = v.get("issues", []) if v else ["Not checked by citation-verifier"]
-        if v and v.get("evidence"):
-            item["evidence"] = v["evidence"]
+        if v and v.get("evidence") == "full-text":
+            item["evidence"] = "full-text"
         item["meta"] = meta
         item["dataset"] = v.get("dataset") if v else None
         item["affiliations"] = v.get("affiliations", []) if v else []
@@ -309,6 +320,8 @@ def render_body(doc, over_cap):
         f"Window {doc['window'][0]} → {doc['window'][1]} · fetched {fetched} · keyword matches {st.get('keyword_match', 0)}"
         f" · already listed {st.get('already_in_collection', 0)} · already screened {st.get('already_screened', 0)}"
         f" · carried over from earlier scans {st.get('carried_over', 0)}"
+        + (f" · SSRN abstracts filled {st['ssrn_abstracts_filled']} of {st['ssrn_abstracts_missing']} missing"
+           if st.get("ssrn_abstracts_missing") else "") +
         f" · screened by agents {st.get('to_screen', 0)} ({st.get('over_cap', 0)} over the cap, carried into the next scan)",
         "",
         f"**Proposed {len(inc)} · uncertain {len(unc)} · excluded {len(exc)}**",

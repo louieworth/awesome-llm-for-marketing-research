@@ -102,7 +102,7 @@ python3 scripts/apply_proposals.py --check
 
 - `llm_terms` / `domain_terms` / `llm_regex`：关键词预筛。
 - `strong_terms`：排序加权。
-- `max_screen`：每周最多交给 agent 筛选的篇数，超出的列在 PR 末尾。
+- `max_screen`：每周最多交给 agent 筛选的篇数。超出的列在 PR 末尾，并作为 `deferred` 记进 proposals JSON；下一次扫描会先筛这些（统计里的 `carried_over`），直到筛完为止。
 - `crossref.journals`：期刊 ISSN 列表。
 - `lookback_days`：扫描窗口。下一次运行会自动从上次扫描日期往前 2 天开始，最长 `max_lookback_days`。
 

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-82-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-83-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-43-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-21-9865C6?style=for-the-badge)
 
@@ -333,6 +333,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-improving-behavioral-alignment-in-llm-social-simulations-via-context-formation-and-navigation"></a>
 
 - Kong, Letian, Qianran Jin, and Renyu Zhang. "Improving Behavioral Alignment in LLM Social Simulations via Context Formation and Navigation." arXiv:2601.01546 (2026-01). [[link]](https://arxiv.org/abs/2601.01546)
+
+<a id="paper-synthetic-but-not-infinite-how-much-llm-generated-data-to-use-in-market-research"></a>
+
+- Yin, Qichuan, and Linwei Xin. "Synthetic but Not Infinite: How Much LLM-Generated Data to use in Market Research." SSRN 6078686 (2026-01). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6078686)
 
 <a id="paper-llm-saa-llm-persona-generated-distributions-for-decision-making"></a>
 

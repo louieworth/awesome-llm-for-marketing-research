@@ -14,6 +14,7 @@
 /docs/*
 !/docs/consumer-simulation-review.md
 !/docs/consumer-simulation-method-supplement.md
+!/docs/collection-process/
 
 # Paper-scan pipeline: agents, skills, scripts, and review records.
 !/.claude/

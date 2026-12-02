@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-105-4C70C8?style=for-the-badge)
-![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-48-D98757?style=for-the-badge)
-![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-29-9865C6?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-113-4C70C8?style=for-the-badge)
+![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-49-D98757?style=for-the-badge)
+![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-30-9865C6?style=for-the-badge)
 
 </div>
 
@@ -121,6 +121,14 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-synthetic-consumer-panels-without-microdata-iterative-proportional-fitting-from-open-aggregate-statistics"></a>
 
 - Dubach, Philipp D. "Synthetic Consumer Panels Without Microdata: Iterative Proportional Fitting from Open Aggregate Statistics." SSRN 7122180 (2026-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7122180)
+
+<a id="paper-sedg-a-synthetic-experimental-data-generator-for-llm-based-behavioral-experiments"></a>
+
+- Mariappan, Siva Shanmugam, and Ashwin V. Malshe. "SEDG: A Synthetic Experimental Data Generator for LLM-Based Behavioral Experiments." SSRN 7067859 (2026-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7067859)
+
+<a id="paper-predict-observe-retrain-can-a-language-model-learn-to-pick-a-b-test-winners-from-its-own-feedback-loop"></a>
+
+- Clark, Nathan. "Predict, Observe, Retrain: Can a Language Model Learn to Pick A/B Test Winners from Its Own Feedback Loop?" SSRN 7323738 (2026-08). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7323738)
 
 <a id="paper-customer-digital-twins-in-the-field-cross-sell-micro-personalization-at-scale"></a>
 
@@ -256,6 +264,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Stamatogiannakis, Antonios, et al. "How human is the machine? Evidence from 66,000 Conversations with Large Language Models." arXiv:2510.07321 (2025-08). [[link]](https://arxiv.org/abs/2510.07321)
 
+<a id="paper-can-large-language-models-mimic-human-decision-making-behavior-a-study-of-10-experiments-with-human-and-synthetic-participants-on-choice-behavior"></a>
+
+- Hallen, Katherine. "Can Large Language Models Mimic Human Decision-Making Behavior? A Study of 10 Experiments with Human and Synthetic Participants on Choice Behavior." SSRN 5515103 (2025-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5515103)
+
 <a id="paper-assessing-the-human-likeness-of-llm-driven-digital-twins-in-simulating-health-care-system-trust"></a>
 
 - Wu, Yuzhou, et al. "Assessing the Human-Likeness of LLM-Driven Digital Twins in Simulating Health Care System Trust." arXiv:2512.08939 (2025-10). [[link]](https://arxiv.org/abs/2512.08939)
@@ -280,9 +292,17 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Jia, Mumin, Yilin Chen, Divya Sharma, and Jairo Diaz-Rodriguez. "When Can Digital Personas Reliably Approximate Human Survey Findings?" arXiv:2605.10659 (2026-05). [[link]](https://arxiv.org/abs/2605.10659)
 
+<a id="paper-consumer-preference-transmission-in-agentic-markets"></a>
+
+- Kraft, Andreas, and Poet Larsen. "Consumer Preference Transmission in Agentic Markets." SSRN 6864181 (2026-06). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6864181)
+
 <a id="paper-synthetic-data-and-digital-twins-the-hype-the-facts-the-promise"></a>
 
 - Toubia, Olivier. "Synthetic Data and Digital Twins: The Hype, The Facts, the Promise." SSRN 7065919 (2026-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7065919)
+
+<a id="paper-can-silicon-citizens-replace-human-respondents-validating-large-language-models-against-human-choice-and-valuation-data"></a>
+
+- Cho, Eunjung, and Juyong Lee. "Can silicon citizens replace human respondents? Validating large language models against human choice and valuation data." SSRN 7212319 (2026-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7212319)
 
 <a id="paper-completions-not-convictions-can-llm-probabilities-proxy-for-human-beliefs"></a>
 
@@ -291,6 +311,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-multi-dimensional-bias-in-modeling-multi-dimensional-preferences-evaluating-the-ability-of-synthetic-agents-to-replace-human-participants-in-conjoint-experiments"></a>
 
 - Hung, Ho Ting, Nachiket Midha, Victor Y. Wu, and Yiwen Zhang. "Multi-dimensional Bias in Modeling Multi-dimensional Preferences: Evaluating the Ability of Synthetic Agents to Replace Human Participants in Conjoint Experiments." arXiv:2609.04243 (2026-08). [[link]](https://arxiv.org/abs/2609.04243)
+
+<a id="paper-do-richer-personas-improve-llm-survey-simulation-a-fidelity-paradox"></a>
+
+- Gordon, Andrew, et al. "Do Richer Personas Improve LLM Survey Simulation? A Fidelity Paradox." SSRN 7306183 (2026-08). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7306183)
 
 <a id="paper-ai-moderated-interviews-for-market-research-and-digital-twins-calibration"></a>
 
@@ -315,6 +339,14 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-moral-inflation-in-synthetic-investors-when-llm-personas-replace-heterogeneity-with-normative-archetypes"></a>
 
 - Jeon, Seungho, H. Steve Leslie, and Hrishikesh Desai. "Moral Inflation in Synthetic Investors: When LLM Personas Replace Heterogeneity with Normative Archetypes." SSRN 7484116 (2026-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7484116)
+
+<a id="paper-accurate-markets-wrong-consumers-market-reconstruction-and-individual-targeting-with-llm-based-digital-twins"></a>
+
+- Par, Alp. "Accurate Markets, Wrong Consumers? Market Reconstruction and Individual Targeting with LLM-Based Digital Twins." SSRN 7529578 (2026-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7529578)
+
+<a id="paper-predicting-sustainable-consumption-behavior-under-incomplete-information-comparing-machine-learning-and-a-fine-tuned-large-language-model"></a>
+
+- Syed, Shayaan, et al. "Predicting Sustainable Consumption Behavior under Incomplete Information: Comparing Machine Learning and a Fine-Tuned Large Language Model." SSRN 7583827 (2026-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7583827)
 
 <a id="paper-decision-models-as-scalable-economic-surrogates-that-capture-human-variation"></a>
 
@@ -563,6 +595,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-generative-ai-and-sales-productivity-field-experiments-in-online-retail"></a>
 
 - Fang, Lu, et al. "Generative Artificial Intelligence and Sales Productivity: Field Experiments in Online Retail." Management Science (2026-11). [[link]](https://doi.org/10.1287/mnsc.2026.00623)
+
+<a id="paper-generative-artificial-intelligence-and-design-co-creation-in-luxury-new-product-development-the-power-of-discarded-ideas"></a>
+
+- Moreau, Page, Emanuela Prandelli, and Martin Schreier. "Generative Artificial Intelligence and Design Co-Creation in Luxury New Product Development: The Power of Discarded Ideas." SSRN 4630856 (2023-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4630856)
 
 <a id="paper-ai-in-disguise-quasi-experimental-analysis-of-a-large-scale-deployment-of-ai-generated-ads"></a>
 
@@ -813,6 +849,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-infusing-organizational-memory-in-marketing-analytics-with-llm-enhanced-automl"></a>
 
 - Lei, Lin, et al. "Infusing Organizational Memory in Marketing Analytics with LLM-Enhanced AutoML." SSRN 5648891 (2025-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5648891)
+
+<a id="paper-when-creative-is-cheap-but-attention-is-not-budgeted-creative-testing-policies-for-generative-ai-assisted-marketing-content"></a>
+
+- Leng, Yan. "When Creative Is Cheap but Attention Is Not: Budgeted Creative Testing Policies for Generative AI-Assisted Marketing Content." SSRN 6124026 (2026-01). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6124026)
 
 <a id="paper-stamp-a-standardized-protocol-and-web-application-for-llm-based-text-classification"></a>
 

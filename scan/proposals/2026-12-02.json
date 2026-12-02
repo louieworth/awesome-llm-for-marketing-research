@@ -958,7 +958,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Tests whether LLM digital twins reproduce market demand versus individual targeting on Twin-2K-500 against supervised baselines and proposes no new estimator, so 1.2 rather than 1.3.",
@@ -993,7 +993,9 @@
    ],
    "business_school": null,
    "tier": 2,
-   "anchor": "paper-accurate-markets-wrong-consumers-market-reconstruction-and-individual-targeting-with-llm-based-digital-twins"
+   "anchor": "paper-accurate-markets-wrong-consumers-market-reconstruction-and-individual-targeting-with-llm-based-digital-twins",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C028",
@@ -1240,7 +1242,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Validates silicon respondents against human conjoint and WTP data and finds heterogeneity is not reproduced, with no new method, so 1.2.",
@@ -1281,7 +1283,9 @@
    ],
    "business_school": null,
    "tier": 2,
-   "anchor": "paper-can-silicon-citizens-replace-human-respondents-validating-large-language-models-against-human-choice-and-valuation-data"
+   "anchor": "paper-can-silicon-citizens-replace-human-respondents-validating-large-language-models-against-human-choice-and-valuation-data",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C036",
@@ -2635,7 +2639,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Examines whether consumer preferences and left-digit bias survive delegation to LLM agents using conjoint and bookstore experiments, a behavioral validity study of agent-simulated choice (like Goli and Singh), so 1.2 rather than 3.1.",
@@ -2673,7 +2677,9 @@
    ],
    "business_school": true,
    "tier": 2,
-   "anchor": "paper-consumer-preference-transmission-in-agentic-markets"
+   "anchor": "paper-consumer-preference-transmission-in-agentic-markets",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C081",
@@ -2791,7 +2797,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Compares persona richness levels against a human survey on political and consumer items and documents variance collapse; the per-persona distribution elicitation is a minor fix inside a comparison study, so 1.2 rather than 1.3.",
@@ -2840,7 +2846,9 @@
    ],
    "business_school": null,
    "tier": 2,
-   "anchor": "paper-do-richer-personas-improve-llm-survey-simulation-a-fidelity-paradox"
+   "anchor": "paper-do-richer-personas-improve-llm-survey-simulation-a-fidelity-paradox",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C085",
@@ -4081,7 +4089,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.1",
    "dataset_section": null,
    "classification": "SEDG is a software platform that demonstrates LLM-simulated participants for behavioral experiments without validation or a new estimator, so 1.1 rather than 1.3.",
@@ -4119,7 +4127,9 @@
    ],
    "business_school": true,
    "tier": 2,
-   "anchor": "paper-sedg-a-synthetic-experimental-data-generator-for-llm-based-behavioral-experiments"
+   "anchor": "paper-sedg-a-synthetic-experimental-data-generator-for-llm-based-behavioral-experiments",
+   "final_section": "1.1",
+   "final_dataset_section": null
   },
   {
    "cid": "C124",
@@ -5582,7 +5592,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "3.2",
    "dataset_section": null,
    "classification": "Budgeted creative testing policies for GenAI marketing content are a bandit-style allocation method like LOLA, so 3.2 rather than 2.2 creative optimization (abstract empty).",
@@ -5612,7 +5622,9 @@
    ],
    "business_school": true,
    "tier": 2,
-   "anchor": "paper-when-creative-is-cheap-but-attention-is-not-budgeted-creative-testing-policies-for-generative-ai-assisted-marketing-content"
+   "anchor": "paper-when-creative-is-cheap-but-attention-is-not-budgeted-creative-testing-policies-for-generative-ai-assisted-marketing-content",
+   "final_section": "3.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C171",
@@ -6732,7 +6744,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "2.1",
    "dataset_section": null,
    "classification": "Controlled experiment with 1,000+ consumers plus 20 weeks of sales data on AI-designed luxury t-shirts is market-outcome evidence for generated content, so 2.1 rather than 2.2.",
@@ -6778,7 +6790,9 @@
    ],
    "business_school": true,
    "tier": 2,
-   "anchor": "paper-generative-artificial-intelligence-and-design-co-creation-in-luxury-new-product-development-the-power-of-discarded-ideas"
+   "anchor": "paper-generative-artificial-intelligence-and-design-co-creation-in-luxury-new-product-development-the-power-of-discarded-ideas",
+   "final_section": "2.1",
+   "final_dataset_section": null
   },
   {
    "cid": "C208",
@@ -7875,7 +7889,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Compares nine LLM synthetic-participant choice-overload experiments with a human baseline across models and prompts, which is a behavioral validity study with no new method (cf. 'Prompt architecture induces methodological artifacts'), so 1.2 rather than 1.3.",
@@ -7909,7 +7923,9 @@
    ],
    "business_school": null,
    "tier": 2,
-   "anchor": "paper-can-large-language-models-mimic-human-decision-making-behavior-a-study-of-10-experiments-with-human-and-synthetic-participants-on-choice-behavior"
+   "anchor": "paper-can-large-language-models-mimic-human-decision-making-behavior-a-study-of-10-experiments-with-human-and-synthetic-participants-on-choice-behavior",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C249",
@@ -9517,7 +9533,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.1",
    "dataset_section": null,
    "classification": "Shows LLMs, especially a per-round fine-tuned one, can predict real headline A/B winners and transfer to MIND click-through data, comparable to Maier et al. purchase-intent work in 1.3 but with no new estimator, so 1.1 rather than 1.3.",
@@ -9545,7 +9561,9 @@
    "affiliations": [],
    "business_school": null,
    "tier": 2,
-   "anchor": "paper-predict-observe-retrain-can-a-language-model-learn-to-pick-a-b-test-winners-from-its-own-feedback-loop"
+   "anchor": "paper-predict-observe-retrain-can-a-language-model-learn-to-pick-a-b-test-winners-from-its-own-feedback-loop",
+   "final_section": "1.1",
+   "final_dataset_section": null
   },
   {
    "cid": "C300",
@@ -10578,7 +10596,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "rejected",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Compares a fine-tuned LLM with tabular ML for predicting consumer sustainable behavior under missingness, a comparison rather than a method, so 1.2 over 1.3; it fits neither simulation nor model augmentation cleanly.",
@@ -10640,7 +10658,9 @@
    ],
    "business_school": true,
    "tier": 2,
-   "anchor": "paper-predicting-sustainable-consumption-behavior-under-incomplete-information-comparing-machine-learning-and-a-fine-tuned-large-language-model"
+   "anchor": "paper-predicting-sustainable-consumption-behavior-under-incomplete-information-comparing-machine-learning-and-a-fine-tuned-large-language-model",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C331",

@@ -18,7 +18,7 @@ Search and filter the collection, with short paper summaries, at **[louieworth.g
 
 Browse by research direction:
 
-- 🧑 **[1. Consumer Simulation](#consumer-simulation)** — consumer responses, behavioral fidelity, and market insights.
+- 🧑 **[1. Consumer Simulation](#consumer-simulation)** — consumer responses, LLM personas and digital twins, human simulation in surveys and experiments, behavioral fidelity, and market insights.
 - ✨ **[2. Content Generation and Personalization](#content-generation-and-personalization)** — personalized content, advertising effects, marketing outcomes, and LLM analysis of marketing and customer content.
 - 🔬 **[3. Model and Algorithm Augmentation](#model-and-algorithm-augmentation)** — LLMs that augment marketing models and algorithms: choice, demand and pricing models, recommenders, ad algorithms, and measurement that feeds them.
 

@@ -32,9 +32,10 @@ If the abstract shows neither a marketing setting nor LLM simulation of people, 
 Papers in which LLMs simulate people without a marketing setting are treated as digital-twin research and are in scope, but only if they clear a bar. The paper must:
 
 - be published in a peer-reviewed venue: a journal, or the main proceedings or Findings of a major conference (workshops, companion proceedings and proceedings series do not count), **or**
-- be highly cited: at least 100 citations, or at least 50 a year (`influence` in `scripts/scan_config.json`).
+- be highly cited: at least 100 citations, or at least 50 a year (`influence` in `scripts/scan_config.json`), **or**
+- have at least one business-school author (see "What counts as a business school" below). This catches new digital-twin and LLM-as-human-surrogate work by marketing and information-systems researchers before it is published or cited.
 
-Unpublished preprints and working papers below the citation bar are excluded, however relevant they look. `scripts/build_proposals.py` applies the bar after citation verification, using the verified venue and the citation count. The bar replaces the business-school author tiers for track B; the length rule still applies.
+Unpublished preprints and working papers below the citation bar and without a business-school author are excluded, however relevant they look. `scripts/build_proposals.py` applies the bar after citation verification, using the verified venue, the citation count and the verified affiliations. The bar replaces the business-school author tiers for track B; the length rule still applies.
 
 ## Length
 

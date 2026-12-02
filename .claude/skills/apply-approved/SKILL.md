@@ -42,7 +42,7 @@ Run `git diff README.md`. It must contain only:
 - the new entry blocks: anchor line(s), a blank line, the entry;
 - the category badge count changes.
 
-Check each new entry against `CONTRIBUTING.md`:
+Check each new entry against `docs/curation-rules.md`:
 
 - citation format;
 - position: published before unpublished, then by date;

@@ -1,6 +1,6 @@
 # Data collection: Consumer Simulation (Category 1)
 
-The list is built by one pipeline that serves all three categories: a scripted search, keyword and topical filters, screening by language-model agents against written criteria, scripted inclusion rules, and a final decision by the maintainer. This document describes the pipeline and the rules that place a paper in Category 1. The settings are in `scripts/scan_config.json`, the screening criteria in `scan/criteria.md`, and the placement rules in `CONTRIBUTING.md`.
+The list is built by one pipeline that serves all three categories: a scripted search, keyword and topical filters, screening by language-model agents against written criteria, scripted inclusion rules, and a final decision by the maintainer. This document describes the pipeline and the rules that place a paper in Category 1. The settings are in `scripts/scan_config.json`, the screening criteria in `scan/criteria.md`, and the placement rules in `docs/curation-rules.md`.
 
 ## 1. Sources and time window
 
@@ -54,7 +54,7 @@ Each scan screens at most 80 records. Records are ranked by a pre-screening scor
 
 ## 5. Screening
 
-A language-model screening agent reads each title and abstract against `scan/criteria.md` and `CONTRIBUTING.md`. It decides include, uncertain or exclude, gives a reason, may flag a paper as exceptionally valuable ("notable"), and assigns one of three tracks. Two tracks lead to Category 1:
+A language-model screening agent reads each title and abstract against `scan/criteria.md` and `docs/curation-rules.md`. It decides include, uncertain or exclude, gives a reason, may flag a paper as exceptionally valuable ("notable"), and assigns one of three tracks. Two tracks lead to Category 1:
 
 - **Track A, consumer simulation.** An LLM simulates consumers or customers in a marketing setting: preferences, choice, conjoint and willingness to pay; purchase intent, product or concept evaluation and brand perception; responses to advertising or prices; market research surveys and customer interviews. Forms include digital twins, synthetic respondents, silicon samples and personas. Persona generation also belongs here: a paper in which an LLM builds customer or consumer personas from purchase histories, reviews, comments or survey data is track A, even when the personas then feed a recommender or a segmentation. Simulation methods, validity tests and limitation studies all count, with public or private data. A public human-response dataset counts only when the simulated outcomes are consumer or marketing outcomes.
 - **Track B, human simulation outside marketing.** An LLM stands in for people, and the paper compares the simulation with human data or examines its validity: survey and opinion-poll responses (GSS, ANES, WVS, Pew, OpinionQA, census items); psychology, social-science and economic-game experiments and their replication; cultural or moral values, norms, well-being and personality measured against human data; general behavior-simulation benchmarks; and digital twins of individuals. No marketing setting is needed, but the paper must clear the bar in section 8. Track B excludes value-alignment papers that steer the model rather than stand in for people, machine-learning papers on synthetic training data or model collapse, statistics methods that simulate no one, persona collections built only as training data, and papers that study an LLM as a product or market.
@@ -67,7 +67,7 @@ A marketing setting must be part of the research question, the data or the evalu
 
 ## 6. Classification
 
-A second agent places each paper in a subsection, following `CONTRIBUTING.md` and the placement of similar papers already in the list:
+A second agent places each paper in a subsection, following `docs/curation-rules.md` and the placement of similar papers already in the list:
 
 - **1.1 Capabilities and Opportunities:** demonstrations and use cases.
 - **1.2 Validity and Limitations:** behavioral, group, statistical and causal validity studies, and validity-centered reviews.
@@ -95,4 +95,4 @@ A script applies these rules after verification, using the verified venue, citat
 
 Each scan opens a GitHub pull request that lists the proposed and uncertain papers with a checkbox, the subsection, the venue and date, a short reason and flags (⚠️ for items to confirm, 🏫 for a business-school author). Excluded records and their reasons are kept in a details file. The maintainer ticks the papers to include and may change a subsection number.
 
-A second script then writes the ticked papers into the README in the format of `CONTRIBUTING.md`: author, quoted title, verified venue or arXiv/SSRN identifier, YYYY-MM date and a link. Dates are the first online journal publication month, or else the conference month or the first posting month of the preprint. Within each subsection, published journal and conference papers come first and unpublished papers (preprints, working papers, forthcoming papers without an online date) after them, each group from oldest to newest. The script updates the category counts and records unticked papers as rejected, so the search never proposes them again. The maintainer checks the changes and merges them.
+A second script then writes the ticked papers into the README in the format of `docs/curation-rules.md`: author, quoted title, verified venue or arXiv/SSRN identifier, YYYY-MM date and a link. Dates are the first online journal publication month, or else the conference month or the first posting month of the preprint. Within each subsection, published journal and conference papers come first and unpublished papers (preprints, working papers, forthcoming papers without an online date) after them, each group from oldest to newest. The script updates the category counts and records unticked papers as rejected, so the search never proposes them again. The maintainer checks the changes and merges them.

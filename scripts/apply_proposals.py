@@ -2,7 +2,7 @@
 """Apply the papers ticked in a review PR to README.md.
 
 Reads the PR body (checkboxes and possibly edited section numbers), inserts
-each approved entry into its subsection following CONTRIBUTING.md ordering
+each approved entry into its subsection following the docs/curation-rules.md ordering
 (published first, then unpublished; each by YYYY-MM, equal dates keep order),
 bumps the category badge counts, and records approved/rejected status in the
 proposals file so rejected papers are never proposed again.

@@ -1,6 +1,6 @@
 # Scan inclusion criteria
 
-This file sets the standard for papers the automatic scan proposes. It is **narrower** than CONTRIBUTING.md, and both apply; placement and citation format follow CONTRIBUTING.md. Changes here take effect on the next scan.
+This file sets the standard for papers the automatic scan proposes. It is **narrower** than `docs/curation-rules.md`, and both apply; placement and citation format follow `docs/curation-rules.md`. Changes here take effect on the next scan.
 
 In this file, LLM includes transformer models, such as customer-journey or consumption-sequence transformers trained on marketing data.
 
@@ -66,7 +66,7 @@ Forms include digital twins, synthetic respondents, silicon samples and personas
 
 ### C. `marketing_method`: marketing content generation and analysis, or model augmentation → categories 2 and 3
 
-Meets the CONTRIBUTING.md requirements for category 2 or category 3, with a marketing task in the data or the evaluation:
+Meets the `docs/curation-rules.md` requirements for category 2 or category 3, with a marketing task in the data or the evaluation:
 
 - category 2, content generation and content analysis: LLMs that create or personalize marketing content, or that analyze marketing or consumer-generated content to produce insight (customer needs, emotions or sentiment, review attributes, topics, engagement drivers);
 - category 3, model and algorithm augmentation: the LLM enhances an existing marketing model or algorithm (choice, demand, conjoint or pricing models, recommenders, ad targeting, bidding or keyword algorithms, bandits, inference with LLM outputs), or is a measurement instrument whose output feeds such a model.

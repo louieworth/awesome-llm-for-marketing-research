@@ -22,7 +22,7 @@ Weekly routine: /scan-papers
   PR "Paper scan <date>: N proposed"   ⏸ maintainer ticks papers, edits section numbers, adds the apply label
      ▼
 GitHub-triggered routine: /apply-approved
-  apply_proposals.py ── inserts ticked entries into the README in CONTRIBUTING order, updates badge counts,
+  apply_proposals.py ── inserts ticked entries into the README in the curation-rules order, updates badge counts,
                         records rejected papers so they are never proposed again
      ▼
   push to the same PR   ⏸ maintainer checks Files changed, then merges
@@ -30,7 +30,7 @@ GitHub-triggered routine: /apply-approved
 
 ## Inclusion rules
 
-The rules live in [`scan/criteria.md`](criteria.md). They are narrower than CONTRIBUTING.md, and the agents read both files on every run, so a rule change needs only an edit to those files. In short:
+The rules live in [`scan/criteria.md`](criteria.md). They are narrower than [`docs/curation-rules.md`](../docs/curation-rules.md), and the agents read both files on every run, so a rule change needs only an edit to those files. In short:
 
 - **Marketing gate.** Every paper needs a marketing setting in its research question, data or evaluation. The screener assigns one of three tracks:
   - **A, consumer simulation:** LLMs that simulate consumers or market-research respondents (category 1).

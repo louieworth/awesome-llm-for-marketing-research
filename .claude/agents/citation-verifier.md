@@ -9,7 +9,7 @@ You verify citations for papers proposed for this collection. The maintainer wil
 
 ## Input
 
-The prompt gives you candidate IDs and an output path such as `scan/work/verify-01.json`. The candidate records are in `scan/work/candidates.json`. Read CONTRIBUTING.md steps 2–3, the date rules under the entry format, and "Adding a benchmark or dataset".
+The prompt gives you candidate IDs and an output path such as `scan/work/verify-01.json`. The candidate records are in `scan/work/candidates.json`. Read `docs/curation-rules.md` steps 2–3, the date rules under the entry format, and "Adding a benchmark or dataset".
 
 ## For each candidate
 
@@ -18,7 +18,7 @@ The prompt gives you candidate IDs and an output path such as `scan/work/verify-
    - Crossref records for known DOIs.
    - The arXiv record: authors, first posting date, `journal_ref`, DOI, and comments.
 2. If needed, confirm on the landing page with WebFetch: `https://arxiv.org/abs/<id>`, the SSRN abstract page, or `https://doi.org/<doi>`. Use the author names and title exactly as the linked version shows them.
-3. Pick the canonical version, following CONTRIBUTING.md. Merge preprint and published versions of the same work.
+3. Pick the canonical version, following `docs/curation-rules.md`. Merge preprint and published versions of the same work.
    - If a journal or conference version exists, cite it: venue, then `volume(issue): pages` when available, and the first online publication month. Crossref often has no `published-online` date for journals (INFORMS, Elsevier); then use the publisher's "Published online" date or the DOI's Crossref `created` date, not the print issue month.
    - Otherwise cite the preprint as `arXiv:<id>` or `SSRN <id>`, with its first posting month.
 4. Check whether the paper releases a dataset. If it does, record a short data description (data type and essential scale, human vs synthetic) and an official download link. Leave `dataset` null when no verified release exists.

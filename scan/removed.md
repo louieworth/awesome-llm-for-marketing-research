@@ -1,6 +1,6 @@
 # Removed papers
 
-Papers taken out of the collection under the Scope and evidence rules in [CONTRIBUTING.md](../CONTRIBUTING.md): no marketing setting and not human-simulation research that clears the bar (a peer-reviewed venue, or at least 100 citations or 50 a year), a journal article outside UTD 24, marketing and flagship journals with fewer than 100 citations (50 a year), or an arXiv preprint under 20 pages. The paper scan treats every paper listed here as already reviewed, so it will not propose them again.
+Papers taken out of the collection under the Scope and evidence rules in [docs/curation-rules.md](../docs/curation-rules.md): no marketing setting and not human-simulation research that clears the bar (a peer-reviewed venue, or at least 100 citations or 50 a year), a journal article outside UTD 24, marketing and flagship journals with fewer than 100 citations (50 a year), or an arXiv preprint under 20 pages. The paper scan treats every paper listed here as already reviewed, so it will not propose them again.
 
 ## 2026-11-16 scope review (revised 2026-11-17)
 

@@ -984,4 +984,4 @@ See also [Criteo Uplift](#dataset-criteo-uplift) for advertising-trial data.
 
 ## 🤝 Contributing
 
-Paper and dataset suggestions and citation corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for reference formats and data-source requirements.
+Paper and dataset suggestions and citation corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for what to include.

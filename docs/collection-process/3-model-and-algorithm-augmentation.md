@@ -1,6 +1,6 @@
 # Data collection: Model and Algorithm Augmentation (Category 3)
 
-The list is built by one pipeline that serves all three categories: a scripted search, keyword and topical filters, screening by language-model agents against written criteria, scripted inclusion rules, and a final decision by the maintainer. This document describes the pipeline and the rules that place a paper in Category 3. The settings are in `scripts/scan_config.json`, the screening criteria in `scan/criteria.md`, and the placement rules in `CONTRIBUTING.md`.
+The list is built by one pipeline that serves all three categories: a scripted search, keyword and topical filters, screening by language-model agents against written criteria, scripted inclusion rules, and a final decision by the maintainer. This document describes the pipeline and the rules that place a paper in Category 3. The settings are in `scripts/scan_config.json`, the screening criteria in `scan/criteria.md`, and the placement rules in `docs/curation-rules.md`.
 
 ## 1. Sources and time window
 
@@ -54,7 +54,7 @@ Each scan screens at most 80 records. Records are ranked by a pre-screening scor
 
 ## 5. Screening
 
-A language-model screening agent reads each title and abstract against `scan/criteria.md` and `CONTRIBUTING.md`. It decides include, uncertain or exclude, gives a reason, may flag a paper as exceptionally valuable ("notable"), and assigns one of three tracks. Tracks A (consumer simulation) and B (human simulation outside marketing) lead to Category 1. Category 3 papers fall under track C, marketing methods: the paper meets the requirements for Category 3 and has a marketing task in its data or its evaluation.
+A language-model screening agent reads each title and abstract against `scan/criteria.md` and `docs/curation-rules.md`. It decides include, uncertain or exclude, gives a reason, may flag a paper as exceptionally valuable ("notable"), and assigns one of three tracks. Tracks A (consumer simulation) and B (human simulation outside marketing) lead to Category 1. Category 3 papers fall under track C, marketing methods: the paper meets the requirements for Category 3 and has a marketing task in its data or its evaluation.
 
 Category 3 is limited to papers in which the LLM enhances an existing marketing model or algorithm:
 
@@ -73,7 +73,7 @@ A marketing setting must be part of the research question, the data or the evalu
 
 ## 6. Classification
 
-A second agent places each paper in a subsection, following `CONTRIBUTING.md` and the placement of similar papers already in the list:
+A second agent places each paper in a subsection, following `docs/curation-rules.md` and the placement of similar papers already in the list:
 
 - **3.1 Performance and Limitations:** evaluations and limitations of LLM-augmented marketing models, and the risks of training on synthetic data.
 - **3.2 Methods and Improvements:** methods that augment a marketing model or algorithm with an LLM.
@@ -100,4 +100,4 @@ A script applies these rules after verification, using the verified venue, citat
 
 Each scan opens a GitHub pull request that lists the proposed and uncertain papers with a checkbox, the subsection, the venue and date, a short reason and flags (⚠️ for items to confirm, 🏫 for a business-school author). Excluded records and their reasons are kept in a details file. The maintainer ticks the papers to include and may change a subsection number.
 
-A second script then writes the ticked papers into the README in the format of `CONTRIBUTING.md`: author, quoted title, verified venue or arXiv/SSRN identifier, YYYY-MM date and a link. Dates are the first online journal publication month, or else the conference month or the first posting month of the preprint. Within each subsection, published journal and conference papers come first and unpublished papers (preprints, working papers, forthcoming papers without an online date) after them, each group from oldest to newest. The script updates the category counts and records unticked papers as rejected, so the search never proposes them again. The maintainer checks the changes and merges them.
+A second script then writes the ticked papers into the README in the format of `docs/curation-rules.md`: author, quoted title, verified venue or arXiv/SSRN identifier, YYYY-MM date and a link. Dates are the first online journal publication month, or else the conference month or the first posting month of the preprint. Within each subsection, published journal and conference papers come first and unpublished papers (preprints, working papers, forthcoming papers without an online date) after them, each group from oldest to newest. The script updates the category counts and records unticked papers as rejected, so the search never proposes them again. The maintainer checks the changes and merges them.

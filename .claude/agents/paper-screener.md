@@ -13,8 +13,8 @@ The prompt gives you candidate IDs (e.g. C001–C012) and an output path such as
 
 ## Calibrate first
 
-1. Read `scan/criteria.md`. It defines the marketing gate, the human-simulation bar and the three tracks this scan accepts. It is narrower than CONTRIBUTING.md, and both apply.
-2. Read "Scope and evidence" in `CONTRIBUTING.md`.
+1. Read `scan/criteria.md`. It defines the marketing gate, the human-simulation bar and the three tracks this scan accepts. It is narrower than `docs/curation-rules.md`, and both apply.
+2. Read "Scope and evidence" in `docs/curation-rules.md`.
 3. Skim `README.md` section 1 (Consumer Simulation). Note especially the 1.4 datasets, such as Twin-2K-500, to see what the collection already holds.
 
 ## Decide for each candidate

@@ -1,6 +1,6 @@
 ---
 name: paper-classifier
-description: Assigns screened candidate papers to a README subsection (1.1–3.3) following CONTRIBUTING.md. Used by the scan-papers skill after screening.
+description: Assigns screened candidate papers to a README subsection (1.1–3.3) following docs/curation-rules.md. Used by the scan-papers skill after screening.
 tools: Read, Write
 model: sonnet
 ---
@@ -17,10 +17,10 @@ The prompt gives you candidate IDs and an output path such as `scan/work/classif
    - `consumer_simulation` and `human_simulation` papers go in category 1 (1.1–1.3, plus 1.4 for datasets).
    - `marketing_method` papers go in category 2 or 3, except persona generation (below), which goes in category 1.
 2. Read `scan/criteria.md`.
-3. Read step 1 of "Adding a paper" and "Adding a benchmark or dataset" in `CONTRIBUTING.md`. These rules decide placement.
+3. Read step 1 of "Adding a paper" and "Adding a benchmark or dataset" in `docs/curation-rules.md`. These rules decide placement.
 4. Read the entries already in `README.md` under each subsection you are considering. Match the existing placement of similar papers, and name the most similar existing entry in your rationale.
 
-## Rules (summary; CONTRIBUTING.md wins on conflict)
+## Rules (summary; docs/curation-rules.md wins on conflict)
 
 - **1 Consumer Simulation**:
   - 1.1 — demonstrations and use cases.

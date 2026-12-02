@@ -22,7 +22,7 @@ The prompt gives you candidate IDs and an output path such as `scan/work/verify-
    - If a journal or conference version exists, cite it: venue, then `volume(issue): pages` when available, and the first online publication month. Crossref often has no `published-online` date for journals (INFORMS, Elsevier); then use the publisher's "Published online" date or the DOI's Crossref `created` date, not the print issue month.
    - Otherwise cite the preprint as `arXiv:<id>` or `SSRN <id>`, with its first posting month.
 4. Check whether the paper releases a dataset. If it does, record a short data description (data type and essential scale, human vs synthetic) and an official download link. Leave `dataset` null when no verified release exists.
-5. Find each author's affiliation as stated on the paper. `scan/criteria.md` uses it to decide whether a category 2/3 paper has a business-school author. Sources, in order:
+5. Find each author's affiliation as stated on the paper. `scan/criteria.md` uses it to decide whether a paper has a business-school author, both for the tiers and for the track B human-simulation bar. Sources, in order:
    - Crossref `affiliation` in the lookup output (often present for journals, always empty for SSRN).
    - arXiv: WebFetch `https://arxiv.org/html/<id>` (the first page lists affiliations). If there is no HTML version, use `https://arxiv.org/pdf/<id>`.
    - Journals: the publisher landing page via `https://doi.org/<doi>`.

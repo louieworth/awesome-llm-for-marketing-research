@@ -23,7 +23,9 @@ from common import (
 )
 
 CHECKBOX = re.compile(r"^- \[([ xX])\] \*\*([CU]\d{3,4})\*\* · `?(\d\.\d|\?\.\?)`?[^\n]*?(?:· \+(\d\.\d))?\s*$", re.M)
-MARKER = re.compile(r"<!-- paper-scan:(\d{4}-\d{2}-\d{2}) -->")
+# The marker names the proposals file: a scan date, optionally with a suffix for an extra scan
+# on the same day (e.g. 2026-12-02-arxiv-backfill -> scan/proposals/2026-12-02-arxiv-backfill.json).
+MARKER = re.compile(r"<!-- paper-scan:(\d{4}-\d{2}-\d{2}(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?) -->")
 DATE = re.compile(r"\((\d{4})(?:-(\d{2}))?(?:,[^)]*)?\)")
 UNPUBLISHED = re.compile(
     r"arXiv|SSRN|[Ww]orking [Pp]aper|research record|[Pp]reprint|Research Square|PsyArXiv|SocArXiv|OSF|NBER|"
@@ -120,7 +122,7 @@ def check_readme():
 def parse_review(body):
     marker = MARKER.search(body)
     if not marker:
-        sys.exit("PR body has no <!-- paper-scan:DATE --> marker")
+        sys.exit("PR body has no <!-- paper-scan:DATE[-SUFFIX] --> marker")
     ticks = {}
     for m in CHECKBOX.finditer(body):
         checked, cid, sec, ds = m.groups()

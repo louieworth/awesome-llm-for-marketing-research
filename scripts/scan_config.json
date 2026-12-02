@@ -72,6 +72,10 @@
     "European Social Survey",
     "Many Labs",
     "survey respondents",
+    "human surrogate",
+    "human surrogates",
+    "human participants",
+    "synthetic participants",
     "human respondents"
   ],
   "strong_terms": [
@@ -160,7 +164,8 @@
   },
   "backfill": {
     "min_window_days": 60,
-    "ssrn_top_per_query": 1000,
+    "ssrn_top_per_query": 250,
+    "ssrn_slice_days": 92,
     "ssrn_queries": [
       "large language model consumer",
       "large language model marketing",
@@ -177,10 +182,15 @@
       "LLM conjoint willingness to pay",
       "LLM simulate human subjects",
       "LLM public opinion survey",
+      "LLM human surrogates",
+      "LLM digital twins",
+      "large language model human participants",
+      "LLM persona simulation",
       "LLM personalization recommendation"
     ],
     "focus": {
-      "human_sim": "\\b(simulat\\w*|digital twins?|synthetic (respondents?|participants?|consumers?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|personas?|homo silicus|human (subjects?|participants?|respondents?)|survey (responses?|respondents?)|respondents?|replicat\\w*)\\b",
+      "human_sim_strong": "\\b(digital twins?|synthetic (respondents?|participants?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|homo silicus|human[- ]surrogates?|surrogates? for (humans?|human participants|human respondents))\\b",
+      "human_sim": "\\b(simulat\\w*|surrogat\\w*|digital twins?|synthetic (respondents?|participants?|consumers?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|personas?|homo silicus|human (subjects?|participants?|respondents?)|survey (responses?|respondents?)|respondents?|replicat\\w*)\\b",
       "consumer": "\\b(consumers?|customers?|shoppers?|marketing|purchas\\w*|brands?|willingness[- ]to[- ]pay|conjoint|products?|market research|advertis\\w*|pricing|preferences?|e-commerce|choices?)\\b",
       "public_data": "\\b(OpinionQA|Twin-2K-500|World Values Survey|General Social Survey|American National Election|ANES|American Trends Panel|Pew Research|European Social Survey|Many Labs)\\b",
       "marketing_core": "\\b(marketing|advertis\\w*|conjoint|willingness[- ]to[- ]pay|market research|brands?|consumer behaviou?r|consumers?)\\b"

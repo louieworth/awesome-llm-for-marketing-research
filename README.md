@@ -3,7 +3,7 @@
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
 ![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-82-4C70C8?style=for-the-badge)
-![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-45-D98757?style=for-the-badge)
+![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-43-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-21-9865C6?style=for-the-badge)
 
 </div>
@@ -472,10 +472,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Exner, Yannick, et al. "AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads." SSRN 5096969 (2025-03). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5096969)
 
-<a id="paper-knowing-me-telling-me-information-design-in-gen-ai-enabled-communication-in-digital-marketing"></a>
-
-- Hu, Lin, Xueyan Yin, and Juan Feng. "Knowing Me, Telling Me: Information Design in Gen-AI Enabled Communication in Digital Marketing." SSRN 5229032 (2025-05). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5229032)
-
 <a id="paper-comparing-llm-based-topic-modeling-and-sentiment-analysis-with-human-evaluation-of-consumer-insights"></a>
 
 - Ponnusamy, Madhumathi, Tushar Sonvani, Benjamin Traylor, and Gaurav Nanda. "Comparing Llm-Based Topic Modeling and Sentiment Analysis with Human Evaluation of Consumer Insights." SSRN 5362200 (2025-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5362200)
@@ -487,10 +483,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-llm-generated-ads-from-personalization-parity-to-persuasion-superiority"></a>
 
 - Meguellati, Elyas, et al. "LLM-Generated Ads: From Personalization Parity to Persuasion Superiority." arXiv:2512.03373 (2025-12). [[link]](https://arxiv.org/abs/2512.03373)
-
-<a id="paper-when-machines-persuade-better-than-humans-generative-ai-cognitive-constraints-and-promotional-effectiveness"></a>
-
-- Gu, Wenying, et al. "When Machines Persuade Better Than Humans: Generative AI, Cognitive Constraints, and Promotional Effectiveness." SSRN 6294798 (2026-02). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6294798)
 
 <a id="paper-will-it-click-advertising-strategy-with-generative-ai"></a>
 
@@ -572,11 +564,12 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-generative-personalization-with-textual-and-non-textual-data"></a>
 
-- Yin, Mingzhang, Ruijiang Gao, and Ziwei Cong. "Personalizing Language Models for Generative Targeting." SSRN 5329729 (2025-06). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329729)
+- Yin, Mingzhang, Ruijiang Gao, and Ziwei Cong. "Generative Personalization with Textual and Non-textual Data." SSRN 5329729 (2025-06). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329729)
 
+<a id="paper-from-what-works-to-why-it-works-knowledge-guided-fine-tuning-for-content-generation"></a>
 <a id="paper-why-it-works-can-llm-hypotheses-improve-ai-generated-marketing-content"></a>
 
-- Wang, Tong, K. Sudhir, and Hengguang Zhou. "Why it Works: Can LLM Hypotheses Improve AI Generated Marketing Content?" SSRN 5437276 (2025-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5437276)
+- Wang, Tong, K. Sudhir, and Hengguang Zhou. "From What Works to Why It Works: Knowledge-Guided Fine-Tuning for Content Generation." SSRN 5437276 (2025-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5437276)
 
 <a id="paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce"></a>
 

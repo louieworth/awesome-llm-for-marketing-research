@@ -21,7 +21,8 @@ TRACK_LABEL = {"consumer_simulation": "A consumer simulation", "human_simulation
                "public_data_simulation": "B public-data human simulation",
                "marketing_method": "C marketing method", "utd": "UTD journal"}
 TIER_LABEL = {1: "tier 1 UTD journal", 2: "tier 2 business-school author", 3: "tier 3 high impact",
-              "B-published": "bar: peer-reviewed", "B-cited": "bar: highly cited"}
+              "B-published": "bar: peer-reviewed", "B-cited": "bar: highly cited",
+              "B-business-school": "bar: business-school author"}
 
 
 def load_agent_files(pattern):
@@ -64,8 +65,7 @@ def apply_human_sim_bar(item, cfg):
     """scan/criteria.md track B: human simulation without a marketing setting. Returns True when excluded.
 
     The paper must be published in a peer-reviewed venue (verified; workshops, companion proceedings and
-    proceedings series do not count) or be influential (citations). The bar replaces the business-school
-    author tiers for this track.
+    proceedings series do not count), be influential (citations), or have a business-school author.
     """
     if item["published"] and not MINOR_VENUE.search(item["meta"]["venue"]):
         item["tier"] = "B-published"
@@ -73,11 +73,15 @@ def apply_human_sim_bar(item, cfg):
     if influential(item, cfg):
         item["tier"] = "B-cited"
         return False
+    if item.get("business_school") is True:
+        item["tier"] = "B-business-school"
+        return False
     inf = cfg["influence"]
     item.update(status="excluded", decision="exclude",
-                reason=f"Human simulation without a marketing setting needs a peer-reviewed venue or at least "
-                       f"{inf['min_citations']} citations ({inf['min_citations_per_year']} a year); this is unpublished "
-                       f"with {item.get('citations') or 0} citations. {item['reason']}")
+                reason=f"Human simulation without a marketing setting needs a peer-reviewed venue, a business-school author, "
+                       f"or at least {inf['min_citations']} citations ({inf['min_citations_per_year']} a year); this is "
+                       f"unpublished with {item.get('citations') or 0} citations and no confirmed business-school author. "
+                       f"{item['reason']}")
     return True
 
 
@@ -304,7 +308,8 @@ def render_body(doc, over_cap):
         "",
         f"Window {doc['window'][0]} → {doc['window'][1]} · fetched {fetched} · keyword matches {st.get('keyword_match', 0)}"
         f" · already listed {st.get('already_in_collection', 0)} · already screened {st.get('already_screened', 0)}"
-        f" · screened by agents {st.get('to_screen', 0)} ({st.get('over_cap', 0)} over the cap, not screened)",
+        f" · carried over from earlier scans {st.get('carried_over', 0)}"
+        f" · screened by agents {st.get('to_screen', 0)} ({st.get('over_cap', 0)} over the cap, carried into the next scan)",
         "",
         f"**Proposed {len(inc)} · uncertain {len(unc)} · excluded {len(exc)}**",
         "",
@@ -324,7 +329,7 @@ def render_body(doc, over_cap):
         out += [f"- {i['cid']} [{i['title']}]({i['url']}) — {i['reason']}" for i in exc]
         out += ["", "</details>", ""]
     if over_cap:
-        out += [f"<details><summary>⏭️ Over the screening cap, not sent to agents ({len(over_cap)})</summary>", ""]
+        out += [f"<details><summary>⏭️ Over the screening cap, carried into the next scan ({len(over_cap)})</summary>", ""]
         out += [f"- [{c['title']}]({c['url']})" for c in over_cap]
         out += ["", "</details>", ""]
     return "\n".join(out)
@@ -383,6 +388,8 @@ def main():
     if missing:
         sys.exit(f"screening output missing for: {', '.join(missing)}")
     doc = {"scan_date": cand["scan_date"], "window": cand["window"], "stats": cand["stats"], "items": items}
+    if cand.get("over_cap"):  # not screened, so not history: fetch_candidates.py carries them into the next scan
+        doc["deferred"] = cand["over_cap"]
     PROPOSALS_DIR.mkdir(parents=True, exist_ok=True)
     path = PROPOSALS_DIR / f"{cand['scan_date']}.json"
     path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")

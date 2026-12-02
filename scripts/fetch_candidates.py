@@ -116,8 +116,8 @@ def fetch_crossref(cfg, filters, since, until, query=None, limit=None):
     """
     out, cursor = [], "*"
     params = {"mailto": cfg["mailto"]} if cfg.get("mailto") else {}
-    if query:
-        params["query.bibliographic"] = query
+    if query:  # with a cursor, Crossref returns results unranked unless the sort is given explicitly
+        params.update({"query.bibliographic": query, "sort": "score", "order": "desc"})
     limit = limit or cfg["max_records"]
     filt = ",".join(filters + [f"from-created-date:{since}", f"until-created-date:{until}"])
     select = "DOI,title,abstract,author,created,posted,published-online,published-print,container-title,volume,issue,page,type"
@@ -217,6 +217,8 @@ def in_focus(c, focus):
     title, text = c["title"], f"{c['title']} {c['abstract']}"
     if focus["public_data"].search(text):
         return True
+    if focus["human_sim_strong"].search(text):  # track B: digital twins and human surrogates need no consumer term
+        return True
     if focus["human_sim"].search(text) and focus["consumer"].search(text):
         return True
     if focus["marketing_core"].search(title):
@@ -272,7 +274,8 @@ def main():
     cfg = load_config()
     llm_re = re.compile(cfg["llm_regex"], re.I)
     collection = collection_index()
-    history = history_index(scan_history(fetch_remote=not args.no_git_fetch))
+    docs = scan_history(fetch_remote=not args.no_git_fetch)
+    history = history_index(docs)
 
     until = args.until
     if args.since:
@@ -291,11 +294,17 @@ def main():
         raw += got
     if "ssrn" not in args.skip:
         if backfill:  # all SSRN DOIs over years is ~10^5 records; use targeted relevance queries
-            got = []
-            for q in cfg["backfill"]["ssrn_queries"]:
-                got += fetch_crossref(cfg["crossref"], ["prefix:10.2139"], since, until,
-                                      query=q, limit=cfg["backfill"]["ssrn_top_per_query"])
-                time.sleep(1)
+            # Relevance ranking over a multi-year window buries most papers below the per-query limit,
+            # so run every query on quarterly slices and keep the top results of each slice.
+            got, step = [], dt.timedelta(days=cfg["backfill"]["ssrn_slice_days"])
+            lo = since
+            while lo <= until:
+                hi = min(lo + step - dt.timedelta(days=1), until)
+                for q in cfg["backfill"]["ssrn_queries"]:
+                    got += fetch_crossref(cfg["crossref"], ["prefix:10.2139"], lo, hi,
+                                          query=q, limit=cfg["backfill"]["ssrn_top_per_query"])
+                    time.sleep(1)
+                lo = hi + dt.timedelta(days=1)
             got = list({c["ids"][0]: c for c in got}.values())
         else:
             got = fetch_crossref(cfg["crossref"], ["prefix:10.2139"], since, until)
@@ -338,9 +347,26 @@ def main():
             fresh.append(c)
     stats["new"] = len(fresh)
 
+    # Candidates an earlier scan left over the cap are stored as "deferred" in its proposals file.
+    # Carry them in, ahead of this window's papers, until a scan screens them.
+    seen, carried = {i for c in fresh for i in c["ids"]}, 0
+    for doc in docs.values():
+        for c in doc.get("deferred", []):
+            if not c.get("ids") or set(c["ids"]) & seen:
+                continue
+            nt = normalize_title(c["title"])
+            if is_known(c["ids"], nt, collection, history):
+                continue
+            c.update(norm_title=nt, carried_over=True)
+            c.pop("cid", None)
+            fresh.append(c)
+            seen |= set(c["ids"])
+            carried += 1
+    stats["carried_over"] = carried
+
     for c in fresh:
         c["prefilter_score"] = score(c, cfg, llm_re)
-    fresh.sort(key=lambda c: (-c["prefilter_score"], c["date"]))
+    fresh.sort(key=lambda c: (not c.get("carried_over"), -c["prefilter_score"], c["date"]))
     cap = args.max_screen or cfg["max_screen"]
     screened, skipped = fresh[:cap], fresh[cap:]
     for i, c in enumerate(screened, 1):
@@ -353,7 +379,7 @@ def main():
         "window": [since.isoformat(), until.isoformat()],
         "stats": stats,
         "candidates": screened,
-        "over_cap": [{"title": c["title"], "url": c["url"], "prefilter_score": c["prefilter_score"]} for c in skipped],
+        "over_cap": skipped,  # build_proposals.py stores these as "deferred" for the next scan
     }
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     with open(args.out, "w") as f:

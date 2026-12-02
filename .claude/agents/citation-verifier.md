@@ -27,11 +27,12 @@ The prompt gives you candidate IDs and an output path such as `scan/work/verify-
    - arXiv: WebFetch `https://arxiv.org/html/<id>` (the first page lists affiliations). If there is no HTML version, use `https://arxiv.org/pdf/<id>`.
    - Journals: the publisher landing page via `https://doi.org/<doi>`.
    - SSRN: the SSRN site is not reachable. Use WebSearch for `"<author name>" "<paper title>"` or `"<author name>" business school`, and accept an affiliation only when a university or faculty page confirms it.
+   - If the paper gives only a university name, find the author's department or appointment on a university or faculty page. Business-school status depends on the department: economics, statistics and operations research departments count, while computer science, psychology and most other departments do not.
 
    Then set `business_school`:
-   - `true` if at least one author is affiliated with a business school as defined in `scan/criteria.md`;
-   - `false` if all authors' affiliations are known and none is a business school;
-   - `null` if any author's affiliation is unknown and no known author is from a business school.
+   - `true` if at least one author is affiliated with a business school as defined in `scan/criteria.md`. The definition is broad: it includes economics, statistics (and biostatistics) and operations research, industrial engineering or management science departments;
+   - `false` if all authors' departments are known and none counts;
+   - `null` if any author's department is unknown and no known author counts.
 
 ## Output
 
@@ -63,7 +64,7 @@ Field rules:
 - `authors`: every author, in paper order, split into given and family names. Handle particles and compound surnames correctly, e.g. `{"given": "Ricardo", "family": "Dominguez-Olmedo"}`. The script formats the list.
 - `venue`:
   - Journal: `Journal Name 12(3): 45–67`, using an en dash for page ranges.
-  - Conference: e.g. `ICML 2025, PMLR 267: 100–120`.
+  - Conference: e.g. `ICML 2025, PMLR 267: 100–120`. Name the track when it is not the main track, e.g. `Findings of EMNLP 2025`, `EMNLP 2025 Industry Track`, `ICCV 2025 Workshop on …` or `Companion Proceedings of the ACM Web Conference 2025`; the tier rules treat only main-track papers at top CS venues differently.
   - Preprint: `arXiv:2510.12345` or `SSRN 5123456`.
   - Empty string if no venue is established.
 - `date`: `YYYY-MM`. If the month cannot be verified, use the best value and add an `issues` entry.

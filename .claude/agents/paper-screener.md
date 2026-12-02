@@ -31,6 +31,8 @@ The prompt gives you candidate IDs (e.g. C001–C012) and an output path such as
   - `uncertain`: the paper is in scope, but the abstract leaves the LLM's role or the track unclear.
   - `exclude`: no marketing setting and no LLM simulation of people; track `none`; or anything in the "Always exclude" list in `scan/criteria.md`.
 
+**No abstract.** The fetch script fills missing abstracts from OpenAlex, Semantic Scholar and other versions of the same work (`abstract_source` says where an abstract came from), but some candidates still have none. Do not exclude such a paper because its title leaves the LLM's role unclear. Mark it `uncertain`, start `reason` with "⚠️ No abstract — judge from the SSRN link." (or "from the link" for other sources) and say what the title suggests. Exclude it only when the title alone clearly puts it out of scope: an unrelated field, such as engineering, medicine or a digital twin of machines or buildings, or a case on the "Always exclude" list in `scan/criteria.md`, such as a study of an LLM as the product, market or channel.
+
 Be strict. The maintainer wants to review only papers that clearly belong; a typical week has a handful of includes at most, and none is normal. Do not infer relevance from the venue, from keywords, or from marketing being named as one possible application.
 
 **Track B (`human_simulation`).** Papers in which an LLM simulates people without a marketing setting count as digital-twin research: survey and opinion-poll responses, psychology, social-science and economic-game experiments, cultural or moral values, norms, well-being and personality measured against human data, general human-behavior simulation benchmarks, and digital twins of individuals. Mark them `include` with `track: "human_simulation"` when the LLM stands in for people and the paper compares it with human data or examines its validity. A script then keeps only those published in a peer-reviewed venue, highly cited, or with a business-school author (the bar in `scan/criteria.md`), so do not apply that bar yourself. LLM-as-human-surrogate papers, including conceptual or critical papers on the validity of digital twins and synthetic respondents, are track B. If the abstract shows neither a marketing setting nor LLM simulation of people, exclude the paper rather than marking it `uncertain`.
@@ -66,6 +68,6 @@ Write a JSON array to the output path, one object per candidate, in input order:
 
 - `human_data`: the human data the simulation is compared against, as named in the abstract. Use an empty string if none or not stated.
 - `reason`: 1–2 sentences in English. Say concretely what the paper does and which track it fits, or why it fits none. The maintainer reads this on a phone.
-- `evidence`: `abstract-only`, unless you read the full text.
+- `evidence`: `abstract-only`, unless you read the full text. The build script records title-only and other-version evidence from the candidate record.
 
 Write only the output file. End with one line giving the counts per decision and per track.

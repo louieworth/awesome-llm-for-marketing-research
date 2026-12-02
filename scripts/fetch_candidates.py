@@ -116,8 +116,8 @@ def fetch_crossref(cfg, filters, since, until, query=None, limit=None):
     """
     out, cursor = [], "*"
     params = {"mailto": cfg["mailto"]} if cfg.get("mailto") else {}
-    if query:
-        params["query.bibliographic"] = query
+    if query:  # with a cursor, Crossref returns results unranked unless the sort is given explicitly
+        params.update({"query.bibliographic": query, "sort": "score", "order": "desc"})
     limit = limit or cfg["max_records"]
     filt = ",".join(filters + [f"from-created-date:{since}", f"until-created-date:{until}"])
     select = "DOI,title,abstract,author,created,posted,published-online,published-print,container-title,volume,issue,page,type"
@@ -217,6 +217,8 @@ def in_focus(c, focus):
     title, text = c["title"], f"{c['title']} {c['abstract']}"
     if focus["public_data"].search(text):
         return True
+    if focus["human_sim_strong"].search(text):  # track B: digital twins and human surrogates need no consumer term
+        return True
     if focus["human_sim"].search(text) and focus["consumer"].search(text):
         return True
     if focus["marketing_core"].search(title):
@@ -291,11 +293,17 @@ def main():
         raw += got
     if "ssrn" not in args.skip:
         if backfill:  # all SSRN DOIs over years is ~10^5 records; use targeted relevance queries
-            got = []
-            for q in cfg["backfill"]["ssrn_queries"]:
-                got += fetch_crossref(cfg["crossref"], ["prefix:10.2139"], since, until,
-                                      query=q, limit=cfg["backfill"]["ssrn_top_per_query"])
-                time.sleep(1)
+            # Relevance ranking over a multi-year window buries most papers below the per-query limit,
+            # so run every query on quarterly slices and keep the top results of each slice.
+            got, step = [], dt.timedelta(days=cfg["backfill"]["ssrn_slice_days"])
+            lo = since
+            while lo <= until:
+                hi = min(lo + step - dt.timedelta(days=1), until)
+                for q in cfg["backfill"]["ssrn_queries"]:
+                    got += fetch_crossref(cfg["crossref"], ["prefix:10.2139"], lo, hi,
+                                          query=q, limit=cfg["backfill"]["ssrn_top_per_query"])
+                    time.sleep(1)
+                lo = hi + dt.timedelta(days=1)
             got = list({c["ids"][0]: c for c in got}.values())
         else:
             got = fetch_crossref(cfg["crossref"], ["prefix:10.2139"], since, until)

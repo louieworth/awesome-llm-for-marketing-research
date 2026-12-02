@@ -21,7 +21,8 @@ TRACK_LABEL = {"consumer_simulation": "A consumer simulation", "human_simulation
                "public_data_simulation": "B public-data human simulation",
                "marketing_method": "C marketing method", "utd": "UTD journal"}
 TIER_LABEL = {1: "tier 1 UTD journal", 2: "tier 2 business-school author", 3: "tier 3 high impact",
-              "B-published": "bar: peer-reviewed", "B-cited": "bar: highly cited"}
+              "B-published": "bar: peer-reviewed", "B-cited": "bar: highly cited",
+              "B-business-school": "bar: business-school author"}
 
 
 def load_agent_files(pattern):
@@ -64,8 +65,7 @@ def apply_human_sim_bar(item, cfg):
     """scan/criteria.md track B: human simulation without a marketing setting. Returns True when excluded.
 
     The paper must be published in a peer-reviewed venue (verified; workshops, companion proceedings and
-    proceedings series do not count) or be influential (citations). The bar replaces the business-school
-    author tiers for this track.
+    proceedings series do not count), be influential (citations), or have a business-school author.
     """
     if item["published"] and not MINOR_VENUE.search(item["meta"]["venue"]):
         item["tier"] = "B-published"
@@ -73,11 +73,15 @@ def apply_human_sim_bar(item, cfg):
     if influential(item, cfg):
         item["tier"] = "B-cited"
         return False
+    if item.get("business_school") is True:
+        item["tier"] = "B-business-school"
+        return False
     inf = cfg["influence"]
     item.update(status="excluded", decision="exclude",
-                reason=f"Human simulation without a marketing setting needs a peer-reviewed venue or at least "
-                       f"{inf['min_citations']} citations ({inf['min_citations_per_year']} a year); this is unpublished "
-                       f"with {item.get('citations') or 0} citations. {item['reason']}")
+                reason=f"Human simulation without a marketing setting needs a peer-reviewed venue, a business-school author, "
+                       f"or at least {inf['min_citations']} citations ({inf['min_citations_per_year']} a year); this is "
+                       f"unpublished with {item.get('citations') or 0} citations and no confirmed business-school author. "
+                       f"{item['reason']}")
     return True
 
 

@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-85-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-86-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-43-D98757?style=for-the-badge)
-![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-23-9865C6?style=for-the-badge)
+![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-24-9865C6?style=for-the-badge)
 
 </div>
 
@@ -271,6 +271,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-ai-human-hybrid-conversations-can-ai-agents-improve-discourse-quality"></a>
 
 - Chakraborty, Ishita, Xingjian You, and Shrabastee Banerjee. "AI-human hybrid conversations: Can AI Agents Improve Discourse Quality?" arXiv:2611.33459 (2026-11). [[link]](https://arxiv.org/abs/2611.33459)
+
+<a id="paper-do-ai-shopping-advisors-respond-to-price-presentation-as-people-do-a-preregistered-audit-with-a-human-benchmark"></a>
+
+- Thelen, Claudius. "Do AI Shopping Advisors Respond to Price Presentation as People Do? A Preregistered Audit with a Human Benchmark." SSRN 7701758 (2026-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7701758)
 
 <a id="paper-measuring-the-digital-twin-separating-individuation-from-population-regularity-in-llm-survey-twins"></a>
 
@@ -717,6 +721,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-autoregressive-market-basket-transformer"></a>
 
 - Hruschka, Harald. "Autoregressive Market Basket Transformer." SSRN 7727163 (2026-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727163)
+
+<a id="paper-mars-technical-report"></a>
+
+- Liu, Tong, et al. "MARS Technical Report." arXiv:2611.24006 (2026-11). [[link]](https://arxiv.org/abs/2611.24006)
 
 ### 3.3 Benchmarks and Datasets
 

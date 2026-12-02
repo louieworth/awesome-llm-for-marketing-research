@@ -60,6 +60,8 @@ git commit -m "Add <n> papers from paper scan <date>"
 git push origin "<head>"
 ```
 
+`<date>` is the name in the PR body's `paper-scan:` marker: usually the scan date, sometimes with a suffix such as `2026-12-02-arxiv-backfill`, and the proposals file has that name.
+
 If nothing was ticked, there is no README change: commit only the proposals JSON (the rejections) with message `Record paper scan <date> review: none approved`.
 
 ## 6. Report on the PR

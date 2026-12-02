@@ -13,7 +13,8 @@
   "already_screened": 33,
   "carried_over": 24,
   "to_screen": 335,
-  "over_cap": 0
+  "over_cap": 0,
+  "abstracts_refilled_after_screening": 23
  },
  "items": [
   {
@@ -1605,11 +1606,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4967461",
    "date": "2024-09-25",
    "decision": "exclude",
-   "reason": "Abstract is empty and the title points to a legal consumer-protection perspective on generative AI in marketing, with no sign of LLM simulation of people or an LLM-based marketing method.",
+   "reason": "Legal analysis of EU consumer protection law for generative-AI marketing; no LLM simulation of consumers and no LLM used as a method.",
    "track": "none",
    "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "abstract of another version (https://doi.org/10.1016/j.clsr.2025.106141)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -2426,11 +2427,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4943147",
    "date": "2024-09-01",
    "decision": "exclude",
-   "reason": "Abstract is empty; the title suggests a human-subject study of reactions to generative-AI reviews, not LLM simulation of consumers or an LLM marketing method.",
+   "reason": "Questionnaire survey of how consumers react to AI-generated reviews; the LLM is the object of study, not a simulator or a method.",
    "track": "none",
    "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "abstract of another version (https://doi.org/10.1177/21582440251357671)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -2491,26 +2492,27 @@
    "source": "ssrn",
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5184722",
    "date": "2025-04-15",
-   "decision": "exclude",
-   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue, a business-school author, or at least 100 citations (50 a year); this is unpublished with 0 citations and no confirmed business-school author. Abstract is empty; the title asks whether generative AI can replace human participants via synthetic respondents in communication-research experiments, so it is human-simulation validity work (track B).",
-   "track": "human_simulation",
-   "llm_use": "Generative AI as synthetic respondents for manipulation checks in experiments",
-   "human_data": "not stated in abstract (human participants in communication experiments)",
-   "evidence": "abstract-only",
+   "decision": "uncertain",
+   "reason": "Tests whether ChatGPT-4 synthetic respondents reproduce human manipulation-check results for corporate CSR/CSA messages and could be used to pretest stimuli. A validity study of synthetic respondents in a corporate-communication (persuasion) setting; the marketing setting is somewhat borderline and would also fit track B.",
+   "track": "consumer_simulation",
+   "llm_use": "ChatGPT-4 synthetic respondents for manipulation checks in a CSR/corporate social advocacy communication experiment",
+   "human_data": "Real participants in an online CSR/CSA communication experiment",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "excluded",
+   "status": "proposed",
    "section": "1.2",
    "dataset_section": null,
-   "classification": "Tests whether synthetic respondents can replace humans for manipulation checks in communication experiments, a validity study with no new estimator, so 1.2 (similar to Dillion et al.-style replacement questions but empirical).",
+   "classification": "Tests whether ChatGPT-4 synthetic respondents match real participants on manipulation checks for CSR/CSA messages and proposes no new estimator, so 1.2 rather than 1.1 or 1.3 (closest existing entry: Seeing Is Not Perceiving, 1.2); the abstract is a paraphrased summary.",
    "confidence": "medium",
    "verified": true,
    "published": false,
-   "verification": "Title and authors checked against Crossref (DOI 10.2139/ssrn.5184722); date is Crossref created date 2025-04-15; affiliations from OpenAlex; no published version found.",
+   "verification": "Title and authors checked against Crossref (SSRN DOI 10.2139/ssrn.5184722, created 2025-04-15) and OpenAlex; no published version found in Crossref, OpenAlex or web search; affiliations from OpenAlex, alexandria.unisg.ch and mcm.unisg.ch; SSRN page not accessed, so title capitalization is normalised from the all-caps Crossref title.",
    "issues": [
-    "Title is all caps in Crossref and the candidate; the SSRN page's casing was not viewable, so title case is an assumption",
-    "Department of both authors at the University of St. Gallen unconfirmed, so business-school status is unknown"
+    "Business-school status unconfirmed: MCM-HSG is an interdisciplinary HSG institute, and no HSG page ties it or the =mcm4 chair to the School of Management (only the =mcm4 team's office is in the SoM building, Dufourstrasse 40a); Stanoevska-Slabeva's title is in business administration (information management), which leans toward SoM",
+    "Title shown in all caps on SSRN/Crossref; title case is a normalisation",
+    "Business-school authorship not confirmed"
    ],
    "meta": {
     "title": "Can Generative AI Replace Human Participants in Communication Research? The Use of Synthetic Respondents for Manipulation Checks in Experiments",
@@ -2532,14 +2534,16 @@
    "affiliations": [
     {
      "author": "Iago Santos Muraro",
-     "affiliation": "University of St. Gallen (SIAW-HSG per OpenAlex; department unconfirmed)"
+     "affiliation": "Institute for Media and Communications Management (MCM-HSG), University of St. Gallen (OpenAlex raw string for this paper: 'SIAW-HSG, Bodanstrasse 8'; his other 2023-2025 papers give MCM-HSG, Blumenbergplatz 9)"
     },
     {
      "author": "Katarina Stanoevska-Slabeva",
-     "affiliation": "University of St. Gallen (department unconfirmed)"
+     "affiliation": "Institute for Media and Communications Management (MCM-HSG), University of St. Gallen; Institutsleitende Direktorin and head of chair =mcm4 (digital communication); titled Titularprofessorin fuer Betriebswirtschaftslehre, insbesondere Informationsmanagement"
     }
    ],
-   "business_school": null
+   "business_school": null,
+   "tier": 2,
+   "anchor": "paper-can-generative-ai-replace-human-participants-in-communication-research-the-use-of-synthetic-respondents-for-manipulation-checks-in-experiments"
   },
   {
    "cid": "C077",
@@ -2553,11 +2557,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5420076",
    "date": "2025-09-08",
    "decision": "exclude",
-   "reason": "Abstract is empty; the title suggests an experiment on how empathetic voice assistants affect consumers, which is not LLM simulation of people or a marketing method.",
+   "reason": "Human-subject experiments on AI empathy and persuasion in voice assistants; the LLM is the stimulus, not a simulator of consumers.",
    "track": "none",
    "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4526,11 +4530,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4778082",
    "date": "2024-03-29",
    "decision": "exclude",
-   "reason": "Studies how human consumers react to undisclosed generative AI in online reviews; the LLM does not simulate people and is not a method. No abstract given.",
+   "reason": "Human experiments on consumer reactions to perceived ChatGPT-written reviews; the LLM is the object of study only.",
    "track": "none",
-   "llm_use": "none (human consumers react to perceived AI use in reviews)",
+   "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4636,11 +4640,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4919039",
    "date": "2024-08-07",
    "decision": "exclude",
-   "reason": "Qualitative study of ethics of adopting GenAI for brand content creation; no abstract, and no sign of an LLM method or consumer simulation.",
+   "reason": "Qualitative comparative analysis of AI ethics guidelines for GenAI brand content; no LLM simulation or LLM-based method.",
    "track": "none",
-   "llm_use": "none stated",
+   "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "abstract of another version (https://doi.org/10.3389/fcomm.2025.1523077)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4682,11 +4686,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5041615",
    "date": "2024-12-02",
    "decision": "exclude",
-   "reason": "Geospatial digital twin knowledge representation; unrelated to marketing or people simulation.",
+   "reason": "LLM-driven knowledge graph for geospatial digital twins (earthquake events); not a marketing setting and no simulation of people.",
    "track": "none",
-   "llm_use": "LLM builds knowledge graph for geospatial digital twins",
+   "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "abstract of another version (https://doi.org/10.1016/j.jag.2025.104527)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4704,11 +4708,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5047908",
    "date": "2024-12-08",
    "decision": "exclude",
-   "reason": "No abstract; title suggests a consumer study of human vs. AI-made artworks, where generative AI is the stimulus rather than a simulator of consumers.",
+   "reason": "Consumer experiments on preferences for human-made vs AI-generated art; the LLM or generative AI is the object of study, not a simulator or method.",
    "track": "none",
    "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4748,11 +4752,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5226782",
    "date": "2025-04-22",
    "decision": "exclude",
-   "reason": "No abstract; title suggests an analytical model of generative AI in retail platform operations (supplier effort, consumer skepticism), with the LLM as the studied technology, not a simulator or method.",
+   "reason": "Game-theoretic model of suppliers and a platform adopting generative AI; the LLM is the studied product, not a consumer simulator or a marketing method.",
    "track": "none",
-   "llm_use": "",
+   "llm_use": "GAI adoption is a variable in a game-theoretic model",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4792,11 +4796,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5277508",
    "date": "2025-05-31",
    "decision": "exclude",
-   "reason": "LLM-assisted digital twin for nuclear reactor monitoring; unrelated to marketing or simulating people.",
+   "reason": "Engineering digital twin of a nuclear reactor with an LLM agent; no marketing setting and no simulation of people.",
    "track": "none",
-   "llm_use": "",
+   "llm_use": "LLM agent for nuclear reactor monitoring",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "abstract of another version (https://doi.org/10.1016/j.pnucene.2025.106172)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4814,11 +4818,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5296782",
    "date": "2025-06-16",
    "decision": "exclude",
-   "reason": "No abstract; a discussion of generative AI and brand storytelling in Italian SMEs, with no evidence of a substantive LLM method or simulation.",
+   "reason": "Conceptual discussion of risks of generative AI for brand storytelling in Italian SMEs; no substantive LLM method, simulation or evaluation.",
    "track": "none",
-   "llm_use": "",
+   "llm_use": "Generative AI discussed conceptually for brand storytelling",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4836,15 +4840,55 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5316597",
    "date": "2025-06-25",
    "decision": "exclude",
-   "reason": "No abstract; generative AI productivity in social media marketing, with no evidence in the title or abstract of a content-generation or analysis method that clearly fits track C.",
-   "track": "none",
-   "llm_use": "",
-   "human_data": "",
-   "evidence": "abstract-only",
+   "reason": "No business-school author and limited impact (0 citations); affiliations: City St George's, University of London (department not confirmed; City Research Online files the paper under School of Communication & Creativity, Department of Media, Culture & Creative Industries); City St George's, University of London (Department of Sociology and Criminology / Media and Communication) and University College Dublin (School of Information and Communication Studies). Interviews plus an experiment where ChatGPT produces social media marketing strategies, rated for brand fit and flexibility. It is a marketing content task (category 2), but mainly a productivity and employment study, so it may be too thin as a method paper.",
+   "track": "marketing_method",
+   "llm_use": "ChatGPT generates social media marketing strategies for two companies",
+   "human_data": "Interviews with 20 social media professionals",
+   "evidence": "abstract of another version (https://doi.org/10.1080/13527266.2025.2525913)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "excluded"
+   "status": "excluded",
+   "section": "2.1",
+   "dataset_section": null,
+   "classification": "Interviews plus an experiment evaluating the quality and limits of ChatGPT-generated social media marketing strategies is market-outcome evidence like Fang et al. on generative AI and sales productivity (2.1), not a new method for 2.2.",
+   "confidence": "medium",
+   "verified": true,
+   "published": true,
+   "verification": "Title, authors and online date (2025-07) checked against Crossref for the T&F DOI; SSRN 5316597 is the working-paper version (Crossref, same title); affiliations from Crossref, City Research Online and web search; T&F page returned 403.",
+   "issues": [
+    "Volume, issue and article number not available (Crossref lists pages 1-20 only; online-first), so venue has no volume(issue): pages",
+    "Gastmann's department is not individually confirmed; business_school=false rests on the paper-level City Research Online classification and Bastos's profiles"
+   ],
+   "meta": {
+    "title": "Strategising with generative AI: Productivity gains in social media marketing",
+    "authors": [
+     {
+      "given": "Joel",
+      "family": "Gastmann"
+     },
+     {
+      "given": "Marco",
+      "family": "Bastos"
+     }
+    ],
+    "venue": "Journal of Marketing Communications",
+    "date": "2025-07",
+    "url": "https://doi.org/10.1080/13527266.2025.2525913"
+   },
+   "dataset": null,
+   "affiliations": [
+    {
+     "author": "Joel Gastmann",
+     "affiliation": "City St George's, University of London (department not confirmed; City Research Online files the paper under School of Communication & Creativity, Department of Media, Culture & Creative Industries)"
+    },
+    {
+     "author": "Marco Bastos",
+     "affiliation": "City St George's, University of London (Department of Sociology and Criminology / Media and Communication) and University College Dublin (School of Information and Communication Studies)"
+    }
+   ],
+   "business_school": false,
+   "tier": 2
   },
   {
    "cid": "C152",
@@ -4857,16 +4901,90 @@
    "source": "ssrn",
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5320701",
    "date": "2025-06-25",
-   "decision": "exclude",
-   "reason": "No abstract; an agenda or review of generative AI in marketing research and education, with no simulation or method.",
-   "track": "none",
+   "decision": "uncertain",
+   "reason": "⚠️ No abstract — judge from the SSRN link. The title points to an agenda on generative AI in marketing research and education, which may cover synthetic respondents (track A) or LLM research methods (track C), or may be a conceptual piece with neither.",
+   "track": "",
    "llm_use": "",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "title-only (no abstract found)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "excluded"
+   "status": "proposed",
+   "section": "1.1",
+   "dataset_section": null,
+   "classification": "Placed from the title only: a conceptual agenda on generative AI opportunities and challenges for marketing research and education, closest to 1.1 use-case overviews such as The Case for Synthetic Data, with 1.2 as the alternative if it turns out validity-centered.",
+   "confidence": "low",
+   "verified": true,
+   "published": false,
+   "verification": "Title, authors and date checked against Crossref (SSRN DOI 10.2139/ssrn.5320701, created 2025-06-25) and OpenAlex; no published version found; affiliations from OpenAlex and university staff pages; no abstract or full text accessed.",
+   "issues": [
+    "Author name 'Aliana Leong Man Wai' is split differently across sources (Crossref: Aliana Leong / Man Wai; OpenAlex: Aliana Man Wai Leong); SSRN page not accessible",
+    "business_school=true rests on Rahimi's Wolverhampton Business School staff page, not on an affiliation stated on the paper; the other authors are in hospitality schools or unconfirmed",
+    "Abstract unavailable (no abstract in any accessible source), so scope (LLM use) cannot be judged from an abstract"
+   ],
+   "meta": {
+    "title": "Reimagining Research and Education in Marketing: Generative Ai's Opportunities, Challenges, and Future Agenda",
+    "authors": [
+     {
+      "given": "Roya",
+      "family": "Rahimi"
+     },
+     {
+      "given": "Aliana Leong",
+      "family": "Man Wai"
+     },
+     {
+      "given": "Jing Yi",
+      "family": "Bai"
+     },
+     {
+      "given": "Fevzi",
+      "family": "Okumus"
+     },
+     {
+      "given": "Tarik",
+      "family": "Dogru"
+     },
+     {
+      "given": "Prashant",
+      "family": "Pillai"
+     }
+    ],
+    "venue": "SSRN 5320701",
+    "date": "2025-06",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5320701"
+   },
+   "dataset": null,
+   "affiliations": [
+    {
+     "author": "Roya Rahimi",
+     "affiliation": "University of Wolverhampton Business School (staff page: Professor/Reader in Marketing and Leisure Management; recent profile lists Faculty of Arts, Business and Social Sciences)"
+    },
+    {
+     "author": "Aliana Leong Man Wai",
+     "affiliation": "Macau University of Science and Technology (faculty not confirmed)"
+    },
+    {
+     "author": "Jing Yi Bai",
+     "affiliation": "Macau University of Science and Technology (faculty not confirmed)"
+    },
+    {
+     "author": "Fevzi Okumus",
+     "affiliation": "Rosen College of Hospitality Management, University of Central Florida (since 2025 University of South Carolina, School of Hospitality and Tourism Management)"
+    },
+    {
+     "author": "Tarik Dogru",
+     "affiliation": "Dedman School of Hospitality, Florida State University"
+    },
+    {
+     "author": "Prashant Pillai",
+     "affiliation": "University of Wolverhampton (school not confirmed)"
+    }
+   ],
+   "business_school": true,
+   "tier": 2,
+   "anchor": "paper-reimagining-research-and-education-in-marketing-generative-ais-opportunities-challenges-and-future-agenda"
   },
   {
    "cid": "C153",
@@ -4880,11 +4998,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5325152",
    "date": "2025-06-26",
    "decision": "exclude",
-   "reason": "No abstract; title suggests a platform-strategy model of deploying an LLM against consumer perception bias, so the LLM is the studied product, not a simulator or method.",
+   "reason": "Analytical supply-chain model of a platform deciding whether to deploy an LLM; the LLM is the studied product, with no simulation or method use.",
    "track": "none",
-   "llm_use": "",
+   "llm_use": "Platform LLM adoption in an analytical model",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4972,11 +5090,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5341622",
    "date": "2025-07-28",
    "decision": "exclude",
-   "reason": "Systematic literature review of how generative AI affects consumer experiences; no LLM simulation of consumers and no LLM-based marketing method.",
+   "reason": "Systematic review of how generative AI affects consumers; it neither simulates consumers with an LLM nor uses an LLM as a marketing method.",
    "track": "none",
-   "llm_use": "",
+   "llm_use": "Not applicable; literature review of consumer responses to generative AI",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -4993,62 +5111,16 @@
    "source": "ssrn",
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5367123",
    "date": "2025-07-30",
-   "decision": "uncertain",
-   "reason": "Title suggests an analysis of GenAI-generated marketing content and its homogenization, possibly marketing content analysis; no abstract, so the LLM's role and track are unclear. Authors include S. Alex Yang (LBS).",
-   "track": "marketing_method",
-   "llm_use": "Generative AI used to create digital marketing content (abstract missing)",
+   "decision": "exclude",
+   "reason": "Natural experiment on how the Italian ChatGPT ban changed the similarity of restaurants' Instagram content; it studies the effect of generative AI use, not an LLM method or a simulation.",
+   "track": "none",
+   "llm_use": "ChatGPT access studied as a treatment (natural experiment)",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "proposed",
-   "section": "2.1",
-   "dataset_section": null,
-   "classification": "No abstract; the title suggests empirical evidence on how generative AI homogenizes digital marketing content, a market-effects study like Exner et al.'s AI-generated ads, so 2.1 rather than 2.2.",
-   "confidence": "low",
-   "verified": true,
-   "published": false,
-   "verification": "Title, authors and date (Crossref created 2025-07-30) checked against Crossref; affiliations from OpenAlex (all London Business School); no published version found in Crossref.",
-   "issues": [],
-   "meta": {
-    "title": "Generative AI and Content Homogenization: The Case of Digital Marketing",
-    "authors": [
-     {
-      "given": "Chaoran",
-      "family": "Liu"
-     },
-     {
-      "given": "Tong",
-      "family": "Wang"
-     },
-     {
-      "given": "S. Alex",
-      "family": "Yang"
-     }
-    ],
-    "venue": "SSRN 5367123",
-    "date": "2025-07",
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5367123"
-   },
-   "dataset": null,
-   "affiliations": [
-    {
-     "author": "Chaoran Liu",
-     "affiliation": "London Business School"
-    },
-    {
-     "author": "Tong Wang",
-     "affiliation": "London Business School"
-    },
-    {
-     "author": "S. Alex Yang",
-     "affiliation": "London Business School"
-    }
-   ],
-   "business_school": true,
-   "tier": 2,
-   "anchor": "paper-generative-ai-and-content-homogenization-the-case-of-digital-marketing"
+   "status": "excluded"
   },
   {
    "cid": "C159",
@@ -5062,18 +5134,18 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5386443",
    "date": "2025-08-12",
    "decision": "uncertain",
-   "reason": "Title suggests a discussion of GenAI for market research, possibly covering synthetic respondents, but it may be a conceptual overview; no abstract, so the track is unclear.",
+   "reason": "Literature review of generative AI in marketing research that includes synthetic respondents and recommends validating them against real samples. It is a broad overview with no original simulation, so it is unclear whether it belongs, and the summary is only partial.",
    "track": "consumer_simulation",
-   "llm_use": "Generative AI in marketing research (abstract missing)",
+   "llm_use": "Literature review covering synthetic respondents, content generation, customer service and B2B automation",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
    "status": "proposed",
-   "section": "1.1",
+   "section": "1.2",
    "dataset_section": null,
-   "classification": "Conceptual overview of GenAI opportunities, limitations and ethics in marketing research with no abstract, closest to Sambandam and Netzer's 'The Case for Synthetic Data' in 1.1; 1.2 rejected because it is not a validity-centered study.",
+   "classification": "Literature review of generative AI in marketing research that weighs the accuracy, cost and ethics of synthetic respondents and recommends validating them against real samples, so a validity-centered review (1.2) rather than 1.1, though only part of it concerns consumer simulation and the summary is paraphrased.",
    "confidence": "low",
    "verified": true,
    "published": true,
@@ -5126,11 +5198,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5622397",
    "date": "2025-10-18",
    "decision": "exclude",
-   "reason": "Studies the effect of firms' generative AI adoption on consumer complaints in financial firms; it does not simulate consumers or augment a marketing method.",
+   "reason": "A difference-in-differences study of how firms' generative AI adoption affects consumer complaints; the LLM only measures adoption and does not simulate consumers or serve as a marketing method.",
    "track": "none",
-   "llm_use": "",
+   "llm_use": "LLMs and text analysis measure financial firms' generative AI integration",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -5170,11 +5242,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5529638",
    "date": "2025-10-21",
    "decision": "uncertain",
-   "reason": "Title suggests LLMs replacing or reversing marketing decision calculus, possibly a conceptual essay; no abstract, so the LLM's role is unclear.",
+   "reason": "⚠️ No abstract — judge from the SSRN link. Title suggests LLMs replacing or reversing marketing decision calculus, possibly a conceptual essay; no abstract, so the LLM's role is unclear.",
    "track": "marketing_method",
    "llm_use": "LLMs for marketing managers' decisions (abstract missing)",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "title-only (no abstract found)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -5243,25 +5315,26 @@
    "source": "ssrn",
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5901742",
    "date": "2025-12-12",
-   "decision": "exclude",
-   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue, a business-school author, or at least 100 citations (50 a year); this is unpublished with 0 citations and no confirmed business-school author. Title says LLM agents are tested on whether they replicate attention-driven human trading and find them hyper-rational; an LLM-as-human-surrogate validity test in finance, so track B. No abstract is available, so this rests on the title.",
+   "decision": "include",
+   "reason": "Tests whether LLM agents can stand in for human investors under attention shocks and finds they diverge from human behavior (reversed disposition effect, reduced buying). This is a validity study of LLM human simulation outside marketing (track B).",
    "track": "human_simulation",
-   "llm_use": "LLM agents simulate attention-driven retail traders",
-   "human_data": "Human trading behavior (not stated in the abstract)",
-   "evidence": "abstract-only",
+   "llm_use": "96 GPT-4-family agents act as retail investors in behavioral finance experiments",
+   "human_data": "Human retail investor behavior (attention-driven buying, disposition effect)",
+   "evidence": "full-text",
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "excluded",
+   "status": "proposed",
    "section": "1.2",
    "dataset_section": null,
-   "classification": "Tests whether LLM agents replicate attention-driven human trading and finds them hyper-rational, a validity study like Liu et al. 'LLMs Assume People are More Rational' in 1.2, with no new method.",
-   "confidence": "medium",
+   "classification": "Tests whether LLM agents replicate human retail-investor behavior and finds systematic divergences (reversed disposition effect); the NDD model is explanatory, so this is a validity study (1.2) rather than 1.3, similar to Large Language Models Assume People are More Rational than We Really are.",
+   "confidence": "high",
    "verified": true,
    "published": false,
-   "verification": "Title and author checked against Crossref and OpenAlex; date is the Crossref created date of the SSRN DOI (2025-12-12); a Research Square version (2026-04) exists; abstract and paper not read.",
+   "verification": "Title and author checked against Crossref for the SSRN DOI (created 2025-12-12) and the Research Square preprint (posted 2026-04-23, same title and author); I read the Research Square PDF text, which has no code or data availability statement; affiliation from the paper and the Cal Lutheran faculty page.",
    "issues": [
-    "Department of the sole author at California Lutheran University not verified, so business-school status is unknown"
+    "Faculty-page match to the author assumes the same John Garcia (finance, School of Management); the paper itself states only California Lutheran University",
+    "SSRN posting date is 2025-12-12 per Crossref, one search result shows Dec 10, 2025 (same month)"
    ],
    "meta": {
     "title": "Homo Silicus is Hyper-Rational: Why LLM Agents Fail to Replicate Attention-Driven Trading",
@@ -5279,10 +5352,12 @@
    "affiliations": [
     {
      "author": "John Garcia",
-     "affiliation": "California Lutheran University (department not found)"
+     "affiliation": "California Lutheran University (Research Square and SSRN); faculty page: Finance, School of Management (DBA, Creighton)"
     }
    ],
-   "business_school": null
+   "business_school": true,
+   "tier": "B-business-school",
+   "anchor": "paper-homo-silicus-is-hyper-rational-why-llm-agents-fail-to-replicate-attention-driven-trading"
   },
   {
    "cid": "C165",
@@ -5318,11 +5393,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5970054",
    "date": "2025-12-26",
    "decision": "exclude",
-   "reason": "Estimates consumer preferences for LLMs from LMArena votes; the LLM is the product being studied, not a simulator or a method.",
+   "reason": "Estimates a demand model for LLMs from LMArena pairwise votes. The LLM is the product being studied, not a simulator or a marketing method, so it falls under 'Always exclude'.",
    "track": "none",
-   "llm_use": "",
+   "llm_use": "LLMs are the product whose demand is estimated",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -5362,24 +5437,25 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5967255",
    "date": "2026-01-05",
    "decision": "exclude",
-   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue, a business-school author, or at least 100 citations (50 a year); this is unpublished with 0 citations and no confirmed business-school author. Title indicates a validity study of LLM digital twins against human psychometric measures, so it fits track B and possibly track A. No abstract is available, so this rests on the title.",
+   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue, a business-school author, or at least 100 citations (50 a year); this is unpublished with 0 citations and no confirmed business-school author. Builds a construct-validity framework and benchmarks LLM digital twins against human data on personality, heuristics and narratives. No marketing setting, so it fits track B.",
    "track": "human_simulation",
-   "llm_use": "LLM-based digital twins of individuals evaluated with psychometric comparability",
-   "human_data": "Human psychometric responses (not stated in the abstract)",
-   "evidence": "abstract-only",
+   "llm_use": "LLM-based digital twins replace human respondents in psychometric, decision-making, personality and word-association tasks",
+   "human_data": "Human gold-standard responses across word association, decision-making, Big Five and free-text tasks",
+   "evidence": "abstract of another version (https://doi.org/10.31234/osf.io/965yg_v2)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
    "status": "excluded",
    "section": "1.2",
    "dataset_section": null,
-   "classification": "Psychometric comparability test of LLM digital twins against human responses is a validity study (similar to Peng et al. 'Digital twins are funhouse mirrors') rather than a new method, so 1.2 not 1.3.",
+   "classification": "Benchmarks LLM digital twins against human gold standards on personality, heuristics and narratives to assess psychometric validity (cf. 'Digital twins are funhouse mirrors'); the construct-validity framework is an evaluation lens rather than a new estimator, so 1.2 rather than 1.3.",
    "confidence": "medium",
    "verified": true,
    "published": false,
-   "verification": "Title and authors checked against Crossref and OpenAlex; affiliations from OpenAlex and a search snippet of the arXiv PDF; SSRN date is Crossref created 2026-01-05, while the OSF/arXiv versions were posted earlier (2025-12).",
+   "verification": "Title, authors and affiliations checked on the arXiv v1 PDF and abstract page (v1 submitted 2025-12-22, v2 2026-06-26) and Crossref for the SSRN and OSF records; no journal version found; the paper reuses existing public datasets (SWOW, Twin-2K-500, COVID-Dynamic) and releases no new data.",
    "issues": [
-    "Same work was posted earlier on OSF/arXiv (2025-12-22/23), so the first posting month is 2025-12 rather than SSRN's 2026-01; maintainer to choose canonical version"
+    "arXiv title uses a hyphen (LLM-Based), OSF uses an en dash; SSRN and arXiv versions are the same work, so the preprint is cited as arXiv with the SSRN page as another version",
+    "Page count not checked (arXiv papers need at least 20 pages)"
    ],
    "meta": {
     "title": "Psychometric Comparability of LLM-Based Digital Twins",
@@ -5393,22 +5469,23 @@
       "family": "Ma"
      }
     ],
-    "venue": "SSRN 5967255",
-    "date": "2026-01",
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5967255"
+    "venue": "arXiv:2601.14264",
+    "date": "2025-12",
+    "url": "https://arxiv.org/abs/2601.14264"
    },
    "dataset": null,
    "affiliations": [
     {
      "author": "Yufei Zhang",
-     "affiliation": "School of Journalism and Communication, Nanjing University"
+     "affiliation": "Computational Communication Collaboratory, School of Journalism and Communication, Nanjing University"
     },
     {
      "author": "Zhihao Ma",
-     "affiliation": "School of Journalism and Communication, Nanjing University"
+     "affiliation": "Computational Communication Collaboratory, School of Journalism and Communication, Nanjing University"
     }
    ],
-   "business_school": false
+   "business_school": false,
+   "pages": null
   },
   {
    "cid": "C169",
@@ -5422,18 +5499,18 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6060957",
    "date": "2026-01-20",
    "decision": "uncertain",
-   "reason": "Title says LLMs are integrated into marketing mix modeling, which could be category 3 model augmentation, but the abstract is empty so the LLM's role is unclear.",
+   "reason": "Marketing mix modeling framework in which the predictive model is XGBoost and the LLM only explains outputs and recommends budgets. It may be category 3 augmentation, but the LLM's role looks minor next to classic ML, so the maintainer should decide.",
    "track": "marketing_method",
-   "llm_use": "LLMs integrated with ML and XAI in marketing mix modeling (abstract empty)",
+   "llm_use": "A Claude-based module turns XGBoost/SHAP marketing mix model outputs into natural-language insights and budget recommendations",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "abstract of another version (https://doi.org/10.1145/3819836.3819889)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
    "status": "proposed",
    "section": "3.2",
    "dataset_section": null,
-   "classification": "Integrates ML, XAI and LLMs into marketing mix modeling, an LLM-augmented existing marketing model, and the title frames it as a method, so 3.2 rather than 3.1 (abstract empty).",
+   "classification": "Proposes an MMM framework in which a Claude module turns XGBoost/SHAP marketing mix model outputs into insights and budget recommendations, so the LLM augments an existing marketing model (cf. 'Infusing Organizational Memory in Marketing Analytics with LLM-Enhanced AutoML'); the LLM role is thin and could instead be argued out of scope or 2 as content generation, so the maintainer should check.",
    "confidence": "low",
    "verified": true,
    "published": false,
@@ -5485,11 +5562,11 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6124026",
    "date": "2026-01-26",
    "decision": "uncertain",
-   "reason": "Title points to testing policies for GenAI-generated marketing creatives, possibly a bandit-style marketing method, but with no abstract the LLM's role is unclear.",
+   "reason": "⚠️ No abstract — judge from the SSRN link. Title points to testing policies for GenAI-generated marketing creatives, possibly a bandit-style marketing method, but with no abstract the LLM's role is unclear.",
    "track": "marketing_method",
    "llm_use": "Generative-AI-assisted marketing content with budgeted creative testing policies (abstract empty)",
    "human_data": "",
-   "evidence": "abstract-only",
+   "evidence": "title-only (no abstract found)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
@@ -5537,24 +5614,24 @@
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6078686",
    "date": "2026-01-28",
    "decision": "exclude",
-   "reason": "No business-school author and limited impact (0 citations); affiliations: Department of Statistics, University of Chicago; School of Operations Research and Information Engineering, Cornell University. Title indicates a study of how much LLM-generated synthetic data to combine with human data in market research, i.e. synthetic respondents; no abstract, so judged from the title.",
+   "reason": "No business-school author and limited impact (0 citations); affiliations: Department of Statistics, University of Chicago (as listed in SSRN metadata via OpenAlex); School of Operations Research and Information Engineering, Cornell University (as listed in SSRN metadata via OpenAlex; Xin was previously at Chicago Booth, joined Cornell ORIE July 2025). Derives a closed-form rule for how much LLM-generated synthetic data to blend into a market research study and tests it on a vaccine preference dataset. It is a methods paper on synthetic respondents in market research (track A). The abstract is a partial search summary.",
    "track": "consumer_simulation",
-   "llm_use": "LLM-generated synthetic data used in market research (abstract empty)",
-   "human_data": "",
-   "evidence": "abstract-only",
+   "llm_use": "LLM-generated synthetic data is mixed with human responses in market research",
+   "human_data": "Real-world vaccine preference dataset",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
    "status": "excluded",
    "section": "1.3",
    "dataset_section": null,
-   "classification": "Determines how much LLM-generated data to use alongside human data in market research, an estimator-style question like Huang et al. 'How Many Human Survey Respondents is an LLM Worth', so 1.3 rather than 1.2 (judged from the title).",
-   "confidence": "medium",
+   "classification": "Derives a closed-form rule for the proportion of LLM synthetic data to blend with human responses and validates it on simulated and vaccine-preference data (cf. 'Learning a Size-Weight Frontier for Synthetic-Augmented Inference'), an explicit estimator-style innovation, so 1.3 rather than 1.2.",
+   "confidence": "high",
    "verified": true,
    "published": false,
-   "verification": "Title and authors checked against Crossref (DOI 10.2139/ssrn.6078686, created 2026-01-28); affiliations from OpenAlex's SSRN-derived records and a Cornell profile; SSRN page not reachable.",
+   "verification": "Title and authors checked against Crossref; SSRN abstract page not accessible, so affiliations come from OpenAlex's SSRN-derived records and a Cornell/Booth faculty search; no published or arXiv version found; the vaccine preference dataset is existing, no new release.",
    "issues": [
-    "Affiliations come from OpenAlex/SSRN metadata and a faculty profile, not the paper itself; Xin was at Chicago Booth until mid-2025, so confirm his affiliation as printed on the paper (would make business_school true)"
+    "Affiliations taken from OpenAlex metadata of the SSRN record, not read on the paper itself; confirm Yin's department if business-school status matters"
    ],
    "meta": {
     "title": "Synthetic but Not Infinite: How Much LLM-Generated Data to use in Market Research",
@@ -5576,11 +5653,11 @@
    "affiliations": [
     {
      "author": "Qichuan Yin",
-     "affiliation": "Department of Statistics, University of Chicago"
+     "affiliation": "Department of Statistics, University of Chicago (as listed in SSRN metadata via OpenAlex)"
     },
     {
      "author": "Linwei Xin",
-     "affiliation": "School of Operations Research and Information Engineering, Cornell University"
+     "affiliation": "School of Operations Research and Information Engineering, Cornell University (as listed in SSRN metadata via OpenAlex; Xin was previously at Chicago Booth, joined Cornell ORIE July 2025)"
     }
    ],
    "business_school": false,
@@ -7769,25 +7846,27 @@
    "source": "ssrn",
    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5515103",
    "date": "2025-09-22",
-   "decision": "exclude",
-   "reason": "Human simulation without a marketing setting needs a peer-reviewed venue, a business-school author, or at least 100 citations (50 a year); this is unpublished with 0 citations and no confirmed business-school author. Title says it compares LLM synthetic participants with human participants across 10 decision-making experiments. The abstract is empty, so the track (possibly consumer_simulation if the choices are consumer ones) is inferred from the title.",
-   "track": "human_simulation",
-   "llm_use": "LLMs act as synthetic participants in 10 choice-behavior experiments",
-   "human_data": "10 experiments with human participants (abstract not provided)",
-   "evidence": "abstract-only",
+   "decision": "uncertain",
+   "reason": "Compares nine LLM synthetic-participant experiments with a human experiment on choice-set size, covering purchasing and satisfaction. It is a validity study of synthetic consumers for choice behavior (track A).",
+   "track": "consumer_simulation",
+   "llm_use": "LLM synthetic participants replicate a choice-overload experiment (stopping, tasting, purchasing, satisfaction) across models and prompts",
+   "human_data": "Baseline online experiment with human participants",
+   "evidence": "search summary of the SSRN page (paraphrased)",
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "excluded",
+   "status": "proposed",
    "section": "1.2",
    "dataset_section": null,
-   "classification": "Compares LLM synthetic participants with humans across 10 choice-behavior experiments (abstract empty, judged from title), a behavioral validity study like Cui et al.'s large-scale replication of scenario-based experiments, so 1.2 rather than 1.3.",
-   "confidence": "medium",
+   "classification": "Compares nine LLM synthetic-participant choice-overload experiments with a human baseline across models and prompts, which is a behavioral validity study with no new method (cf. 'Prompt architecture induces methodological artifacts'), so 1.2 rather than 1.3.",
+   "confidence": "high",
    "verified": true,
    "published": false,
-   "verification": "Title, author and month checked against Crossref (created 2025-09-22); affiliations from OpenAlex raw strings only.",
+   "verification": "Title and author checked against Crossref and a search result for the SSRN page; no journal or arXiv version found; affiliations from OpenAlex raw strings only.",
    "issues": [
-    "Affiliation is LSE and Microsoft per OpenAlex only; LSE department not confirmed, so business_school=false is provisional"
+    "Department at LSE not confirmed (the LSE Psychology and Behavioural Science MSc thesis found was not tied to her); not confirmed as a thesis",
+    "Month: Crossref created 2025-09-22, but a search snippet says the SSRN page is dated July 24, 2025 (probably the written date); posting month not verified",
+    "Business-school authorship not confirmed"
    ],
    "meta": {
     "title": "Can Large Language Models Mimic Human Decision-Making Behavior? A Study of 10 Experiments with Human and Synthetic Participants on Choice Behavior",
@@ -7805,10 +7884,12 @@
    "affiliations": [
     {
      "author": "Katherine Hallen",
-     "affiliation": "London School of Economics; Microsoft Corporation"
+     "affiliation": "London School of Economics, UK; Microsoft Corporation, Redmond (raw OpenAlex affiliation strings; department not confirmed)"
     }
    ],
-   "business_school": false
+   "business_school": null,
+   "tier": 2,
+   "anchor": "paper-can-large-language-models-mimic-human-decision-making-behavior-a-study-of-10-experiments-with-human-and-synthetic-participants-on-choice-behavior"
   },
   {
    "cid": "C249",

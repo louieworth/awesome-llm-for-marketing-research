@@ -33,7 +33,7 @@ Papers in which LLMs simulate people without a marketing setting are treated as 
 
 - be published in a peer-reviewed venue: a journal, or the main proceedings or Findings of a major conference (workshops, companion proceedings and proceedings series do not count), **or**
 - be highly cited: at least 100 citations, or at least 50 a year (`influence` in `scripts/scan_config.json`), **or**
-- have at least one business-school author (see "What counts as a business school" below). This catches new digital-twin and LLM-as-human-surrogate work by marketing and information-systems researchers before it is published or cited.
+- have at least one business-school author in the broad sense defined under "What counts as a business school" below, which includes economics, statistics and operations research departments. This catches new digital-twin and LLM-as-human-surrogate work by marketing, information-systems, economics and statistics researchers before it is published or cited.
 
 Unpublished preprints and working papers below the citation bar and without a business-school author are excluded, however relevant they look. `scripts/build_proposals.py` applies the bar after citation verification, using the verified venue, the citation count and the verified affiliations. The bar replaces the business-school author tiers for track B; the length rule still applies.
 
@@ -89,11 +89,16 @@ Not track B: value-alignment papers whose aim is to align or steer the model its
 Tiers apply to tracks A and C, and every tier requires the marketing gate. Track B uses the bar above instead of the tiers.
 
 - **Tier 1, UTD 24 journals** (listed under `journal_sets.utd24` in `scripts/scan_config.json`): propose regardless of author affiliation.
-- **Tier 2, other sources** (arXiv, SSRN, conferences, other journals): at least one author must be from a business school.
+- **Tier 2, other sources** (arXiv, SSRN, conferences, other journals): at least one author must be from a business school, in the broad sense defined below (economics, statistics and operations research departments count).
   - Confirmed business-school author: propose.
   - Confirmed none: go to tier 3.
   - Cannot tell: mark uncertain and list the affiliations found.
-- **Tier 3, no business-school author** (often CS or NLP work): propose only if the paper has at least 100 citations or at least 50 a year (set under `influence` in `scan_config.json`), or the screener flags it as exceptionally valuable and says why.
+- **Tier 3, no business-school author** (often CS or NLP work): the marketing gate still applies, so a CS paper needs a real marketing setting. Propose only if one of these holds:
+  - the paper has at least 100 citations or at least 50 a year (set under `influence` in `scan_config.json`);
+  - the screener flags it as exceptionally valuable and says why;
+  - it is a main-track paper at a top computer-science venue (`cs_venues` in `scan_config.json`: ACL, EMNLP, NAACL, NeurIPS, ICML, ICLR, KDD, The Web Conference, SIGIR, WSDM, CHI, UIST, AAAI, IJCAI, CVPR, ICCV, ECCV, ACM Multimedia and ACM EC) and is not a recommender or ad-delivery paper. Findings, workshops, industry tracks, companion proceedings, demos and extended abstracts are not main track.
+
+  Recommender and ad-delivery papers do not get the venue route: the CS literature has many of them, mostly industrial engineering, so only highly cited or flagged ones are proposed. They are papers whose main contribution is a system that decides which items or ads users see or how ads are bought: recommendation, ranking, retrieval, click-through prediction, auto-bidding, budget allocation and campaign performance forecasting. Ad creative generation, ad content analysis and customer personas are not delivery papers.
 
 ## Decisions
 
@@ -107,15 +112,22 @@ Expect a handful of proposals a week at most. A week with none is normal.
 
 ## What counts as a business school
 
+"Business-school author" is used broadly here. Besides business schools, it covers economics, statistics and operations research departments, whose methods work (sample-size and inference questions for synthetic data, demand and choice models, experimentation) feeds marketing research directly. Judge the department or appointment, not the university.
+
 **Counts:**
 
 - business schools and schools of management;
 - marketing, operations, information systems, strategy, finance and accounting departments inside a business school;
+- economics departments and schools of economics, such as the Toulouse School of Economics and the New Economic School, and economists in combined social-science divisions, such as Caltech's Division of the Humanities and Social Sciences;
+- statistics departments, including biostatistics and combined departments such as mathematics and statistics, or statistics and data science;
+- operations research, industrial engineering and management science departments, such as Columbia IEOR, Cornell ORIE, Stanford MS&E and Michigan IOE;
 - for example Wharton, Booth, Kellogg, HBS, Stern, Columbia Business School, MIT Sloan, Rotman, Ivey, INSEAD, LBS, HKUST Business School, CKGSB, Peking University Guanghua and Tsinghua SEM.
 
 **Does not count:**
 
-- economics, computer science, statistics and psychology departments;
+- computer science, standalone data science, psychology, sociology, political science, communication, education and public health departments;
+- mixed schools, such as a school of economic, political and policy sciences, unless the author's own program is economics;
+- research-methods departments without statistics in their name, such as LSE's Department of Methodology;
 - corporate research labs, such as Google, Meta, Alibaba and Kuaishou.
 
 ## Always exclude (all tiers, including UTD 24)

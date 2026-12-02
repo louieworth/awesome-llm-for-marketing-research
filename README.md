@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-83-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-85-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-43-D98757?style=for-the-badge)
-![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-21-9865C6?style=for-the-badge)
+![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-23-9865C6?style=for-the-badge)
 
 </div>
 
@@ -268,6 +268,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Suchecki, Konrad, and Laurent Florès. "Answering the persona, not the person: Over-determination in the construction of synthetic respondents." arXiv:2611.27449 (2026-11). [[link]](https://arxiv.org/abs/2611.27449)
 
+<a id="paper-ai-human-hybrid-conversations-can-ai-agents-improve-discourse-quality"></a>
+
+- Chakraborty, Ishita, Xingjian You, and Shrabastee Banerjee. "AI-human hybrid conversations: Can AI Agents Improve Discourse Quality?" arXiv:2611.33459 (2026-11). [[link]](https://arxiv.org/abs/2611.33459)
+
 <a id="paper-measuring-the-digital-twin-separating-individuation-from-population-regularity-in-llm-survey-twins"></a>
 
 - Miller, Moses. "Measuring the Digital Twin: Separating Individuation from Population Regularity in LLM Survey Twins." Working paper, Reichman University (2026), no public copy yet; link goes to its citation in Netzer and Sambandam, arXiv 2609.13995 [[link]](https://arxiv.org/pdf/2609.13995#page=31)
@@ -373,6 +377,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-bias-geometry-and-the-value-of-auxiliary-data"></a>
 
 - Jasin, Stefanus, Meichun Lin, and Zijin Zhang. "Bias Geometry and the Value of Auxiliary Data." SSRN 7734298 (2026-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298)
+
+<a id="paper-training-decision-models-for-simulating-human-respondents"></a>
+
+- Wadi, Davood, and Yu Ma. "Training decision models for simulating human respondents." arXiv:2611.31613 (2026-11). [[link]](https://arxiv.org/abs/2611.31613)
 
 ### 1.4 Benchmarks and Datasets
 
@@ -682,6 +690,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Wang, Jiahui, et al. "EXPRESS: From Chit-Chat to Conversion: Cost-Efficient Conversational Recommendation via Retrospective Learning and Isolated Reflection." Production and Operations Management (2026-10). [[link]](https://doi.org/10.1177/10591478261502836)
 
+<a id="paper-correcting-the-unobserved-textual-confounding-factors-in-regression-by-bert-and-partially-linear-regression"></a>
+
+- Qiao, Mengke, and Ke-Wei Huang. "Correcting the Unobserved Textual Confounding Factors in Regression by BERT and Partially Linear Regression." Management Science (2026-11). [[link]](https://doi.org/10.1287/mnsc.2024.04758)
+
 <a id="paper-creating-synthetic-experts-with-generative-artificial-intelligence"></a>
 
 - Ringel, Daniel. "Creating Synthetic Experts with Generative Artificial Intelligence." SSRN 4542949 (2023-08). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4542949)
@@ -701,6 +713,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-eventgpt-next-event-pretraining-on-banking-customer-histories"></a>
 
 - Burakov, Denis. "EventGPT: Next-Event Pretraining on Banking Customer Histories." arXiv:2611.03302 (2026-11). [[link]](https://arxiv.org/abs/2611.03302)
+
+<a id="paper-autoregressive-market-basket-transformer"></a>
+
+- Hruschka, Harald. "Autoregressive Market Basket Transformer." SSRN 7727163 (2026-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727163)
 
 ### 3.3 Benchmarks and Datasets
 

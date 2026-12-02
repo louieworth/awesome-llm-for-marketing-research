@@ -60,7 +60,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "proposed",
+   "status": "approved",
    "section": "1.3",
    "dataset_section": null,
    "classification": "Introduces choice training to update decision-model weights via conditional maximum likelihood on historical choice microdata before inference, fitting 1.3 alongside Binz et al. (2025) and Leng, Sang, and Agarwal (2026) rather than 1.2.",
@@ -99,7 +99,9 @@
    "business_school": true,
    "pages": 23,
    "tier": 2,
-   "anchor": "paper-training-decision-models-for-simulating-human-respondents"
+   "anchor": "paper-training-decision-models-for-simulating-human-respondents",
+   "final_section": "1.3",
+   "final_dataset_section": null
   },
   {
    "cid": "C003",
@@ -709,7 +711,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "proposed",
+   "status": "approved",
    "section": "3.2",
    "dataset_section": null,
    "classification": "Introduces an autoregressive transformer for dynamic retail market-basket modeling and advertising marginal effects that outperforms multivariate logit and RNN benchmarks, fitting 3.2 alongside Lee (2025) and Burakov (2026) rather than 3.1.",
@@ -741,7 +743,9 @@
    ],
    "business_school": true,
    "tier": 2,
-   "anchor": "paper-autoregressive-market-basket-transformer"
+   "anchor": "paper-autoregressive-market-basket-transformer",
+   "final_section": "3.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C014",
@@ -973,7 +977,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "proposed",
+   "status": "approved",
    "section": "3.2",
    "dataset_section": null,
    "classification": "Integrates BERT text embeddings into a partially linear double-machine-learning regression with a Neyman-orthogonal loss to correct textual confounding in downstream inference, fitting 3.2 alongside Mukherjee, Chang, and Gupta (2026) rather than 2.2.",
@@ -1011,7 +1015,9 @@
    ],
    "business_school": true,
    "tier": 1,
-   "anchor": "paper-correcting-the-unobserved-textual-confounding-factors-in-regression-by-bert-and-partially-linear-regression"
+   "anchor": "paper-correcting-the-unobserved-textual-confounding-factors-in-regression-by-bert-and-partially-linear-regression",
+   "final_section": "3.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C025",
@@ -1843,7 +1849,7 @@
    "citations": null,
    "notable": false,
    "notable_reason": "",
-   "status": "proposed",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Benchmarks generic and persona-conditioned LLM agents against human Reddit discussions on positivity, toxicity, and semantic diversity alongside a hybrid-discussion experiment, placing it in 1.2 rather than 1.1 alongside Stamatogiannakis et al. (2025) \"How human is the machine? Evidence from 66,000 Conversations with Large Language Models.\"",
@@ -1890,7 +1896,9 @@
    "business_school": true,
    "pages": 57,
    "tier": "B-business-school",
-   "anchor": "paper-ai-human-hybrid-conversations-can-ai-agents-improve-discourse-quality"
+   "anchor": "paper-ai-human-hybrid-conversations-can-ai-agents-improve-discourse-quality",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C048",

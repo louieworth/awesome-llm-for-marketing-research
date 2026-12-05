@@ -21,7 +21,7 @@ TRACK_LABEL = {"consumer_simulation": "A consumer simulation", "human_simulation
                "public_data_simulation": "B public-data human simulation",
                "marketing_method": "C marketing method", "utd": "UTD journal"}
 TIER_LABEL = {1: "tier 1 UTD journal", 2: "tier 2 business-school author", 3: "tier 3 high impact",
-              "3-venue": "tier 3 top CS venue",
+              "3-venue": "tier 3 top CS venue", "3-industry": "tier 3 industry A/B validation",
               "B-published": "bar: peer-reviewed", "B-cited": "bar: highly cited",
               "B-business-school": "bar: business-school author"}
 
@@ -93,13 +93,22 @@ def cs_top_venue(item, cfg):
     return bool(item["published"] and re.search(cs["pattern"], venue) and not re.search(cs["not_main_track"], venue, re.I))
 
 
+def industry_experiment(item):
+    """scan/criteria.md tier 3 industry-experiment route: a track A paper with a company author whose simulated
+    consumers are checked against the outcomes of real A/B tests or field experiments. Recommender and
+    ad-delivery papers are left out, as on the venue route."""
+    return bool(item.get("track") == "consumer_simulation" and item.get("experiment_validation")
+                and item.get("industry") is True and not item.get("delivery_system"))
+
+
 def apply_tier_rules(item, cfg):
     """scan/criteria.md tiers (tracks A and C; track B uses apply_human_sim_bar). Returns True when excluded.
 
     Tier 1: UTD 24 journal papers pass regardless of affiliation.
     Tier 2: other papers need a business-school author (broad: economics, statistics and OR departments count).
     Tier 3: without one, influential (citations) or screener-flagged notable papers pass, and so do main-track
-    papers at a top CS venue unless the screener marked them as recommender or ad-delivery papers.
+    papers at a top CS venue unless the screener marked them as recommender or ad-delivery papers, and
+    industry papers that validate simulated consumers against real A/B tests (`industry_experiment`).
     """
     if item.get("track") == "human_simulation":
         return apply_human_sim_bar(item, cfg)
@@ -114,9 +123,12 @@ def apply_tier_rules(item, cfg):
     if cs_top_venue(item, cfg) and not item.get("delivery_system"):
         item["tier"] = "3-venue"
         return False
+    if industry_experiment(item):
+        item["tier"] = "3-industry"
+        return False
     if item["business_school"] is False:
         item.update(status="excluded", decision="exclude",
-                    reason=f"No business-school author, not a main-track top CS paper"
+                    reason=f"No business-school author, not a main-track top CS paper or an industry A/B-validation paper"
                            f"{' (recommender and ad-delivery papers need citations or the notable flag)' if item.get('delivery_system') else ''}, "
                            f"and limited impact ({item.get('citations') or 0} citations); "
                            f"affiliations: {affiliation_summary(item) or 'unknown'}. {item['reason']}")
@@ -178,11 +190,13 @@ def apply_journal_rule(item, cfg):
 def apply_length_rule(item, pages, cfg):
     """scan/criteria.md "Length": arXiv preprints need a minimum page count. Returns True when excluded.
 
-    Journal articles and SSRN working papers are exempt. `pages` comes from scripts/page_count.py.
+    Journal articles and SSRN working papers are exempt. Papers on the industry-experiment route need fewer
+    pages (`min_pages.industry_experiment`). `pages` comes from scripts/page_count.py.
     """
     if not item["meta"]["venue"].startswith("arXiv:"):
         return False
-    need = cfg["min_pages"]["arxiv"]
+    route = industry_experiment(item)
+    need = cfg["min_pages"]["industry_experiment" if route else "arxiv"]
     item["pages"] = pages
     if pages is None:
         item["issues"] = item["issues"] + [f"Page count not checked (arXiv papers need at least {need} pages)"]
@@ -190,7 +204,7 @@ def apply_length_rule(item, pages, cfg):
     if pages < need:
         item.update(status="excluded", decision="exclude",
                     reason=f"Only {pages} pages in the arXiv PDF, references and appendices included; "
-                           f"arXiv papers need at least {need}. {item['reason']}")
+                           f"{'industry A/B-validation' if route else 'arXiv'} papers need at least {need}. {item['reason']}")
         return True
     return False
 
@@ -240,6 +254,7 @@ def build(candidates_doc):
             "citations": cites.get(cid, c.get("citations")),
             "notable": s.get("notable", False), "notable_reason": s.get("notable_reason", ""),
             "delivery_system": s.get("delivery_system", False),
+            "experiment_validation": s.get("experiment_validation", False),
         }
         if s["decision"] == "exclude":
             item["status"] = "excluded"
@@ -265,9 +280,11 @@ def build(candidates_doc):
         item["dataset"] = v.get("dataset") if v else None
         item["affiliations"] = v.get("affiliations", []) if v else []
         item["business_school"] = v.get("business_school") if v else None
+        item["industry"] = v.get("industry") if v else None
         if cid in affil:  # backfill: affiliations checked separately from script-only verification
             item["affiliations"] = affil[cid].get("affiliations", [])
             item["business_school"] = affil[cid].get("business_school")
+            item["industry"] = affil[cid].get("industry")
         if is_known(set(c["ids"]) | ids_from_text(meta["url"]), normalize_title(meta["title"]), collection):
             item.update(status="excluded", decision="exclude",
                         reason=f"Already in the README (verified match: {meta['venue'] or meta['url']}). {item['reason']}")

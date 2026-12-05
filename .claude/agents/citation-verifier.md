@@ -34,6 +34,8 @@ The prompt gives you candidate IDs and an output path such as `scan/work/verify-
    - `false` if all authors' departments are known and none counts;
    - `null` if any author's department is unknown and no known author counts.
 
+   Also set `industry`: `true` if at least one author lists a company (a corporate research lab, a technology, retail or media company, a consultancy or a market-research firm) as an affiliation, `false` if none does. It feeds the industry-experiment route in `scan/criteria.md`.
+
 ## Output
 
 Write a JSON array to the output path:
@@ -52,6 +54,7 @@ Write a JSON array to the output path:
     "dataset": null,
     "affiliations": [{"author": "Ali Goli", "affiliation": "Foster School of Business, University of Washington"}],
     "business_school": true,
+    "industry": false,
     "checks": "Title, author order and volume, issue and pages checked against Crossref and the INFORMS page; date is the first online publication month.",
     "issues": [],
     "evidence": "abstract-only"

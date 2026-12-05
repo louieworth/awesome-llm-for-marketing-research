@@ -44,9 +44,11 @@ Be strict. The maintainer wants to review only papers that clearly belong; a typ
 
 **Journal venue.** Published articles in journals outside UTD 24, marketing and the flagship list (Nature, Science, PNAS, PNAS Nexus, Nature-branded research journals) need at least 100 citations or 50 a year; see "Journals" in `scan/criteria.md`. A script applies this after verification, so screen on the topic as usual and do not exclude a paper for its journal yourself.
 
-**Notable flag (tier 3).** Papers without a business-school author (in the broad sense of `scan/criteria.md`, which counts economics, statistics and operations research departments) are dropped later unless they are highly cited, flagged notable, or main-track papers at a top CS venue that are not recommender or ad-delivery papers. If such a paper passes the marketing gate and is exceptionally valuable for marketing research, set `notable: true` and write a one-sentence `notable_reason` in English. Examples: a dataset or benchmark the field widely uses, or a method marketing researchers clearly need. Use the flag sparingly, for perhaps one paper in fifty.
+**Notable flag (tier 3).** Papers without a business-school author (in the broad sense of `scan/criteria.md`, which counts economics, statistics and operations research departments) are dropped later unless they are highly cited, flagged notable, main-track papers at a top CS venue that are not recommender or ad-delivery papers, or company papers carrying the experiment-validation flag below. If such a paper passes the marketing gate and is exceptionally valuable for marketing research, set `notable: true` and write a one-sentence `notable_reason` in English. Examples: a dataset or benchmark the field widely uses, or a method marketing researchers clearly need. Use the flag sparingly, for perhaps one paper in fifty.
 
 **Delivery-system flag.** Set `delivery_system: true` when the paper's main contribution is a recommender or ad-delivery system, one that decides which items or ads users see or how ads are bought: LLM-based product recommendation, ranking, retrieval (including search-ad retrieval), click-through prediction, user simulators for recommender evaluation, auto-bidding, budget allocation, or ad campaign performance forecasting. Ad creative generation, ad content analysis and customer personas for segmentation are not delivery systems. The flag matters only for papers without a business-school author: delivery-system papers then need the citation bar or the notable flag, while other main-track papers at top CS venues pass. Screen these papers on the marketing gate as usual.
+
+**Experiment-validation flag.** Set `experiment_validation: true` for a track A paper whose simulated consumers are checked against the measured outcomes of real A/B tests or field experiments, that is, experiments actually run with real customers or users, whose treatment effects the simulation tries to recover. Examples: LLM agents that predict the results of a company's past A/B tests, or synthetic buyers replayed on real UI changes and compared with the observed lift. Comparisons with browsing, click or purchase logs, with surveys, or with lab studies do not count. The flag gives company papers a tier 3 route (see `scan/criteria.md`); recommender and ad-delivery papers do not get it even when flagged.
 
 LLM cultural or value-alignment studies, which use WVS, Pew or similar data, are track B only when the model stands in for human respondents and its answers are compared with theirs; papers whose aim is to align or steer the model's own values are excluded, even when they use survey data as the target. General machine-learning papers (model collapse, training on synthetic data), statistics methods that do not simulate people, and persona collections built only as training data are excluded.
 
@@ -64,6 +66,7 @@ Write a JSON array to the output path, one object per candidate, in input order:
     "human_data": "1,200-person conjoint survey (proprietary)",
     "reason": "Uses GPT-4o to simulate conjoint respondents and compares WTP estimates with a 1,200-person human sample; a validity study of consumer digital twins.",
     "delivery_system": false,
+    "experiment_validation": false,
     "evidence": "abstract-only"
   }
 ]
@@ -72,6 +75,7 @@ Write a JSON array to the output path, one object per candidate, in input order:
 - `human_data`: the human data the simulation is compared against, as named in the abstract. Use an empty string if none or not stated.
 - `reason`: 1–2 sentences in English. Say concretely what the paper does and which track it fits, or why it fits none. The maintainer reads this on a phone.
 - `delivery_system`: see "Delivery-system flag" above; `false` when not set.
+- `experiment_validation`: see "Experiment-validation flag" above; `false` when not set.
 - `evidence`: `abstract-only`, unless you read the full text. The build script records title-only and other-version evidence from the candidate record.
 
 Write only the output file. End with one line giving the counts per decision and per track.

@@ -37,12 +37,12 @@ The rules live in [`scan/criteria.md`](criteria.md). They are narrower than [`do
   - **B, human simulation:** LLMs that stand in for people outside marketing, such as survey and poll respondents, psychology and economic-game participants, and values measured against human data. These count as digital-twin research and go to category 1, but only if they clear the bar below.
   - **C, marketing methods:** LLMs that generate or analyze marketing content (category 2) or augment marketing models and algorithms (category 3).
 - **Track B bar.** A track B paper must be published in a peer-reviewed venue (a journal, or the main proceedings or Findings of a major conference), have at least 100 citations or 50 a year, or have a business-school author.
-- **Length.** An arXiv preprint needs at least 20 pages.
+- **Length.** An arXiv preprint needs at least 20 pages (8 on the industry-experiment route).
 - **Journals.** An article in a journal outside the UTD 24, marketing journals and flagship journals (Nature, Science, PNAS, PNAS Nexus, Nature-branded research journals) needs at least 100 citations or 50 a year.
 - **Tiers, for tracks A and C:**
   - **Tier 1:** UTD 24 journal articles pass regardless of affiliation.
   - **Tier 2:** other papers pass with at least one business-school author.
-  - **Tier 3:** papers without one pass if they have at least 100 citations or 50 a year, if the screener flags them as notable, or if they are main-track papers at a top CS venue (`cs_venues` in `scan_config.json`). Recommender and ad-delivery papers (ranking, retrieval, click-through prediction, auto-bidding, budget allocation, campaign forecasting) do not get the venue route.
+  - **Tier 3:** papers without one pass if they have at least 100 citations or 50 a year, if the screener flags them as notable, or if they are main-track papers at a top CS venue (`cs_venues` in `scan_config.json`). Recommender and ad-delivery papers (ranking, retrieval, click-through prediction, auto-bidding, budget allocation, campaign forecasting) do not get the venue route. Track A papers with a company author also pass, at any venue, if they check simulated consumers against the outcomes of real A/B tests or field experiments (the industry-experiment route).
 - **Business school, broadly.** Business schools count, and so do economics, statistics (including biostatistics) and operations research, industrial engineering and management science departments. Computer science, standalone data science, psychology and most other departments do not.
 
 The citation-verifier finds affiliations: from the first page of the arXiv HTML version, from publisher pages, and for SSRN from university and faculty pages found by web search. When an affiliation stays unknown, a track A or C paper is marked uncertain instead of excluded.

@@ -268,11 +268,13 @@
     "general_business": ["Journal of Business Research"]
   },
   "min_pages": {
-    "arxiv": 20
+    "comment": "Length rule (scan/criteria.md): arXiv preprints need this many pages, references and appendices included. Papers on the industry-experiment route need industry_experiment pages instead.",
+    "arxiv": 20,
+    "industry_experiment": 8
   },
   "cs_venues": {
     "comment": "Tier 3 venue route (scan/criteria.md): main-track papers at these computer-science venues pass without a business-school author, unless they are recommender or ad-delivery papers. Matched against the verified venue.",
-    "pattern": "\\b(ACL|EMNLP|NAACL|NeurIPS|ICML|ICLR|KDD|SIGKDD|SIGIR|WSDM|CHI|UIST|AAAI|IJCAI|CVPR|ICCV|ECCV)\\b|Annual Meeting of the Association for Computational Linguistics|Empirical Methods in Natural Language Processing|North American Chapter of the Association for Computational Linguistics|Neural Information Processing Systems|International Conference on Machine Learning|International Conference on Learning Representations|Knowledge Discovery and Data Mining|ACM Web Conference|The Web Conference|Research and Development in Information Retrieval|Web Search and Data Mining|Human Factors in Computing Systems|User Interface Software and Technology|AAAI Conference on Artificial Intelligence|International Joint Conference on Artificial Intelligence|Computer Vision and Pattern Recognition|International Conference on Computer Vision|European Conference on Computer Vision|ACM International Conference on Multimedia|Economics and Computation",
+    "pattern": "\\b(ACL|EMNLP|NAACL|NeurIPS|ICML|ICLR|COLM|KDD|SIGKDD|SIGIR|WSDM|CHI|UIST|AAAI|IJCAI|CVPR|ICCV|ECCV)\\b|Annual Meeting of the Association for Computational Linguistics|Empirical Methods in Natural Language Processing|North American Chapter of the Association for Computational Linguistics|Neural Information Processing Systems|International Conference on Machine Learning|International Conference on Learning Representations|Conference on Language Modeling|Knowledge Discovery and Data Mining|ACM Web Conference|The Web Conference|Research and Development in Information Retrieval|Web Search and Data Mining|Human Factors in Computing Systems|User Interface Software and Technology|AAAI Conference on Artificial Intelligence|International Joint Conference on Artificial Intelligence|Computer Vision and Pattern Recognition|International Conference on Computer Vision|European Conference on Computer Vision|ACM International Conference on Multimedia|Economics and Computation",
     "not_main_track": "Findings|Workshops?|Companion|Extended Abstracts|Industry Track|Demo(nstration)?s?\\b|Student Research|Doctoral|Late-Breaking|Posters?\\b|Tutorials?\\b|AI, Ethics,? and Society|Multimedia Retrieval|Multimedia in Asia|Machine Learning and Applications|Computer Vision Theory|Pacific-Asia"
   },
   "influence": {

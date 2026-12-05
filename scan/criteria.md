@@ -39,7 +39,7 @@ Unpublished preprints and working papers below the citation bar and without a bu
 
 ## Length
 
-An arXiv preprint needs at least **20 pages** in its full PDF, references and appendices included (`min_pages` in `scripts/scan_config.json`). `scripts/page_count.py` counts the pages after screening, and arXiv papers below the minimum are excluded automatically. Published journal articles and SSRN working papers are exempt.
+An arXiv preprint needs at least **20 pages** in its full PDF, references and appendices included (`min_pages` in `scripts/scan_config.json`). `scripts/page_count.py` counts the pages after screening, and arXiv papers below the minimum are excluded automatically. Published journal articles and SSRN working papers are exempt. Papers on the industry-experiment route (tier 3 below) need at least **8 pages** (`min_pages.industry_experiment`), because company teams usually post conference-length papers.
 
 ## Journals
 
@@ -96,9 +96,12 @@ Tiers apply to tracks A and C, and every tier requires the marketing gate. Track
 - **Tier 3, no business-school author** (often CS or NLP work): the marketing gate still applies, so a CS paper needs a real marketing setting. Propose only if one of these holds:
   - the paper has at least 100 citations or at least 50 a year (set under `influence` in `scan_config.json`);
   - the screener flags it as exceptionally valuable and says why;
-  - it is a main-track paper at a top computer-science venue (`cs_venues` in `scan_config.json`: ACL, EMNLP, NAACL, NeurIPS, ICML, ICLR, KDD, The Web Conference, SIGIR, WSDM, CHI, UIST, AAAI, IJCAI, CVPR, ICCV, ECCV, ACM Multimedia and ACM EC) and is not a recommender or ad-delivery paper. Findings, workshops, industry tracks, companion proceedings, demos and extended abstracts are not main track.
+  - it is a main-track paper at a top computer-science venue (`cs_venues` in `scan_config.json`: ACL, EMNLP, NAACL, NeurIPS, ICML, ICLR, COLM, KDD, The Web Conference, SIGIR, WSDM, CHI, UIST, AAAI, IJCAI, CVPR, ICCV, ECCV, ACM Multimedia and ACM EC) and is not a recommender or ad-delivery paper. Findings, workshops, industry tracks, companion proceedings, demos and extended abstracts are not main track;
+  - it is a track A paper with at least one company author (`industry` from the citation-verifier) whose simulated consumers are checked against the measured outcomes of real A/B tests or field experiments (`experiment_validation` from the screener), and it is not a recommender or ad-delivery paper. Any venue counts on this route, including industry tracks, workshops and arXiv.
 
   Recommender and ad-delivery papers do not get the venue route: the CS literature has many of them, mostly industrial engineering, so only highly cited or flagged ones are proposed. They are papers whose main contribution is a system that decides which items or ads users see or how ads are bought: recommendation, ranking, retrieval, click-through prediction, auto-bidding, budget allocation and campaign performance forecasting. Ad creative generation, ad content analysis and customer personas are not delivery papers.
+
+  The industry-experiment route admits company work that tests LLM consumers against the company's own experiments, such as Amazon and Shopify papers on simulating A/B tests before running them. It is narrow on purpose. Comparing simulated users with logs of browsing, clicks or purchases does not count, since nearly every industrial user simulator does that; the check must be against the treatment effects of experiments run with real customers. The route is for track A only, and recommender or ad-delivery papers stay out even when they report A/B tests.
 
 ## Decisions
 
@@ -128,7 +131,7 @@ Expect a handful of proposals a week at most. A week with none is normal.
 - computer science, standalone data science, psychology, sociology, political science, communication, education and public health departments;
 - mixed schools, such as a school of economic, political and policy sciences, unless the author's own program is economics;
 - research-methods departments without statistics in their name, such as LSE's Department of Methodology;
-- corporate research labs, such as Google, Meta, Alibaba and Kuaishou.
+- corporate research labs, such as Google, Meta, Alibaba and Kuaishou. Company authors matter only for the industry-experiment route in tier 3.
 
 ## Always exclude (all tiers, including UTD 24)
 

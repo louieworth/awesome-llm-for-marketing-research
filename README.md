@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-126-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-130-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-52-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-31-9865C6?style=for-the-badge)
 
@@ -256,6 +256,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Zhang, Jingshen, Shaoyang Xu, and Wenxuan Zhang. "Aligned but Flattened: Analyzing the Trade-off between Cultural Alignment and Diversity in LLMs." Findings of the Association for Computational Linguistics: EMNLP 2026: 8264–8277 (2026-10). [[link]](https://doi.org/10.18653/2026.findings-emnlp.392)
 
+<a id="paper-can-ai-agents-simulate-a-b-test-outcomes-a-validation-framework-for-agentic-experimentation"></a>
+
+- Hut, Stefan, and Lorenzo Masoero. "Can AI Agents Simulate A/B Test Outcomes? A Validation Framework for Agentic Experimentation." COLM 2026 Workshop on Agent Behavior (2026-10). [[link]](https://arxiv.org/abs/2608.02345)
+
 <a id="paper-the-challenge-of-using-llms-to-simulate-human-behavior-a-causal-inference-perspective"></a>
 
 - Gui, George, and Olivier Toubia. "The Challenge of Using LLMs to Simulate Human Behavior: A Causal Inference Perspective." SSRN 4650172 (2023-12). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4650172)
@@ -438,6 +442,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Leng, Yan, Yunxin Sang, and Ashish Agarwal. "Frontiers: Reducing Disparity Between LLMs and Humans: Optimal LLM Sample Calibration." Marketing Science (2026-10). [[link]](https://doi.org/10.1287/mksc.2024.0983)
 
+<a id="paper-data-driven-persona-conditioned-agents-for-a-b-test-simulation"></a>
+
+- Benomar, Ziyad, Weronika Łajewska, Leonardo Perelli, and Saab Mansour. "Data-Driven Persona-Conditioned Agents for A/B Test Simulation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track: 1323–1338 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-industry.79)
+
 <a id="paper-when-persona-simulations-are-informative-graph-structured-signals-for-pluralistic-opinion-sensing"></a>
 
 - An, Taehyeon, Jaehyeong Park, and Donghyuk Shin. "When Persona Simulations Are Informative: Graph-Structured Signals for Pluralistic Opinion Sensing." CIKM 2026: 6856–6859 (2026-11). [[link]](https://doi.org/10.1145/3799682.3840062)
@@ -477,6 +485,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-llm-saa-llm-persona-generated-distributions-for-decision-making"></a>
 
 - Baek, Jackie, et al. "LLM-SAA: LLM-persona Generated Distributions for Decision-making." arXiv:2602.06357 (2026-02). [[link]](https://arxiv.org/abs/2602.06357)
+
+<a id="paper-simgym-traffic-grounded-browser-agents-for-offline-a-b-testing-in-e-commerce"></a>
+
+- Castelo, Alberto, et al. "SimGym: Traffic-Grounded Browser Agents for Offline A/B Testing in E-Commerce." arXiv:2602.01443 (2026-02). [[link]](https://arxiv.org/abs/2602.01443)
 
 <a id="paper-syn-digits-a-synthetic-control-framework-for-calibrated-digital-twin-simulation"></a>
 
@@ -588,6 +600,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="dataset-twinvoice-a-multi-dimensional-benchmark-towards-digital-twins-via-llm-persona-simulation"></a>
 
 - Du, Bangde, et al. "TwinVoice: A Multi-dimensional Benchmark Towards Digital Twins via LLM Persona Simulation." Findings of the Association for Computational Linguistics: ACL 2026: 19604–19628 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.findings-acl.981). Persona-simulation benchmark of 5,687 instances (2,000 social, 2,500 interpersonal, 1,187 narrative). [[data]](https://huggingface.co/datasets/bangdedadi/TwinVoice)
+
+<a id="paper-shopgym-an-integrated-framework-for-realistic-simulation-and-scalable-benchmarking-of-e-commerce-web-agents"></a>
+<a id="dataset-shopgym-an-integrated-framework-for-realistic-simulation-and-scalable-benchmarking-of-e-commerce-web-agents"></a>
+
+- Savadikar, Chinmay, et al. "ShopGym: An Integrated Framework for Realistic Simulation and Scalable Benchmarking of E-Commerce Web Agents." NeurIPS 2026, Evaluations and Datasets Track (2026-12). [[link]](https://arxiv.org/abs/2605.16116). Sandbox e-commerce shops built from live storefronts and 224 shopping-agent tasks across six shops (three synthetic, three from real data), with the generation code. [[data]](https://github.com/agentic-foundation-modeling-research/shop-gym)
 
 <a id="dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench"></a>
 

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-133-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-134-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-52-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-31-9865C6?style=for-the-badge)
 
@@ -48,8 +48,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Reisenbichler, Martin, Thomas Reutterer, David A. Schweidel, et al. "[Frontiers: Supporting Content Marketing with Natural Language Generation](#paper-frontiers-supporting-content-marketing-with-natural-language-generation)." Marketing Science 41(3): 441–452 (2022-02). [[link]](https://doi.org/10.1287/mksc.2022.1354)
 
-- Brand, James, Ayelet Israeli, and Donald Ngwe. "[Using LLMs for Market Research](docs/consumer-simulation-method-supplement.md#paper-using-llms-for-market-research)." SSRN 4395751 (2023-03). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4395751)
-
 - Goli, Ali, and Amandeep Singh. "[Frontiers: Can Large Language Models Capture Human Preferences?](#paper-frontiers-can-large-language-models-capture-human-preferences)" Marketing Science 43(4): 709–722 (2024-04). [[link]](https://doi.org/10.1287/mksc.2023.0306)
 
 - Arora, Neeraj, Ishita Chakraborty, and Yohei Nishimura. "[AI–Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators](docs/consumer-simulation-method-supplement.md#paper-ai-human-hybrids-for-marketing-research-leveraging-large-language-models-llms-as-collaborators)." Journal of Marketing 89(2): 43–70 (2024-08). [[link]](https://doi.org/10.1177/00222429241276529)
@@ -57,6 +55,8 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 - Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng. "[LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments](#paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments)." Marketing Science 44(5): 995–1016 (2025-03). [[link]](https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990)
 
 - Toubia, Olivier, George Z. Gui, Tianyi Peng, et al. "[Database Report: Twin-2K-500: A Data Set for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions](#paper-database-report-twin-2k-500-a-data-set-for-building-digital-twins-of-over-2-000-people-based-on-their-answers-to-over-500-questions)." Marketing Science 44(6): 1446–1455 (2025-08). [[link]](https://doi.org/10.1287/mksc.2025.0262)
+
+- Brand, James, Ayelet Israeli, and Donald Ngwe. "[Using LLMs for market research](docs/consumer-simulation-method-supplement.md#paper-using-llms-for-market-research)." Quantitative Marketing and Economics 24(1): Article 14 (2026-12). [[link]](https://doi.org/10.1007/s11129-026-09317-x)
 
 ---
 
@@ -346,7 +346,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-synthetic-data-in-marketing-research-how-to-evaluate-and-when-to-trust"></a>
 
-- Netzer, Oded, and Rajan Sambandam. "Synthetic Data in Marketing Research: How to Evaluate and When to Trust." arXiv:2609.13995 (2026-09). [[link]](https://arxiv.org/abs/2609.13995)
+- Netzer, Oded, and Rajan Sambandam. "Synthetic Data in Marketing Research: How to Evaluate and When to Trust." Quantitative Marketing and Economics, forthcoming; arXiv:2609.13995 (2026-09, first preprint posting). [[link]](https://arxiv.org/abs/2609.13995)
 
 <a id="paper-seeing-is-not-perceiving-when-synthetic-consumers-can-and-cannot-pretest-visual-marketing"></a>
 
@@ -557,6 +557,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-training-decision-models-for-simulating-human-respondents"></a>
 
 - Wadi, Davood, and Yu Ma. "Training decision models for simulating human respondents." arXiv:2611.31613 (2026-11). [[link]](https://arxiv.org/abs/2611.31613)
+
+<a id="paper-synthetic-data-are-not-data-preference-measurement-with-foundation-priors"></a>
+
+- Misra, Sanjog. "Synthetic Data Are Not Data: Preference Measurement with Foundation Priors." Quantitative Marketing and Economics, forthcoming; SSRN 7753341 (2026-12, first preprint posting). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7753341)
 
 ### 1.4 Benchmarks and Datasets
 

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-134-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-135-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-52-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-31-9865C6?style=for-the-badge)
 
@@ -473,6 +473,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-llms-reproduce-human-purchase-intent-via-semantic-similarity-elicitation-of-likert-ratings"></a>
 
 - Maier, Benjamin F., Ulf Aslak, Luca Fiaschi, et al. "LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings." arXiv:2510.08338 (2025-10). [[link]](https://arxiv.org/abs/2510.08338)
+
+<a id="paper-foundation-priors"></a>
+
+- Misra, Sanjog. "Foundation Priors." arXiv:2512.01107 (2025-11). [[link]](https://arxiv.org/abs/2512.01107)
 
 <a id="paper-from-model-choice-to-model-belief-establishing-a-new-measure-for-llm-based-research"></a>
 

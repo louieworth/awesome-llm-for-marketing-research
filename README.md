@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-130-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-133-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-52-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-31-9865C6?style=for-the-badge)
 
@@ -320,6 +320,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Cho, Eunjung, and Juyong Lee. "Can silicon citizens replace human respondents? Validating large language models against human choice and valuation data." SSRN 7212319 (2026-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7212319)
 
+<a id="paper-do-synthetic-personas-predict-real-audience-response-a-headline-ranking-study-with-a-generic-reader-baseline"></a>
+
+- Maiorano, Alexandre Cristovão. "Do Synthetic Personas Predict Real Audience Response? A Headline-Ranking Study with a Generic-Reader Baseline." arXiv:2609.25010 (2026-07). [[link]](https://arxiv.org/abs/2609.25010)
+
 <a id="paper-completions-not-convictions-can-llm-probabilities-proxy-for-human-beliefs"></a>
 
 - Nagel, Stefan, Claire Tseng, and Dacheng Xiu. "Completions, Not Convictions: Can LLM Probabilities Proxy for Human Beliefs?" SSRN 7265538 (2026-08). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7265538)
@@ -426,6 +430,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Lei, Yuxuan, et al. "HumanLLM: Towards Personalized Understanding and Simulation of Human Nature." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1: 621–632 (2026-04). [[link]](https://doi.org/10.1145/3770854.3780294)
 
+<a id="paper-agent-a-b-automated-and-scalable-a-b-testing-on-live-websites-with-interactive-llm-agents"></a>
+
+- Lu, Yuxuan, et al. "Agent A/B: Automated and Scalable A/B Testing on Live Websites with Interactive LLM Agents." Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems: 1–12 (2026-04). [[link]](https://doi.org/10.1145/3772363.3799039)
+
 <a id="paper-generative-augmented-inference"></a>
 
 - Lu, Cheng, et al. "Generative Augmented Inference." ICML 2026, PMLR 306: 81730–81751 (2026-07). [[link]](https://proceedings.mlr.press/v306/lu26am.html)
@@ -509,6 +517,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-valid-inference-with-synthetic-data-via-task-exchangeability"></a>
 
 - Tan, Lezhi, and Tijana Zrnic. "Valid Inference with Synthetic Data via Task Exchangeability." arXiv:2606.13629 (2026-06). [[link]](https://arxiv.org/abs/2606.13629)
+
+<a id="paper-statistical-foundations-of-llm-based-a-b-testing-a-surrogacy-framework-for-human-causal-inference"></a>
+
+- Persson, Joel, Mårten Schultzberg, and Sebastian Ankargren. "Statistical Foundations of LLM-based A/B Testing: A Surrogacy Framework for Human Causal Inference." arXiv:2606.17165 (2026-06). [[link]](https://arxiv.org/abs/2606.17165)
 
 <a id="paper-where-synthetic-respondents-fail-diagnosing-local-validity-in-llm-augmented-preference-measurement"></a>
 

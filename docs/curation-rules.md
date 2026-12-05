@@ -12,10 +12,10 @@ The maintainers and the paper-scan agents follow these rules for placement, entr
 ```markdown
 <a id="paper-descriptive-title-slug"></a>
 
-- Author, First name, et al. "Full paper title." Venue or arXiv/SSRN identifier (YYYY-MM). [[link]](https://primary-paper-url)
+- Author, First name, Second Author, Third Author, et al. "Full paper title." Venue or arXiv/SSRN identifier (YYYY-MM). [[link]](https://primary-paper-url)
 ```
 
-Use YYYY-MM dates: the first online journal publication month when available; otherwise the conference/proceedings publication month, the listed preprint's first posting month, or the date on the author-hosted draft. For a forthcoming paper without a verified journal publication month, a verified first preprint posting month may be used for ordering when explicitly labeled as such. If no month can be verified, flag it for verification rather than inventing a date. Use author names and title from the linked version. Identify a workshop by its full name rather than its parent conference alone. Keep entries limited to citation details and an external paper link, except for the short data descriptions and data links in benchmark and dataset subsections.
+Use YYYY-MM dates: the first online journal publication month when available; otherwise the conference/proceedings publication month, the listed preprint's first posting month, or the date on the author-hosted draft. For a forthcoming paper without a verified journal publication month, a verified first preprint posting month may be used for ordering when explicitly labeled as such. If no month can be verified, flag it for verification rather than inventing a date. Use author names and title from the linked version. List every author when a paper has three or fewer; otherwise list the first three, then et al. Identify a workshop by its full name rather than its parent conference alone. Keep entries limited to citation details and an external paper link, except for the short data descriptions and data links in benchmark and dataset subsections.
 
 ## Adding a benchmark or dataset
 

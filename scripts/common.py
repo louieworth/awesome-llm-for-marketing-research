@@ -43,7 +43,7 @@ CATEGORY_BADGES = {
     "2": "Content_Generation_and_Personalization",
     "3": "Model_%26_Algorithm_Augmentation",
 }
-MAX_FULL_AUTHORS = 4
+MAX_FULL_AUTHORS = 3  # longer lists show the first three authors, then et al.
 USER_AGENT = "awesome-llm-for-marketing-research paper-scan (+https://github.com/louieworth/awesome-llm-for-marketing-research)"
 
 
@@ -187,7 +187,8 @@ def format_authors(authors):
     if len(authors) == 1:
         s = inverted(authors[0])
     elif len(authors) > MAX_FULL_AUTHORS:
-        s = f"{inverted(authors[0])}, et al"
+        shown = ", ".join(natural(a) for a in authors[1:MAX_FULL_AUTHORS])
+        s = f"{inverted(authors[0])}, {shown}, et al"
     elif len(authors) == 2:
         s = f"{inverted(authors[0])}, and {natural(authors[1])}"
     else:

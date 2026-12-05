@@ -2,12 +2,12 @@
 
 To suggest a paper, open an issue or a pull request with three things:
 
-1. **Paper**: authors, title, venue or arXiv/SSRN identifier, year and month, and a link.
+1. **Paper**: authors (all of them if three or fewer, otherwise the first three and et al.), title, venue or arXiv/SSRN identifier, year and month, and a link.
 2. **Section**: where it fits (list below).
 3. **Reason**: one or two sentences on how the paper uses LLMs and why it fits that section.
 
 ```
-Paper: Author, First, et al. "Title." Venue or arXiv/SSRN identifier (YYYY-MM). https://...
+Paper: Author, First, Second Author, Third Author, et al. "Title." Venue or arXiv/SSRN identifier (YYYY-MM). https://...
 Section: 1.2
 Reason: ...
 ```

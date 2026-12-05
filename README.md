@@ -46,7 +46,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 ## Selected Foundational Papers
 
-- Reisenbichler, Martin, et al. "[Frontiers: Supporting Content Marketing with Natural Language Generation](#paper-frontiers-supporting-content-marketing-with-natural-language-generation)." Marketing Science 41(3): 441–452 (2022-02). [[link]](https://doi.org/10.1287/mksc.2022.1354)
+- Reisenbichler, Martin, Thomas Reutterer, David A. Schweidel, et al. "[Frontiers: Supporting Content Marketing with Natural Language Generation](#paper-frontiers-supporting-content-marketing-with-natural-language-generation)." Marketing Science 41(3): 441–452 (2022-02). [[link]](https://doi.org/10.1287/mksc.2022.1354)
 
 - Brand, James, Ayelet Israeli, and Donald Ngwe. "[Using LLMs for Market Research](docs/consumer-simulation-method-supplement.md#paper-using-llms-for-market-research)." SSRN 4395751 (2023-03). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4395751)
 
@@ -56,7 +56,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng. "[LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments](#paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments)." Marketing Science 44(5): 995–1016 (2025-03). [[link]](https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990)
 
-- Toubia, Olivier, et al. "[Database Report: Twin-2K-500: A Data Set for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions](#paper-database-report-twin-2k-500-a-data-set-for-building-digital-twins-of-over-2-000-people-based-on-their-answers-to-over-500-questions)." Marketing Science 44(6): 1446–1455 (2025-08). [[link]](https://doi.org/10.1287/mksc.2025.0262)
+- Toubia, Olivier, George Z. Gui, Tianyi Peng, et al. "[Database Report: Twin-2K-500: A Data Set for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions](#paper-database-report-twin-2k-500-a-data-set-for-building-digital-twins-of-over-2-000-people-based-on-their-answers-to-over-500-questions)." Marketing Science 44(6): 1446–1455 (2025-08). [[link]](https://doi.org/10.1287/mksc.2025.0262)
 
 ---
 
@@ -68,11 +68,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-out-of-one-many-using-language-models-to-simulate-human-samples"></a>
 
-- Argyle, Lisa P., et al. "Out of One, Many: Using Language Models to Simulate Human Samples." Political Analysis 31(3): 337–351 (2023-02). [[link]](https://doi.org/10.1017/pan.2023.2)
+- Argyle, Lisa P., Ethan C. Busby, Nancy Fulda, et al. "Out of One, Many: Using Language Models to Simulate Human Samples." Political Analysis 31(3): 337–351 (2023-02). [[link]](https://doi.org/10.1017/pan.2023.2)
 
 <a id="paper-can-ai-language-models-replace-human-participants"></a>
 
-- Dillion, Danica, et al. "Can AI language models replace human participants?" Trends in Cognitive Sciences 27(7): 597–600 (2023-05). [[link]](https://doi.org/10.1016/j.tics.2023.04.008)
+- Dillion, Danica, Niket Tandon, Yuling Gu, et al. "Can AI language models replace human participants?" Trends in Cognitive Sciences 27(7): 597–600 (2023-05). [[link]](https://doi.org/10.1016/j.tics.2023.04.008)
 
 <a id="paper-using-large-language-models-to-simulate-multiple-humans-and-replicate-human-subject-studies"></a>
 
@@ -80,7 +80,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-frontiers-determining-the-validity-of-large-language-models-for-automated-perceptual-analysis"></a>
 
-- Li, Peiyao, et al. "Frontiers: Determining the Validity of Large Language Models for Automated Perceptual Analysis." Marketing Science 43(2): 254–266 (2024-01). [[link]](https://doi.org/10.1287/mksc.2023.0454)
+- Li, Peiyao, Noah Castelo, Zsolt Katona, et al. "Frontiers: Determining the Validity of Large Language Models for Automated Perceptual Analysis." Marketing Science 43(2): 254–266 (2024-01). [[link]](https://doi.org/10.1287/mksc.2023.0454)
 
 <a id="paper-the-case-for-synthetic-data"></a>
 
@@ -88,15 +88,15 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-large-language-models-can-predict-the-results-of-social-science-experiments"></a>
 
-- Ashokkumar, Ashwini, et al. "Large language models can predict the results of social science experiments." Nature 656: 115–122 (2026-07). [[link]](https://doi.org/10.1038/s41586-026-10742-x)
+- Ashokkumar, Ashwini, Luke Hewitt, Isaias Ghezae, et al. "Large language models can predict the results of social science experiments." Nature 656: 115–122 (2026-07). [[link]](https://doi.org/10.1038/s41586-026-10742-x)
 
 <a id="paper-ai-assisted-variance-reduction-in-randomized-experiments"></a>
 
-- Arbour, David, et al. "AI-Assisted Variance Reduction in Randomized Experiments." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2: 21–32 (2026-08). [[link]](https://doi.org/10.1145/3770855.3817896)
+- Arbour, David, Eli Ben-Michael, Avi Feller, et al. "AI-Assisted Variance Reduction in Randomized Experiments." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2: 21–32 (2026-08). [[link]](https://doi.org/10.1145/3770855.3817896)
 
 <a id="paper-anamnesis-an-open-source-platform-for-large-scale-backstory-conditioned-survey-simulation"></a>
 
-- Yu, Song-Ze, Joseph Suh, Serina Chang, and David M. Chan. "Anamnesis: An Open-Source Platform for Large-Scale Backstory-Conditioned Survey Simulation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations: 456–465 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-demos.44)
+- Yu, Song-Ze, Joseph Suh, Serina Chang, et al. "Anamnesis: An Open-Source Platform for Large-Scale Backstory-Conditioned Survey Simulation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations: 456–465 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-demos.44)
 
 <a id="paper-large-language-models-as-simulated-economic-agents-what-can-we-learn-from-homo-silicus"></a>
 
@@ -104,11 +104,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-theorizing-with-large-language-models"></a>
 
-- Tranchero, Matteo, Cecil-Francis Brenninkmeijer, Arul Murugan, and Abhishek Nagaraj. "Theorizing with Large Language Models." SSRN 4978831 (2024-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4978831)
+- Tranchero, Matteo, Cecil-Francis Brenninkmeijer, Arul Murugan, et al. "Theorizing with Large Language Models." SSRN 4978831 (2024-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4978831)
 
 <a id="paper-llm-agents-grounded-in-self-reports-enable-general-purpose-simulation-of-individuals"></a>
 
-- Park, Joon Sung, et al. "LLM Agents Grounded in Self-Reports Enable General-Purpose Simulation of Individuals." arXiv:2411.10109 (2024-11). [[link]](https://arxiv.org/abs/2411.10109)
+- Park, Joon Sung, Carolyn Q. Zou, Jonne Kamphorst, et al. "LLM Agents Grounded in Self-Reports Enable General-Purpose Simulation of Individuals." arXiv:2411.10109 (2024-11). [[link]](https://arxiv.org/abs/2411.10109)
 
 <a id="paper-your-reviews-replicate-you-llm-based-agents-as-customer-digital-twins-for-conjoint-analysis"></a>
 
@@ -132,13 +132,13 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-customer-digital-twins-in-the-field-cross-sell-micro-personalization-at-scale"></a>
 
-- Casero, Emilio, et al. "Customer Digital Twins in the Field: Cross-Sell Micro-Personalization at Scale." Columbia Business School research record (2026-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7410898)
+- Casero, Emilio, Guillermo Larrucea, Eduardo Tola Losa, et al. "Customer Digital Twins in the Field: Cross-Sell Micro-Personalization at Scale." Columbia Business School research record (2026-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7410898)
 
 ### 1.2 Validity and Limitations
 
 <a id="paper-whose-opinions-do-language-models-reflect"></a>
 
-- Santurkar, Shibani, et al. "Whose Opinions Do Language Models Reflect?" ICML 2023, PMLR 202: 29971–30004 (2023-07). [[link]](https://proceedings.mlr.press/v202/santurkar23a.html)
+- Santurkar, Shibani, Esin Durmus, Faisal Ladhak, et al. "Whose Opinions Do Language Models Reflect?" ICML 2023, PMLR 202: 29971–30004 (2023-07). [[link]](https://proceedings.mlr.press/v202/santurkar23a.html)
 
 <a id="paper-frontiers-can-large-language-models-capture-human-preferences"></a>
 
@@ -146,27 +146,27 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-synthetic-replacements-for-human-survey-data-the-perils-of-large-language-models"></a>
 
-- Bisbee, James, et al. "Synthetic Replacements for Human Survey Data? The Perils of Large Language Models." Political Analysis 32(4): 401–416 (2024-05). [[link]](https://doi.org/10.1017/pan.2024.5)
+- Bisbee, James, Joshua D. Clinton, Cassy Dorff, et al. "Synthetic Replacements for Human Survey Data? The Perils of Large Language Models." Political Analysis 32(4): 401–416 (2024-05). [[link]](https://doi.org/10.1017/pan.2024.5)
 
 <a id="paper-the-illusion-of-artificial-inclusion"></a>
 
-- Agnew, William, et al. "The Illusion of Artificial Inclusion." CHI 2024 (2024-05). [[link]](https://doi.org/10.1145/3613904.3642703)
+- Agnew, William, A. Stevie Bergman, Jennifer Chien, et al. "The Illusion of Artificial Inclusion." CHI 2024 (2024-05). [[link]](https://doi.org/10.1145/3613904.3642703)
 
 <a id="paper-perils-and-opportunities-in-using-large-language-models-in-psychological-research"></a>
 
-- Abdurahman, Suhaib, et al. "Perils and opportunities in using large language models in psychological research." PNAS Nexus 3(7): pgae245 (2024-07). [[link]](https://doi.org/10.1093/pnasnexus/pgae245)
+- Abdurahman, Suhaib, Mohammad Atari, Farzan Karimi-Malekabadi, et al. "Perils and opportunities in using large language models in psychological research." PNAS Nexus 3(7): pgae245 (2024-07). [[link]](https://doi.org/10.1093/pnasnexus/pgae245)
 
 <a id="paper-on-generative-agents-in-recommendation"></a>
 
-- Zhang, An, et al. "On Generative Agents in Recommendation." Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval: 1807–1817 (2024-07). [[link]](https://doi.org/10.1145/3626772.3657844)
+- Zhang, An, Yuxin Chen, Leheng Sheng, et al. "On Generative Agents in Recommendation." Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval: 1807–1817 (2024-07). [[link]](https://doi.org/10.1145/3626772.3657844)
 
 <a id="paper-cultural-bias-and-cultural-alignment-of-large-language-models"></a>
 
-- Tao, Yan, et al. "Cultural bias and cultural alignment of large language models." PNAS Nexus 3(9): pgae346 (2024-09). [[link]](https://doi.org/10.1093/pnasnexus/pgae346)
+- Tao, Yan, Olga Viberg, Ryan S Baker, et al. "Cultural bias and cultural alignment of large language models." PNAS Nexus 3(9): pgae346 (2024-09). [[link]](https://doi.org/10.1093/pnasnexus/pgae346)
 
 <a id="paper-towards-measuring-the-representation-of-subjective-global-opinions-in-language-models"></a>
 
-- Durmus, Esin, et al. "Towards Measuring the Representation of Subjective Global Opinions in Language Models." COLM 2024 (2024-10). [[link]](https://openreview.net/forum?id=zl16jLb91v)
+- Durmus, Esin, Karina Nguyen, Thomas I. Liao, et al. "Towards Measuring the Representation of Subjective Global Opinions in Language Models." COLM 2024 (2024-10). [[link]](https://openreview.net/forum?id=zl16jLb91v)
 
 <a id="paper-questioning-the-survey-responses-of-large-language-models"></a>
 
@@ -174,11 +174,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-large-language-models-display-human-like-social-desirability-biases-in-big-five-personality-surveys"></a>
 
-- Salecha, Aadesh, et al. "Large language models display human-like social desirability biases in Big Five personality surveys." PNAS Nexus 3(12): pgae533 (2024-12). [[link]](https://doi.org/10.1093/pnasnexus/pgae533)
+- Salecha, Aadesh, Molly E Ireland, Shashanka Subrahmanya, et al. "Large language models display human-like social desirability biases in Big Five personality surveys." PNAS Nexus 3(12): pgae533 (2024-12). [[link]](https://doi.org/10.1093/pnasnexus/pgae533)
 
 <a id="paper-a-manager-and-an-ai-walk-into-a-bar-does-chatgpt-make-biased-decisions-like-we-do"></a>
 
-- Chen, Yang, et al. "A Manager and an AI Walk into a Bar: Does ChatGPT Make Biased Decisions Like We Do?" Manufacturing & Service Operations Management 27(2): 354–368 (2025-01). [[link]](https://doi.org/10.1287/msom.2023.0279)
+- Chen, Yang, Samuel N. Kirshner, Anton Ovchinnikov, et al. "A Manager and an AI Walk into a Bar: Does ChatGPT Make Biased Decisions Like We Do?" Manufacturing & Service Operations Management 27(2): 354–368 (2025-01). [[link]](https://doi.org/10.1287/msom.2023.0279)
 
 <a id="paper-large-language-models-that-replace-human-participants-can-harmfully-misportray-and-flatten-identity-groups"></a>
 
@@ -186,7 +186,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-machine-bias-how-do-generative-language-models-answer-opinion-polls"></a>
 
-- Boelaert, Julien, et al. "Machine Bias. How Do Generative Language Models Answer Opinion Polls?" Sociological Methods & Research 54(3): 1156–1196 (2025-04). [[link]](https://doi.org/10.1177/00491241251330582)
+- Boelaert, Julien, Samuel Coavoux, Étienne Ollion, et al. "Machine Bias. How Do Generative Language Models Answer Opinion Polls?" Sociological Methods & Research 54(3): 1156–1196 (2025-04). [[link]](https://doi.org/10.1177/00491241251330582)
 
 <a id="paper-prompt-architecture-induces-methodological-artifacts-in-large-language-models"></a>
 
@@ -194,11 +194,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-large-language-models-assume-people-are-more-rational-than-we-really-are"></a>
 
-- Liu, Ryan, et al. "Large Language Models Assume People are More Rational than We Really are." ICLR 2025 (2025-04). [[link]](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7cdb411d07bdf6cd43ddf1254fae98cd-Abstract-Conference.html)
+- Liu, Ryan, Jiayi Geng, Joshua Peterson, et al. "Large Language Models Assume People are More Rational than We Really are." ICLR 2025 (2025-04). [[link]](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7cdb411d07bdf6cd43ddf1254fae98cd-Abstract-Conference.html)
 
 <a id="paper-take-caution-in-using-llms-as-human-surrogates"></a>
 
-- Gao, Yuan, et al. "Take caution in using LLMs as human surrogates." PNAS 122(24): e2501660122 (2025-06). [[link]](https://doi.org/10.1073/pnas.2501660122)
+- Gao, Yuan, Dokyun Lee, Gordon Burtch, et al. "Take caution in using LLMs as human surrogates." PNAS 122(24): e2501660122 (2025-06). [[link]](https://doi.org/10.1073/pnas.2501660122)
 
 <a id="paper-can-gpt-mimic-human-preferences-an-empirical-and-structural-investigation"></a>
 
@@ -210,23 +210,23 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-simulating-human-well-being-with-large-language-models-systematic-validation-and-misestimation-across-64-000-individuals-from-64-countries"></a>
 
-- Pataranutaporn, Pat, et al. "Simulating human well-being with large language models: Systematic validation and misestimation across 64,000 individuals from 64 countries." PNAS 122(48): e2519394122 (2025-11). [[link]](https://doi.org/10.1073/pnas.2519394122)
+- Pataranutaporn, Pat, Nattavudh Powdthavee, Chayapatr Archiwaranguprok, et al. "Simulating human well-being with large language models: Systematic validation and misestimation across 64,000 individuals from 64 countries." PNAS 122(48): e2519394122 (2025-11). [[link]](https://doi.org/10.1073/pnas.2519394122)
 
 <a id="paper-llm-generated-persona-is-a-promise-with-a-catch"></a>
 
-- Li, Ang, Haozhe Chen, Hongseok Namkoong, and Tianyi Peng. "LLM Generated Persona is a Promise with a Catch." NeurIPS 2025, Position Paper Track, Advances in Neural Information Processing Systems 38 (2025-12). [[link]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fc150b75e8b509735564de16bc3527b-Abstract-Position_Paper_Track.html)
+- Li, Ang, Haozhe Chen, Hongseok Namkoong, et al. "LLM Generated Persona is a Promise with a Catch." NeurIPS 2025, Position Paper Track, Advances in Neural Information Processing Systems 38 (2025-12). [[link]](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fc150b75e8b509735564de16bc3527b-Abstract-Position_Paper_Track.html)
 
 <a id="paper-moral-stereotyping-in-large-language-models"></a>
 
-- Zewail, Aliah, et al. "Moral stereotyping in large language models." PNAS 123(10): e2519941123 (2026-03). [[link]](https://doi.org/10.1073/pnas.2519941123)
+- Zewail, Aliah, Alexandra Figueroa, Jesse Graham, et al. "Moral stereotyping in large language models." PNAS 123(10): e2519941123 (2026-03). [[link]](https://doi.org/10.1073/pnas.2519941123)
 
 <a id="paper-too-open-for-opinion-embracing-open-endedness-in-large-language-models-for-social-simulation"></a>
 
-- Ma, Bolei, et al. "Too Open for Opinion? Embracing Open-Endedness in Large Language Models for Social Simulation." Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers): 1998–2016 (2026-03). [[link]](https://doi.org/10.18653/v1/2026.eacl-long.89)
+- Ma, Bolei, Yong Cao, Indira Sen, et al. "Too Open for Opinion? Embracing Open-Endedness in Large Language Models for Social Simulation." Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers): 1998–2016 (2026-03). [[link]](https://doi.org/10.18653/v1/2026.eacl-long.89)
 
 <a id="paper-evaluating-the-statistical-realism-of-llm-generated-social-science-data"></a>
 
-- Xie, Yueqi, et al. "Evaluating the statistical realism of LLM-generated social science data." PNAS 123(19): e2538145123 (2026-05). [[link]](https://doi.org/10.1073/pnas.2538145123)
+- Xie, Yueqi, Lemeng Liang, Shuzhen Li, et al. "Evaluating the statistical realism of LLM-generated social science data." PNAS 123(19): e2538145123 (2026-05). [[link]](https://doi.org/10.1073/pnas.2538145123)
 
 <a id="paper-the-collapse-of-heterogeneity-in-silicon-philosophers"></a>
 
@@ -234,11 +234,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-can-llm-agents-simulate-multi-turn-human-behavior-evidence-from-real-online-customer-behavior-data"></a>
 
-- Lu, Yuxuan, et al. "Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data." Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers): 43961–43977 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.acl-long.2034)
+- Lu, Yuxuan, Jing Huang, Yan Han, et al. "Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data." Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers): 43961–43977 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.acl-long.2034)
 
 <a id="paper-digital-twins-are-funhouse-mirrors-five-systematic-distortions"></a>
 
-- Peng, Tianyi, et al. "Digital twins are funhouse mirrors: Five systematic distortions." Science Advances 12(36): eaeh8260 (2026-09). [[link]](https://doi.org/10.1126/sciadv.aeh8260)
+- Peng, Tianyi, Melanie Brucks, George Gui, et al. "Digital twins are funhouse mirrors: Five systematic distortions." Science Advances 12(36): eaeh8260 (2026-09). [[link]](https://doi.org/10.1126/sciadv.aeh8260)
 
 <a id="paper-how-price-sensitive-is-ai-benchmarking-llm-generated-willingness-to-pay-in-pricing-analytics"></a>
 
@@ -250,7 +250,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-emulate-or-estimate-the-divergent-strengths-of-base-and-post-trained-language-models-for-opinion-simulation"></a>
 
-- Grief-Albert, Seth, Jessica Bo, Difan Jiao, and Ashton Anderson. "Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation." Findings of the Association for Computational Linguistics: EMNLP 2026: 29311–29320 (2026-10). [[link]](https://doi.org/10.18653/2026.findings-emnlp.1379)
+- Grief-Albert, Seth, Jessica Bo, Difan Jiao, et al. "Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation." Findings of the Association for Computational Linguistics: EMNLP 2026: 29311–29320 (2026-10). [[link]](https://doi.org/10.18653/2026.findings-emnlp.1379)
 
 <a id="paper-aligned-but-flattened-analyzing-the-trade-off-between-cultural-alignment-and-diversity-in-llms"></a>
 
@@ -270,11 +270,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-llm-agents-do-not-replicate-human-market-traders-evidence-from-experimental-finance"></a>
 
-- Henning, Thomas L., et al. "LLM Agents Do Not Replicate Human Market Traders: Evidence From Experimental Finance." arXiv:2502.15800 (2025-02). [[link]](https://arxiv.org/abs/2502.15800)
+- Henning, Thomas L., Siddhartha M. Ojha, Ross Spoon, et al. "LLM Agents Do Not Replicate Human Market Traders: Evidence From Experimental Finance." arXiv:2502.15800 (2025-02). [[link]](https://arxiv.org/abs/2502.15800)
 
 <a id="paper-how-human-is-the-machine-evidence-from-66-000-conversations-with-large-language-models"></a>
 
-- Stamatogiannakis, Antonios, et al. "How human is the machine? Evidence from 66,000 Conversations with Large Language Models." arXiv:2510.07321 (2025-08). [[link]](https://arxiv.org/abs/2510.07321)
+- Stamatogiannakis, Antonios, Arsham Ghodsinia, Sepehr Etminanrad, et al. "How human is the machine? Evidence from 66,000 Conversations with Large Language Models." arXiv:2510.07321 (2025-08). [[link]](https://arxiv.org/abs/2510.07321)
 
 <a id="paper-can-large-language-models-mimic-human-decision-making-behavior-a-study-of-10-experiments-with-human-and-synthetic-participants-on-choice-behavior"></a>
 
@@ -282,11 +282,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-assessing-the-human-likeness-of-llm-driven-digital-twins-in-simulating-health-care-system-trust"></a>
 
-- Wu, Yuzhou, et al. "Assessing the Human-Likeness of LLM-Driven Digital Twins in Simulating Health Care System Trust." arXiv:2512.08939 (2025-10). [[link]](https://arxiv.org/abs/2512.08939)
+- Wu, Yuzhou, Mingyang Wu, Di Liu, et al. "Assessing the Human-Likeness of LLM-Driven Digital Twins in Simulating Health Care System Trust." arXiv:2512.08939 (2025-10). [[link]](https://arxiv.org/abs/2512.08939)
 
 <a id="paper-this-human-study-did-not-involve-human-subjects-validating-llm-simulations-as-behavioral-evidence"></a>
 
-- Hullman, Jessica, et al. "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence." arXiv:2602.15785 (2026-02). [[link]](https://arxiv.org/abs/2602.15785)
+- Hullman, Jessica, David Broska, Huaman Sun, et al. "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence." arXiv:2602.15785 (2026-02). [[link]](https://arxiv.org/abs/2602.15785)
 
 <a id="paper-stochastic-parrots-or-singing-in-harmony-testing-five-leading-llms-for-their-ability-to-replicate-a-human-survey-with-synthetic-data"></a>
 
@@ -302,11 +302,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-when-can-digital-personas-reliably-approximate-human-survey-findings"></a>
 
-- Jia, Mumin, Yilin Chen, Divya Sharma, and Jairo Diaz-Rodriguez. "When Can Digital Personas Reliably Approximate Human Survey Findings?" arXiv:2605.10659 (2026-05). [[link]](https://arxiv.org/abs/2605.10659)
+- Jia, Mumin, Yilin Chen, Divya Sharma, et al. "When Can Digital Personas Reliably Approximate Human Survey Findings?" arXiv:2605.10659 (2026-05). [[link]](https://arxiv.org/abs/2605.10659)
 
 <a id="paper-post-training-makes-large-language-models-less-human-like"></a>
 
-- Binz, Marcel, et al. "Post-training makes large language models less human-like." arXiv:2605.07632 (2026-05). [[link]](https://arxiv.org/abs/2605.07632)
+- Binz, Marcel, Elif Akata, Abdullah Almaatouq, et al. "Post-training makes large language models less human-like." arXiv:2605.07632 (2026-05). [[link]](https://arxiv.org/abs/2605.07632)
 
 <a id="paper-consumer-preference-transmission-in-agentic-markets"></a>
 
@@ -330,11 +330,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-multi-dimensional-bias-in-modeling-multi-dimensional-preferences-evaluating-the-ability-of-synthetic-agents-to-replace-human-participants-in-conjoint-experiments"></a>
 
-- Hung, Ho Ting, Nachiket Midha, Victor Y. Wu, and Yiwen Zhang. "Multi-dimensional Bias in Modeling Multi-dimensional Preferences: Evaluating the Ability of Synthetic Agents to Replace Human Participants in Conjoint Experiments." arXiv:2609.04243 (2026-08). [[link]](https://arxiv.org/abs/2609.04243)
+- Hung, Ho Ting, Nachiket Midha, Victor Y. Wu, et al. "Multi-dimensional Bias in Modeling Multi-dimensional Preferences: Evaluating the Ability of Synthetic Agents to Replace Human Participants in Conjoint Experiments." arXiv:2609.04243 (2026-08). [[link]](https://arxiv.org/abs/2609.04243)
 
 <a id="paper-do-richer-personas-improve-llm-survey-simulation-a-fidelity-paradox"></a>
 
-- Gordon, Andrew, et al. "Do Richer Personas Improve LLM Survey Simulation? A Fidelity Paradox." SSRN 7306183 (2026-08). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7306183)
+- Gordon, Andrew, Nora Petrova, John Burden, et al. "Do Richer Personas Improve LLM Survey Simulation? A Fidelity Paradox." SSRN 7306183 (2026-08). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7306183)
 
 <a id="paper-item-mean-surrogates-why-richer-personas-fail-to-deliver-individual-fidelity-in-llms-as-human-surrogates"></a>
 
@@ -342,7 +342,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-ai-moderated-interviews-for-market-research-and-digital-twins-calibration"></a>
 
-- Deng, Yuting, et al. "AI-Moderated Interviews for Market Research and Digital Twins Calibration." arXiv:2609.29143 (2026-09). [[link]](https://arxiv.org/abs/2609.29143)
+- Deng, Yuting, Jingxuan Liu, Olivier Toubia, et al. "AI-Moderated Interviews for Market Research and Digital Twins Calibration." arXiv:2609.29143 (2026-09). [[link]](https://arxiv.org/abs/2609.29143)
 
 <a id="paper-synthetic-data-in-marketing-research-how-to-evaluate-and-when-to-trust"></a>
 
@@ -370,7 +370,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-predicting-sustainable-consumption-behavior-under-incomplete-information-comparing-machine-learning-and-a-fine-tuned-large-language-model"></a>
 
-- Syed, Shayaan, et al. "Predicting Sustainable Consumption Behavior under Incomplete Information: Comparing Machine Learning and a Fine-Tuned Large Language Model." SSRN 7583827 (2026-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7583827)
+- Syed, Shayaan, Abdul Aziz Hulleck, Afef Saihi, et al. "Predicting Sustainable Consumption Behavior under Incomplete Information: Comparing Machine Learning and a Fine-Tuned Large Language Model." SSRN 7583827 (2026-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7583827)
 
 <a id="paper-decision-models-as-scalable-economic-surrogates-that-capture-human-variation"></a>
 
@@ -400,23 +400,23 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-from-values-to-opinions-predicting-human-behaviors-and-stances-using-value-injected-large-language-models"></a>
 
-- Kang, Dongjun, Joonsuk Park, Yohan Jo, and JinYeong Bak. "From Values to Opinions: Predicting Human Behaviors and Stances Using Value-Injected Large Language Models." Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing: 15539–15559 (2023-12). [[link]](https://doi.org/10.18653/v1/2023.emnlp-main.961)
+- Kang, Dongjun, Joonsuk Park, Yohan Jo, et al. "From Values to Opinions: Predicting Human Behaviors and Stances Using Value-Injected Large Language Models." Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing: 15539–15559 (2023-12). [[link]](https://doi.org/10.18653/v1/2023.emnlp-main.961)
 
 <a id="paper-community-cross-instruct-unsupervised-instruction-generation-for-aligning-large-language-models-to-online-communities"></a>
 
-- He, Zihao, et al. "Community-Cross-Instruct: Unsupervised Instruction Generation for Aligning Large Language Models to Online Communities." EMNLP 2024: 17001–17019 (2024-11). [[link]](https://doi.org/10.18653/v1/2024.emnlp-main.945)
+- He, Zihao, Minh Duc Chu, Rebecca Dorn, et al. "Community-Cross-Instruct: Unsupervised Instruction Generation for Aligning Large Language Models to Online Communities." EMNLP 2024: 17001–17019 (2024-11). [[link]](https://doi.org/10.18653/v1/2024.emnlp-main.945)
 
 <a id="paper-a-foundation-model-to-predict-and-capture-human-cognition"></a>
 
-- Binz, Marcel, et al. "A foundation model to predict and capture human cognition." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4)
+- Binz, Marcel, Elif Akata, Matthias Bethge, et al. "A foundation model to predict and capture human cognition." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4)
 
 <a id="paper-you-are-what-you-bought-generating-customer-personas-for-e-commerce-applications"></a>
 
-- Shi, Yimin, et al. "You Are What You Bought: Generating Customer Personas for E-commerce Applications." Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval: 1810–1819 (2025-07). [[link]](https://doi.org/10.1145/3726302.3730118)
+- Shi, Yimin, Yang Fei, Shiqi Zhang, et al. "You Are What You Bought: Generating Customer Personas for E-commerce Applications." Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval: 1810–1819 (2025-07). [[link]](https://doi.org/10.1145/3726302.3730118)
 
 <a id="paper-valid-inference-with-imperfect-synthetic-data"></a>
 
-- Byun, Yewon, et al. "Valid Inference with Imperfect Synthetic Data." Advances in Neural Information Processing Systems 38 (NeurIPS 2025): 180313–180352 (2025-12). [[link]](https://doi.org/10.52202/085713-5424)
+- Byun, Yewon, Shantanu Gupta, Zachary Lipton, et al. "Valid Inference with Imperfect Synthetic Data." Advances in Neural Information Processing Systems 38 (NeurIPS 2025): 180313–180352 (2025-12). [[link]](https://doi.org/10.52202/085713-5424)
 
 <a id="paper-large-language-models-for-market-research-a-data-augmentation-approach"></a>
 
@@ -428,19 +428,19 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-humanllm-towards-personalized-understanding-and-simulation-of-human-nature"></a>
 
-- Lei, Yuxuan, et al. "HumanLLM: Towards Personalized Understanding and Simulation of Human Nature." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1: 621–632 (2026-04). [[link]](https://doi.org/10.1145/3770854.3780294)
+- Lei, Yuxuan, Tianfu Wang, Jianxun Lian, et al. "HumanLLM: Towards Personalized Understanding and Simulation of Human Nature." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1: 621–632 (2026-04). [[link]](https://doi.org/10.1145/3770854.3780294)
 
 <a id="paper-agent-a-b-automated-and-scalable-a-b-testing-on-live-websites-with-interactive-llm-agents"></a>
 
-- Lu, Yuxuan, et al. "Agent A/B: Automated and Scalable A/B Testing on Live Websites with Interactive LLM Agents." Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems: 1–12 (2026-04). [[link]](https://doi.org/10.1145/3772363.3799039)
+- Lu, Yuxuan, Ting-Yao Hsu, Hansu Gu, et al. "Agent A/B: Automated and Scalable A/B Testing on Live Websites with Interactive LLM Agents." Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems: 1–12 (2026-04). [[link]](https://doi.org/10.1145/3772363.3799039)
 
 <a id="paper-generative-augmented-inference"></a>
 
-- Lu, Cheng, et al. "Generative Augmented Inference." ICML 2026, PMLR 306: 81730–81751 (2026-07). [[link]](https://proceedings.mlr.press/v306/lu26am.html)
+- Lu, Cheng, Mengxin Wang, Dennis Zhang, et al. "Generative Augmented Inference." ICML 2026, PMLR 306: 81730–81751 (2026-07). [[link]](https://proceedings.mlr.press/v306/lu26am.html)
 
 <a id="paper-beyond-marginal-distributions-a-framework-to-evaluate-the-representativeness-of-demographic-aligned-llms"></a>
 
-- Williams, Tristan, Franziska Weeber, Sebastian Padó, and Alan Akbik. "Beyond Marginal Distributions: A Framework to Evaluate the Representativeness of Demographic-Aligned LLMs." Findings of the Association for Computational Linguistics: ACL 2026: 4806–4826 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.findings-acl.236)
+- Williams, Tristan, Franziska Weeber, Sebastian Padó, et al. "Beyond Marginal Distributions: A Framework to Evaluate the Representativeness of Demographic-Aligned LLMs." Findings of the Association for Computational Linguistics: ACL 2026: 4806–4826 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.findings-acl.236)
 
 <a id="paper-adaptive-querying-with-ai-persona-priors"></a>
 
@@ -452,7 +452,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-data-driven-persona-conditioned-agents-for-a-b-test-simulation"></a>
 
-- Benomar, Ziyad, Weronika Łajewska, Leonardo Perelli, and Saab Mansour. "Data-Driven Persona-Conditioned Agents for A/B Test Simulation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track: 1323–1338 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-industry.79)
+- Benomar, Ziyad, Weronika Łajewska, Leonardo Perelli, et al. "Data-Driven Persona-Conditioned Agents for A/B Test Simulation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track: 1323–1338 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-industry.79)
 
 <a id="paper-when-persona-simulations-are-informative-graph-structured-signals-for-pluralistic-opinion-sensing"></a>
 
@@ -472,7 +472,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-llms-reproduce-human-purchase-intent-via-semantic-similarity-elicitation-of-likert-ratings"></a>
 
-- Maier, Benjamin F., et al. "LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings." arXiv:2510.08338 (2025-10). [[link]](https://arxiv.org/abs/2510.08338)
+- Maier, Benjamin F., Ulf Aslak, Luca Fiaschi, et al. "LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings." arXiv:2510.08338 (2025-10). [[link]](https://arxiv.org/abs/2510.08338)
 
 <a id="paper-from-model-choice-to-model-belief-establishing-a-new-measure-for-llm-based-research"></a>
 
@@ -492,15 +492,15 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-llm-saa-llm-persona-generated-distributions-for-decision-making"></a>
 
-- Baek, Jackie, et al. "LLM-SAA: LLM-persona Generated Distributions for Decision-making." arXiv:2602.06357 (2026-02). [[link]](https://arxiv.org/abs/2602.06357)
+- Baek, Jackie, Yunhan Chen, Ziyu Chi, et al. "LLM-SAA: LLM-persona Generated Distributions for Decision-making." arXiv:2602.06357 (2026-02). [[link]](https://arxiv.org/abs/2602.06357)
 
 <a id="paper-simgym-traffic-grounded-browser-agents-for-offline-a-b-testing-in-e-commerce"></a>
 
-- Castelo, Alberto, et al. "SimGym: Traffic-Grounded Browser Agents for Offline A/B Testing in E-Commerce." arXiv:2602.01443 (2026-02). [[link]](https://arxiv.org/abs/2602.01443)
+- Castelo, Alberto, Zahra Zanjani Foumani, Ailin Fan, et al. "SimGym: Traffic-Grounded Browser Agents for Offline A/B Testing in E-Commerce." arXiv:2602.01443 (2026-02). [[link]](https://arxiv.org/abs/2602.01443)
 
 <a id="paper-syn-digits-a-synthetic-control-framework-for-calibrated-digital-twin-simulation"></a>
 
-- Fan, Grace Jiarui, et al. "SYN-DIGITS: A Synthetic Control Framework for Calibrated Digital Twin Simulation." arXiv:2604.07513 (2026-04). [[link]](https://arxiv.org/abs/2604.07513)
+- Fan, Grace Jiarui, Chengpiao Huang, Tianyi Peng, et al. "SYN-DIGITS: A Synthetic Control Framework for Calibrated Digital Twin Simulation." arXiv:2604.07513 (2026-04). [[link]](https://arxiv.org/abs/2604.07513)
 
 <a id="paper-rectification-difficulty-and-optimal-sample-allocation-in-llm-augmented-surveys"></a>
 
@@ -536,7 +536,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-distributionally-robust-llm-augmentation-of-discrete-choice-models"></a>
 
-- Liu, Tianming, et al. "Distributionally Robust LLM Augmentation of Discrete Choice Models." SSRN 7500939 (2026-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7500939)
+- Liu, Tianming, Xi Lin, Ben Rosenblad, et al. "Distributionally Robust LLM Augmentation of Discrete Choice Models." SSRN 7500939 (2026-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7500939)
 
 <a id="paper-simulating-respondents-not-single-questions-coherent-survey-generation-with-large-language-models"></a>
 
@@ -548,7 +548,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-when-can-llm-digital-twins-reduce-human-measurement-from-behavioral-fidelity-to-statistical-substitutability"></a>
 
-- Wang, Steven, Kyle Hunt, Shaojie Tang, and Kenneth Joseph. "When Can LLM Digital Twins Reduce Human Measurement? From Behavioral Fidelity to Statistical Substitutability." arXiv:2609.07987 (2026-09). [[link]](https://arxiv.org/abs/2609.07987)
+- Wang, Steven, Kyle Hunt, Shaojie Tang, et al. "When Can LLM Digital Twins Reduce Human Measurement? From Behavioral Fidelity to Statistical Substitutability." arXiv:2609.07987 (2026-09). [[link]](https://arxiv.org/abs/2609.07987)
 
 <a id="paper-bias-geometry-and-the-value-of-auxiliary-data"></a>
 
@@ -563,60 +563,60 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-economic-valuation-of-product-features"></a>
 <a id="dataset-camera-conjoint"></a>
 
-- Allenby, Greg M., et al. "Economic valuation of product features." Quantitative Marketing and Economics 12(4): 421-456 (2014-08). [[link]](https://doi.org/10.1007/s11129-014-9150-x). Digital-camera choices: 332 respondents, 16 tasks each. [[data]](https://cran.r-project.org/package=bayesm)
+- Allenby, Greg M., Jeff D. Brazell, John R. Howell, et al. "Economic valuation of product features." Quantitative Marketing and Economics 12(4): 421-456 (2014-08). [[link]](https://doi.org/10.1007/s11129-014-9150-x). Digital-camera choices: 332 respondents, 16 tasks each. [[data]](https://cran.r-project.org/package=bayesm)
 
 <a id="paper-many-labs-2-investigating-variation-in-replicability-across-samples-and-settings"></a>
 <a id="dataset-many-labs-2"></a>
 
-- Klein, Richard A., et al. "Many Labs 2: Investigating Variation in Replicability Across Samples and Settings." Advances in Methods and Practices in Psychological Science 1(4): 443-490 (2018-12). [[link]](https://doi.org/10.1177/2515245918810225). 28 psychology replications; 15,305 participants across 36 countries/territories. [[data]](https://osf.io/8cd4r/)
+- Klein, Richard A., Michelangelo Vianello, Fred Hasselman, et al. "Many Labs 2: Investigating Variation in Replicability Across Samples and Settings." Advances in Methods and Practices in Psychological Science 1(4): 443-490 (2018-12). [[link]](https://doi.org/10.1177/2515245918810225). 28 psychology replications; 15,305 participants across 36 countries/territories. [[data]](https://osf.io/8cd4r/)
 
 <a id="paper-using-large-scale-experiments-and-machine-learning-to-discover-theories-of-human-decision-making"></a>
 <a id="dataset-choices13k"></a>
 
-- Peterson, Joshua C., et al. "Using large-scale experiments and machine learning to discover theories of human decision-making." Science 372(6547): 1209-1214 (2021-06). [[link]](https://doi.org/10.1126/science.abe2629). Choices13k: human choice frequencies for 13,006 risky-choice problems. [[data]](https://github.com/jcpeterson/choices13k)
+- Peterson, Joshua C., David D. Bourgin, Mayank Agrawal, et al. "Using large-scale experiments and machine learning to discover theories of human decision-making." Science 372(6547): 1209-1214 (2021-06). [[link]](https://doi.org/10.1126/science.abe2629). Choices13k: human choice frequencies for 13,006 risky-choice problems. [[data]](https://github.com/jcpeterson/choices13k)
 
 <a id="dataset-opinionqa"></a>
 
-- Santurkar, Shibani, et al. "[Whose Opinions Do Language Models Reflect?](#paper-whose-opinions-do-language-models-reflect)" ICML 2023, PMLR 202: 29971–30004 (2023-07). [[link]](https://proceedings.mlr.press/v202/santurkar23a.html). OpinionQA: 1,498 Pew survey questions with human and model responses. [[data]](https://worksheets.codalab.org/worksheets/0x6fb693719477478aac73fc07db333f69)
+- Santurkar, Shibani, Esin Durmus, Faisal Ladhak, et al. "[Whose Opinions Do Language Models Reflect?](#paper-whose-opinions-do-language-models-reflect)" ICML 2023, PMLR 202: 29971–30004 (2023-07). [[link]](https://proceedings.mlr.press/v202/santurkar23a.html). OpinionQA: 1,498 Pew survey questions with human and model responses. [[data]](https://worksheets.codalab.org/worksheets/0x6fb693719477478aac73fc07db333f69)
 
 <a id="dataset-psych-101-training"></a>
 <a id="dataset-psych-101-test"></a>
 
-- Binz, Marcel, et al. "[A foundation model to predict and capture human cognition](#paper-a-foundation-model-to-predict-and-capture-human-cognition)." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4). Psych-101: 160 experiments, 60,092 participants, 10.7M choices. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-101/tree/main)
+- Binz, Marcel, Elif Akata, Matthias Bethge, et al. "[A foundation model to predict and capture human cognition](#paper-a-foundation-model-to-predict-and-capture-human-cognition)." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4). Psych-101: 160 experiments, 60,092 participants, 10.7M choices. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-101/tree/main)
 
 <a id="paper-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation"></a>
 <a id="dataset-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation"></a>
 
-- Li, Rui, et al. "How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation." Findings of ACL 2025: 15738–15763 (2025-07). [[link]](https://doi.org/10.18653/v1/2025.findings-acl.813). 15,846 behaviors across 1,001 personas (synthetic, derived from literary works) with profile and history metadata. [[data]](https://github.com/O-L1RU1/BehaviorChain)
+- Li, Rui, Heming Xia, Xinfeng Yuan, et al. "How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation." Findings of ACL 2025: 15738–15763 (2025-07). [[link]](https://doi.org/10.18653/v1/2025.findings-acl.813). 15,846 behaviors across 1,001 personas (synthetic, derived from literary works) with profile and history metadata. [[data]](https://github.com/O-L1RU1/BehaviorChain)
 
 <a id="paper-database-report-twin-2k-500-a-data-set-for-building-digital-twins-of-over-2-000-people-based-on-their-answers-to-over-500-questions"></a>
 <a id="dataset-twin-2k-500"></a>
 
-- Toubia, Olivier, et al. "Database Report: Twin-2K-500: A Data Set for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions." Marketing Science 44(6): 1446–1455 (2025-08). [[link]](https://doi.org/10.1287/mksc.2025.0262). Four-wave surveys of 2,058 US participants, plus LLM responses. [[data]](https://huggingface.co/datasets/LLM-Digital-Twin/Twin-2K-500/tree/main)
+- Toubia, Olivier, George Z. Gui, Tianyi Peng, et al. "Database Report: Twin-2K-500: A Data Set for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions." Marketing Science 44(6): 1446–1455 (2025-08). [[link]](https://doi.org/10.1287/mksc.2025.0262). Four-wave surveys of 2,058 US participants, plus LLM responses. [[data]](https://huggingface.co/datasets/LLM-Digital-Twin/Twin-2K-500/tree/main)
 
 <a id="paper-alignsurvey-a-comprehensive-benchmark-for-human-preferences-alignment-in-social-surveys"></a>
 <a id="dataset-alignsurvey-a-comprehensive-benchmark-for-human-preferences-alignment-in-social-surveys"></a>
 
-- Lin, Chenxi, et al. "AlignSurvey: A Comprehensive Benchmark for Human Preferences Alignment in Social Surveys." Proceedings of the AAAI Conference on Artificial Intelligence 40(45): 38908–38916 (2026-03). [[link]](https://doi.org/10.1609/aaai.v40i45.41236). Social Foundation Corpus (44K+ interview dialogues, 400K+ survey records) plus full-pipeline survey datasets for four survey-simulation tasks. [[data]](https://github.com/PiLab-ZJU/AlignSurvey)
+- Lin, Chenxi, Weikang Yuan, Zhuoren Jiang, et al. "AlignSurvey: A Comprehensive Benchmark for Human Preferences Alignment in Social Surveys." Proceedings of the AAAI Conference on Artificial Intelligence 40(45): 38908–38916 (2026-03). [[link]](https://doi.org/10.1609/aaai.v40i45.41236). Social Foundation Corpus (44K+ interview dialogues, 400K+ survey records) plus full-pipeline survey datasets for four survey-simulation tasks. [[data]](https://github.com/PiLab-ZJU/AlignSurvey)
 
 <a id="paper-simbench-benchmarking-the-ability-of-large-language-models-to-simulate-human-behaviors"></a>
 
-- Hu, Tiancheng, et al. "SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors." ICLR 2026 (2026-04). [[link]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2fc4d6a6400addda7493b9db258c34e0-Abstract-Conference.html). 20 datasets of human decisions and self-assessments. [[data]](https://huggingface.co/datasets/pitehu/SimBench/tree/main)
+- Hu, Tiancheng, Joachim Baumann, Lorenzo Lupo, et al. "SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors." ICLR 2026 (2026-04). [[link]](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2fc4d6a6400addda7493b9db258c34e0-Abstract-Conference.html). 20 datasets of human decisions and self-assessments. [[data]](https://huggingface.co/datasets/pitehu/SimBench/tree/main)
 
 <a id="paper-opera-a-dataset-of-observation-persona-rationale-and-action-for-evaluating-llms-on-human-online-shopping-behavior-simulation"></a>
 <a id="dataset-opera-a-dataset-of-observation-persona-rationale-and-action-for-evaluating-llms-on-human-online-shopping-behavior-simulation"></a>
 
-- Wang, Ziyi, et al. "OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation." ACL 2026 (Volume 1: Long Papers): 43942–43960 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.acl-long.2033). Human online-shopping sessions: 51 users, 692 sessions, 28,904 action-observation pairs with personas and 604 self-reported rationales (human data). [[data]](https://huggingface.co/datasets/NEU-HAI/OPeRA)
+- Wang, Ziyi, Yuxuan Lu, Wenbo Li, et al. "OPeRA: A Dataset of Observation, Persona, Rationale, and Action for Evaluating LLMs on Human Online Shopping Behavior Simulation." ACL 2026 (Volume 1: Long Papers): 43942–43960 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.acl-long.2033). Human online-shopping sessions: 51 users, 692 sessions, 28,904 action-observation pairs with personas and 604 self-reported rationales (human data). [[data]](https://huggingface.co/datasets/NEU-HAI/OPeRA)
 
 <a id="paper-twinvoice-a-multi-dimensional-benchmark-towards-digital-twins-via-llm-persona-simulation"></a>
 <a id="dataset-twinvoice-a-multi-dimensional-benchmark-towards-digital-twins-via-llm-persona-simulation"></a>
 
-- Du, Bangde, et al. "TwinVoice: A Multi-dimensional Benchmark Towards Digital Twins via LLM Persona Simulation." Findings of the Association for Computational Linguistics: ACL 2026: 19604–19628 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.findings-acl.981). Persona-simulation benchmark of 5,687 instances (2,000 social, 2,500 interpersonal, 1,187 narrative). [[data]](https://huggingface.co/datasets/bangdedadi/TwinVoice)
+- Du, Bangde, Minghao Guo, Songming He, et al. "TwinVoice: A Multi-dimensional Benchmark Towards Digital Twins via LLM Persona Simulation." Findings of the Association for Computational Linguistics: ACL 2026: 19604–19628 (2026-07). [[link]](https://doi.org/10.18653/v1/2026.findings-acl.981). Persona-simulation benchmark of 5,687 instances (2,000 social, 2,500 interpersonal, 1,187 narrative). [[data]](https://huggingface.co/datasets/bangdedadi/TwinVoice)
 
 <a id="paper-shopgym-an-integrated-framework-for-realistic-simulation-and-scalable-benchmarking-of-e-commerce-web-agents"></a>
 <a id="dataset-shopgym-an-integrated-framework-for-realistic-simulation-and-scalable-benchmarking-of-e-commerce-web-agents"></a>
 
-- Savadikar, Chinmay, et al. "ShopGym: An Integrated Framework for Realistic Simulation and Scalable Benchmarking of E-Commerce Web Agents." NeurIPS 2026, Evaluations and Datasets Track (2026-12). [[link]](https://arxiv.org/abs/2605.16116). Sandbox e-commerce shops built from live storefronts and 224 shopping-agent tasks across six shops (three synthetic, three from real data), with the generation code. [[data]](https://github.com/agentic-foundation-modeling-research/shop-gym)
+- Savadikar, Chinmay, Mingyu Zhao, Yuanzheng Zhu, et al. "ShopGym: An Integrated Framework for Realistic Simulation and Scalable Benchmarking of E-Commerce Web Agents." NeurIPS 2026, Evaluations and Datasets Track (2026-12). [[link]](https://arxiv.org/abs/2605.16116). Sandbox e-commerce shops built from live storefronts and 224 shopping-agent tasks across six shops (three synthetic, three from real data), with the generation code. [[data]](https://github.com/agentic-foundation-modeling-research/shop-gym)
 
 <a id="dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench"></a>
 
@@ -624,12 +624,12 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="dataset-post-training-makes-large-language-models-less-human-like"></a>
 
-- Binz, Marcel, et al. "[Post-training makes large language models less human-like](#paper-post-training-makes-large-language-models-less-human-like)." arXiv:2605.07632 (2026-05). [[link]](https://arxiv.org/abs/2605.07632). Psych-201: human behavioral data from hundreds of psychology experiments (208,021 participants, 25.9 million responses); test split gated. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-201)
+- Binz, Marcel, Elif Akata, Abdullah Almaatouq, et al. "[Post-training makes large language models less human-like](#paper-post-training-makes-large-language-models-less-human-like)." arXiv:2605.07632 (2026-05). [[link]](https://arxiv.org/abs/2605.07632). Psych-201: human behavioral data from hundreds of psychology experiments (208,021 participants, 25.9 million responses); test split gated. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-201)
 
 <a id="paper-matraix-simulating-the-world-with-8-3-billion-persona-agents"></a>
 <a id="dataset-matraix-persona-1m"></a>
 
-- Li, Xiaomin, et al. "MatrAIx: Simulating the World with 8.3 Billion Persona Agents." arXiv:2608.04205 (2026-08). [[link]](https://arxiv.org/abs/2608.04205). 999,847 human-derived and synthetic personas with 1,290 attributes. [[data]](https://huggingface.co/datasets/MatrAIx2026/MatrAIx_Persona_1M_Public_Release/tree/main/data)
+- Li, Xiaomin, Yuexing Hao, Jianheng Hou, et al. "MatrAIx: Simulating the World with 8.3 Billion Persona Agents." arXiv:2608.04205 (2026-08). [[link]](https://arxiv.org/abs/2608.04205). 999,847 human-derived and synthetic personas with 1,290 attributes. [[data]](https://huggingface.co/datasets/MatrAIx2026/MatrAIx_Persona_1M_Public_Release/tree/main/data)
 
 ---
 
@@ -642,7 +642,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-frontiers-supporting-content-marketing-with-natural-language-generation"></a>
 
-- Reisenbichler, Martin, et al. "Frontiers: Supporting Content Marketing with Natural Language Generation." Marketing Science 41(3): 441–452 (2022-02). [[link]](https://doi.org/10.1287/mksc.2022.1354)
+- Reisenbichler, Martin, Thomas Reutterer, David A. Schweidel, et al. "Frontiers: Supporting Content Marketing with Natural Language Generation." Marketing Science 41(3): 441–452 (2022-02). [[link]](https://doi.org/10.1287/mksc.2022.1354)
 
 <a id="paper-the-caring-machine-feeling-ai-for-customer-care"></a>
 
@@ -650,7 +650,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-the-direct-effect-of-managerial-responses-when-politeness-backfires"></a>
 
-- Jin, Haofeng, Lili Wang, Yayuan Liu, and Yu Tong. "The Direct Effect of Managerial Responses: When Politeness Backfires." Production and Operations Management 34(7): 1957–1976 (2025-01). [[link]](https://doi.org/10.1177/10591478241309439)
+- Jin, Haofeng, Lili Wang, Yayuan Liu, et al. "The Direct Effect of Managerial Responses: When Politeness Backfires." Production and Operations Management 34(7): 1957–1976 (2025-01). [[link]](https://doi.org/10.1177/10591478241309439)
 
 <a id="paper-mind-the-gap-choice-independence-in-using-multilingual-llms-for-persuasive-co-writing-tasks-in-different-languages"></a>
 
@@ -662,7 +662,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-the-impact-of-verbal-and-visual-content-on-consumer-engagement-in-social-media-marketing"></a>
 
-- Liu, Lei, Yingfei Wang, Zhen Fang, and Shaohui Wu. "The Impact of Verbal and Visual Content on Consumer Engagement in Social Media Marketing." Production and Operations Management 34(11): 3416–3437 (2025-06). [[link]](https://doi.org/10.1177/10591478251349892)
+- Liu, Lei, Yingfei Wang, Zhen Fang, et al. "The Impact of Verbal and Visual Content on Consumer Engagement in Social Media Marketing." Production and Operations Management 34(11): 3416–3437 (2025-06). [[link]](https://doi.org/10.1177/10591478251349892)
 
 <a id="paper-applying-large-language-models-to-sponsored-search-advertising"></a>
 
@@ -670,7 +670,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-ads-that-talk-back-implications-and-perceptions-of-injecting-personalized-advertising-into-llm-chatbots"></a>
 
-- Tang, Brian Jay, et al. "Ads that Talk Back: Implications and Perceptions of Injecting Personalized Advertising into LLM Chatbots." Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 9(4): Article 213 (2025-12). [[link]](https://doi.org/10.1145/3770640)
+- Tang, Brian Jay, Kaiwen Sun, Noah T. Curran, et al. "Ads that Talk Back: Implications and Perceptions of Injecting Personalized Advertising into LLM Chatbots." Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies 9(4): Article 213 (2025-12). [[link]](https://doi.org/10.1145/3770640)
 
 <a id="paper-large-language-models-and-creative-content-design-a-case-study-of-email-marketing-at-wine-access"></a>
 
@@ -682,7 +682,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-generative-ai-and-sales-productivity-field-experiments-in-online-retail"></a>
 
-- Fang, Lu, et al. "Generative Artificial Intelligence and Sales Productivity: Field Experiments in Online Retail." Management Science (2026-11). [[link]](https://doi.org/10.1287/mnsc.2026.00623)
+- Fang, Lu, Zhe Yuan, Kaifu Zhang, et al. "Generative Artificial Intelligence and Sales Productivity: Field Experiments in Online Retail." Management Science (2026-11). [[link]](https://doi.org/10.1287/mnsc.2026.00623)
 
 <a id="paper-generative-artificial-intelligence-and-design-co-creation-in-luxury-new-product-development-the-power-of-discarded-ideas"></a>
 
@@ -690,19 +690,19 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-ai-in-disguise-quasi-experimental-analysis-of-a-large-scale-deployment-of-ai-generated-ads"></a>
 
-- Exner, Yannick, et al. "AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads." SSRN 5096969 (2025-03). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5096969)
+- Exner, Yannick, Jochen Hartmann, Oded Netzer, et al. "AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads." SSRN 5096969 (2025-03). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5096969)
 
 <a id="paper-comparing-llm-based-topic-modeling-and-sentiment-analysis-with-human-evaluation-of-consumer-insights"></a>
 
-- Ponnusamy, Madhumathi, Tushar Sonvani, Benjamin Traylor, and Gaurav Nanda. "Comparing LLM-Based Topic Modeling and Sentiment Analysis with Human Evaluation of Consumer Insights." SSRN 5362200 (2025-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5362200)
+- Ponnusamy, Madhumathi, Tushar Sonvani, Benjamin Traylor, et al. "Comparing LLM-Based Topic Modeling and Sentiment Analysis with Human Evaluation of Consumer Insights." SSRN 5362200 (2025-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5362200)
 
 <a id="paper-the-impact-of-visual-generative-ai-on-advertising-effectiveness"></a>
 
-- Lee, Hyesoo, et al. "The Impact of Visual Generative AI on Advertising Effectiveness." SSRN 5638311 (2025-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5638311)
+- Lee, Hyesoo, Vilma Todri, Panagiotis Adamopoulos, et al. "The Impact of Visual Generative AI on Advertising Effectiveness." SSRN 5638311 (2025-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5638311)
 
 <a id="paper-llm-generated-ads-from-personalization-parity-to-persuasion-superiority"></a>
 
-- Meguellati, Elyas, et al. "LLM-Generated Ads: From Personalization Parity to Persuasion Superiority." arXiv:2512.03373 (2025-12). [[link]](https://arxiv.org/abs/2512.03373)
+- Meguellati, Elyas, Stefano Civelli, Lei Han, et al. "LLM-Generated Ads: From Personalization Parity to Persuasion Superiority." arXiv:2512.03373 (2025-12). [[link]](https://arxiv.org/abs/2512.03373)
 
 <a id="paper-will-it-click-advertising-strategy-with-generative-ai"></a>
 
@@ -720,11 +720,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-ipl-leveraging-multimodal-large-language-models-for-intelligent-product-listing"></a>
 
-- Chen, Kang, et al. "IPL: Leveraging Multimodal Large Language Models for Intelligent Product Listing." Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track: 697–711 (2024-11). [[link]](https://doi.org/10.18653/v1/2024.emnlp-industry.52)
+- Chen, Kang, Qing Heng Zhang, Chengbao Lian, et al. "IPL: Leveraging Multimodal Large Language Models for Intelligent Product Listing." Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track: 697–711 (2024-11). [[link]](https://doi.org/10.18653/v1/2024.emnlp-industry.52)
 
 <a id="paper-long-term-ad-memorability-understanding-generating-memorable-ads"></a>
 
-- Si, Harini, et al. "Long-Term Ad Memorability: Understanding & Generating Memorable Ads." WACV 2025 (2025-02). [[link]](https://openaccess.thecvf.com/content/WACV2025/html/Si_Long-Term_Ad_Memorability_Understanding__Generating_Memorable_Ads_WACV_2025_paper.html)
+- Si, Harini, Somesh Singh, Yaman Kumar Singla, et al. "Long-Term Ad Memorability: Understanding & Generating Memorable Ads." WACV 2025 (2025-02). [[link]](https://openaccess.thecvf.com/content/WACV2025/html/Si_Long-Term_Ad_Memorability_Understanding__Generating_Memorable_Ads_WACV_2025_paper.html)
 
 <a id="paper-collaborating-with-generative-ai-in-consumer-culture-research"></a>
 
@@ -732,15 +732,15 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-mindfuse-towards-genai-explainability-in-marketing-strategy-co-creation"></a>
 
-- Farseev, Aleksandr, et al. "MindFuse: Towards GenAI Explainability in Marketing Strategy Co-Creation." Proceedings of the 33rd ACM International Conference on Multimedia: 12409–12418 (2025-10). [[link]](https://doi.org/10.1145/3746027.3758167)
+- Farseev, Aleksandr, Marlo Ongpin, Qi Yang, et al. "MindFuse: Towards GenAI Explainability in Marketing Strategy Co-Creation." Proceedings of the 33rd ACM International Conference on Multimedia: 12409–12418 (2025-10). [[link]](https://doi.org/10.1145/3746027.3758167)
 
 <a id="paper-picture-perfect-engaging-customers-with-visual-generative-ai"></a>
 
-- Heitmann, Mark, Tijmen P.J. Jansen, Martin Reisenbichler, and David A. Schweidel. "Picture Perfect: Engaging Customers with Visual Generative AI." Journal of Marketing 90(4): 74–96 (2026-01). [[link]](https://doi.org/10.1177/00222429251356993)
+- Heitmann, Mark, Tijmen P.J. Jansen, Martin Reisenbichler, et al. "Picture Perfect: Engaging Customers with Visual Generative AI." Journal of Marketing 90(4): 74–96 (2026-01). [[link]](https://doi.org/10.1177/00222429251356993)
 
 <a id="paper-gravity-a-framework-for-personalized-text-generation-via-profile-grounded-synthetic-preferences"></a>
 
-- Dey, Priyanka, et al. "GRAVITY: A Framework for Personalized Text Generation via Profile-Grounded Synthetic Preferences." EACL 2026, Long Papers: 7416–7436 (2026-03). [[link]](https://aclanthology.org/2026.eacl-long.348/)
+- Dey, Priyanka, Daniele Rosa, Wenqing Zheng, et al. "GRAVITY: A Framework for Personalized Text Generation via Profile-Grounded Synthetic Preferences." EACL 2026, Long Papers: 7416–7436 (2026-03). [[link]](https://aclanthology.org/2026.eacl-long.348/)
 
 <a id="paper-align-generative-artificial-intelligence-with-human-preferences-online-review-management"></a>
 
@@ -748,11 +748,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-design-your-ad-personalized-advertising-image-and-text-generation-with-unified-autoregressive-models"></a>
 
-- Xu, Yexing, et al. "Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models." CVPR 2026 (2026-06). [[link]](https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Design_Your_Ad_Personalized_Advertising_Image_and_Text_Generation_with_CVPR_2026_paper.pdf)
+- Xu, Yexing, Wei Feng, Shen Zhang, et al. "Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models." CVPR 2026 (2026-06). [[link]](https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Design_Your_Ad_Personalized_Advertising_Image_and_Text_Generation_with_CVPR_2026_paper.pdf)
 
 <a id="paper-evaluating-novel-unstructured-treatments-with-generative-ai-a-causal-prediction-framework"></a>
 
-- Ellickson, Paul B., et al. "Evaluating Novel Unstructured Treatments with Generative AI: A Causal Prediction Framework." Journal of Marketing Research (2026-08). [[link]](https://doi.org/10.1177/00222437261476639)
+- Ellickson, Paul B., Wreetabrata Kar, James C. Reeder, et al. "Evaluating Novel Unstructured Treatments with Generative AI: A Causal Prediction Framework." Journal of Marketing Research (2026-08). [[link]](https://doi.org/10.1177/00222437261476639)
 
 <a id="paper-leveraging-generative-artificial-intelligence-to-create-visual-content-in-digital-advertising"></a>
 
@@ -760,7 +760,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-targeted-service-improvement-for-individualized-providers"></a>
 
-- Qin, Jindong, Pan Zheng, Xiaojun Wang, and Yusen Xia. "Targeted service improvement for individualized providers." Production and Operations Management (2026-09). [[link]](https://doi.org/10.1177/10591478261485796)
+- Qin, Jindong, Pan Zheng, Xiaojun Wang, et al. "Targeted service improvement for individualized providers." Production and Operations Management (2026-09). [[link]](https://doi.org/10.1177/10591478261485796)
 
 <a id="paper-music-marketing-with-generative-ai"></a>
 
@@ -768,11 +768,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-recontextualizing-famous-quotes-for-brand-slogan-generation"></a>
 
-- Yang, Ziao, Zizhang Chen, Lei Zhang, and Hongfu Liu. "Recontextualizing Famous Quotes for Brand Slogan Generation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: 57651–57665 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-main.2535)
+- Yang, Ziao, Zizhang Chen, Lei Zhang, et al. "Recontextualizing Famous Quotes for Brand Slogan Generation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: 57651–57665 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-main.2535)
 
 <a id="paper-catch-me-if-you-can-identifying-fraudulent-physician-reviews-with-large-language-models-using-generative-pre-trained-transformers"></a>
 
-- Shukla, Aishwarya Deep, et al. "Catch Me If You Can: Identifying Fraudulent Physician Reviews with Large Language Models Using Generative Pre-Trained Transformers." arXiv:2304.09948 (2023-04). [[link]](https://arxiv.org/abs/2304.09948)
+- Shukla, Aishwarya Deep, Laksh Agarwal, Jie Mein, et al. "Catch Me If You Can: Identifying Fraudulent Physician Reviews with Large Language Models Using Generative Pre-Trained Transformers." arXiv:2304.09948 (2023-04). [[link]](https://arxiv.org/abs/2304.09948)
 
 <a id="paper-prompting-diverse-ideas-increasing-ai-idea-variance"></a>
 
@@ -801,7 +801,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce"></a>
 
-- Bagga, Puneet S., et al. "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce." arXiv:2511.20867 (2025-11). [[link]](https://arxiv.org/abs/2511.20867)
+- Bagga, Puneet S., Vivek F. Farias, Tamar Korkotashvili, et al. "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce." arXiv:2511.20867 (2025-11). [[link]](https://arxiv.org/abs/2511.20867)
 
 <a id="paper-from-reviews-to-actionable-insights-an-llm-based-approach-for-attribute-and-feature-extraction"></a>
 
@@ -809,7 +809,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-extracting-consumer-insight-from-text-a-large-language-model-approach-to-emotion-and-evaluation-measurement"></a>
 
-- Ludwig, Stephan, et al. "Extracting Consumer Insight from Text: A Large Language Model Approach to Emotion and Evaluation Measurement." arXiv:2602.15312 (2026-02). [[link]](https://arxiv.org/abs/2602.15312)
+- Ludwig, Stephan, Peter J. Danaher, Xiaohao Yang, et al. "Extracting Consumer Insight from Text: A Large Language Model Approach to Emotion and Evaluation Measurement." arXiv:2602.15312 (2026-02). [[link]](https://arxiv.org/abs/2602.15312)
 
 <a id="paper-a-cognitive-framework-for-idea-diversity-in-large-language-models"></a>
 
@@ -821,7 +821,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-interpreting-sensory-experience-in-customer-generated-text-a-large-language-model-llm-approach"></a>
 
-- Zhang, Tianyi, et al. "Interpreting Sensory Experience in Customer-generated Text: A Large Language Model (LLM) Approach." SSRN 6783159 (2026-05). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6783159)
+- Zhang, Tianyi, Jonas Schöne, Zhongtian Ji, et al. "Interpreting Sensory Experience in Customer-generated Text: A Large Language Model (LLM) Approach." SSRN 6783159 (2026-05). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6783159)
 
 <a id="paper-no-spoilers-a-contamination-free-llm-for-brand-perception-analysis"></a>
 
@@ -836,12 +836,12 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-persuasion-strategies-in-advertisements"></a>
 <a id="dataset-midas-persuasion"></a>
 
-- Kumar, Yaman, et al. "Persuasion Strategies in Advertisements." AAAI 2023, Proceedings of the AAAI Conference on Artificial Intelligence 37(1): 57-66 (2023-06). [[link]](https://doi.org/10.1609/aaai.v37i1.25076). Ad images, persuasion labels, and segmentation masks. [[data]](https://midas-research.github.io/persuasion-advertisements/)
+- Kumar, Yaman, Rajat Jha, Arunim Gupta, et al. "Persuasion Strategies in Advertisements." AAAI 2023, Proceedings of the AAAI Conference on Artificial Intelligence 37(1): 57-66 (2023-06). [[link]](https://doi.org/10.1609/aaai.v37i1.25076). Ad images, persuasion labels, and segmentation masks. [[data]](https://midas-research.github.io/persuasion-advertisements/)
 
 <a id="paper-striking-gold-in-advertising-standardization-and-exploration-of-ad-text-generation"></a>
 <a id="dataset-striking-gold-in-advertising-standardization-and-exploration-of-ad-text-generation"></a>
 
-- Mita, Masato, Soichiro Murakami, Akihiko Kato, and Peinan Zhang. "Striking Gold in Advertising: Standardization and Exploration of Ad Text Generation." ACL 2024 (Volume 1: Long Papers): 955–972 (2024-08). [[link]](https://doi.org/10.18653/v1/2024.acl-long.54). CAMERA: Japanese search-ad text generation benchmark from real ads, with landing-page descriptions, screenshots/OCR layout and queries as inputs and reference ad titles (12,395 train, 3,098 dev, 872 test inputs); human-written (real) ads. [[data]](https://github.com/CyberAgentAILab/camera)
+- Mita, Masato, Soichiro Murakami, Akihiko Kato, et al. "Striking Gold in Advertising: Standardization and Exploration of Ad Text Generation." ACL 2024 (Volume 1: Long Papers): 955–972 (2024-08). [[link]](https://doi.org/10.18653/v1/2024.acl-long.54). CAMERA: Japanese search-ad text generation benchmark from real ads, with landing-page descriptions, screenshots/OCR layout and queries as inputs and reference ad titles (12,395 train, 3,098 dev, 872 test inputs); human-written (real) ads. [[data]](https://github.com/CyberAgentAILab/camera)
 
 <a id="dataset-upworthy"></a>
 
@@ -850,21 +850,21 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-pvp-an-image-dataset-for-personalized-visual-persuasion-with-persuasion-strategies-viewer-characteristics-and-persuasiveness-ratings"></a>
 <a id="dataset-pvp"></a>
 
-- Kim, Junseo, et al. "PVP: An Image Dataset for Personalized Visual Persuasion with Persuasion Strategies, Viewer Characteristics, and Persuasiveness Ratings." ACL 2025, Long Papers: 19209-19237 (2025-07). [[link]](https://aclanthology.org/2025.acl-long.942/). Images, viewer profiles, persuasion strategies, and human persuasiveness ratings. [[data]](https://huggingface.co/datasets/holi-lab/PVP/tree/main)
+- Kim, Junseo, Jongwook Han, Dongmin Choi, et al. "PVP: An Image Dataset for Personalized Visual Persuasion with Persuasion Strategies, Viewer Characteristics, and Persuasiveness Ratings." ACL 2025, Long Papers: 19209-19237 (2025-07). [[link]](https://aclanthology.org/2025.acl-long.942/). Images, viewer profiles, persuasion strategies, and human persuasiveness ratings. [[data]](https://huggingface.co/datasets/holi-lab/PVP/tree/main)
 
 <a id="paper-adsqa-towards-advertisement-video-understanding"></a>
 <a id="dataset-adsqa-towards-advertisement-video-understanding"></a>
 
-- Long, Xinwei, et al. "AdsQA: Towards Advertisement Video Understanding." ICCV 2025 (2025-10). [[link]](https://doi.org/10.1109/iccv51701.2025.02172). Ad video QA benchmark: 1,544 human-made advertisement videos split into 10,962 clips (22.7 hours) with question-answer annotations for 5 tasks; video URLs and annotations released, raw videos not redistributed. [[data]](https://huggingface.co/datasets/TsinghuaC3I/AdsQA)
+- Long, Xinwei, Kai Tian, Peng Xu, et al. "AdsQA: Towards Advertisement Video Understanding." ICCV 2025 (2025-10). [[link]](https://doi.org/10.1109/iccv51701.2025.02172). Ad video QA benchmark: 1,544 human-made advertisement videos split into 10,962 clips (22.7 hours) with question-answer annotations for 5 tasks; video URLs and annotations released, raw videos not redistributed. [[data]](https://huggingface.co/datasets/TsinghuaC3I/AdsQA)
 
 <a id="paper-a-large-scale-benchmark-for-individual-treatment-effect-prediction-and-uplift-modeling"></a>
 <a id="dataset-criteo-uplift"></a>
 
-- Diemert, Eustache, et al. "A Large Scale Benchmark for Individual Treatment Effect Prediction and Uplift Modeling." arXiv:2111.10106 (2021-11). [[link]](https://arxiv.org/abs/2111.10106). Criteo Uplift: 14M ad-trial records with treatment, exposure, visits, and conversions. [[data]](https://huggingface.co/datasets/criteo/criteo-uplift/tree/main)
+- Diemert, Eustache, Artem Betlei, Christophe Renaudin, et al. "A Large Scale Benchmark for Individual Treatment Effect Prediction and Uplift Modeling." arXiv:2111.10106 (2021-11). [[link]](https://arxiv.org/abs/2111.10106). Criteo Uplift: 14M ad-trial records with treatment, exposure, visits, and conversions. [[data]](https://huggingface.co/datasets/criteo/criteo-uplift/tree/main)
 
 <a id="dataset-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce"></a>
 
-- Bagga, Puneet S., et al. "[E-GEO: A Testbed for Generative Engine Optimization in E-Commerce](#paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce)." arXiv:2511.20867 (2025-11). [[link]](https://arxiv.org/abs/2511.20867). 13,746 consumer product queries, each paired with 10 retrieved Amazon listings. [[data]](https://huggingface.co/datasets/psbagga17/E-GEO)
+- Bagga, Puneet S., Vivek F. Farias, Tamar Korkotashvili, et al. "[E-GEO: A Testbed for Generative Engine Optimization in E-Commerce](#paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce)." arXiv:2511.20867 (2025-11). [[link]](https://arxiv.org/abs/2511.20867). 13,746 consumer product queries, each paired with 10 retrieved Amazon listings. [[data]](https://huggingface.co/datasets/psbagga17/E-GEO)
 
 ---
 
@@ -876,19 +876,19 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-how-powerful-are-llms-to-support-multimodal-recommendation-a-reproducibility-study-of-llmrec"></a>
 
-- Fioretti, Maria Lucia, et al. "How Powerful are LLMs to Support Multimodal Recommendation? A Reproducibility Study of LLMRec." RecSys 2025: 774–782 (2025-09). [[link]](https://doi.org/10.1145/3705328.3748154)
+- Fioretti, Maria Lucia, Nicola Laterza, Alessia Preziosa, et al. "How Powerful are LLMs to Support Multimodal Recommendation? A Reproducibility Study of LLMRec." RecSys 2025: 774–782 (2025-09). [[link]](https://doi.org/10.1145/3705328.3748154)
 
 <a id="paper-language-of-images-classifying-marketing-images-with-transformers-and-vision-language-models"></a>
 
-- Witte, Maximilian, Mark Heitmann, Jochen Hartmann, and Keno Tetzlaff. "Language of images: Classifying marketing images with transformers and vision language models." International Journal of Research in Marketing 43(3): 827–846 (2026-01). [[link]](https://doi.org/10.1016/j.ijresmar.2026.01.001)
+- Witte, Maximilian, Mark Heitmann, Jochen Hartmann, et al. "Language of images: Classifying marketing images with transformers and vision language models." International Journal of Research in Marketing 43(3): 827–846 (2026-01). [[link]](https://doi.org/10.1016/j.ijresmar.2026.01.001)
 
 <a id="paper-large-language-models-augment-or-substitute-human-experts-in-idea-screening"></a>
 
-- Kireyev, Pavel, Brendon Rhodes, Cathy L. Yang, and Abhishek Borah. "Large Language Models Augment or Substitute Human Experts in Idea Screening." SSRN 5634331 (2025-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5634331)
+- Kireyev, Pavel, Brendon Rhodes, Cathy L. Yang, et al. "Large Language Models Augment or Substitute Human Experts in Idea Screening." SSRN 5634331 (2025-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5634331)
 
 <a id="paper-jump-start-or-false-start-a-theoretical-and-empirical-evaluation-of-llm-initialized-bandits"></a>
 
-- Bayley, Adam, et al. "Jump Start or False Start? A Theoretical and Empirical Evaluation of LLM-initialized Bandits." arXiv:2604.02527 (2026-04). [[link]](https://arxiv.org/abs/2604.02527)
+- Bayley, Adam, Xiaodan Zhu, Raquel Aoki, et al. "Jump Start or False Start? A Theoretical and Empirical Evaluation of LLM-initialized Bandits." arXiv:2604.02527 (2026-04). [[link]](https://arxiv.org/abs/2604.02527)
 
 ### 3.2 Methods and Improvements
 
@@ -898,7 +898,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-against-opacity-explainable-ai-and-large-language-models-for-effective-digital-advertising"></a>
 
-- Yang, Qi, et al. "Against Opacity: Explainable AI and Large Language Models for Effective Digital Advertising." Proceedings of the 31st ACM International Conference on Multimedia: 9299–9305 (2023-10). [[link]](https://doi.org/10.1145/3581783.3612817)
+- Yang, Qi, Marlo Ongpin, Sergey Nikolenko, et al. "Against Opacity: Explainable AI and Large Language Models for Effective Digital Advertising." Proceedings of the 31st ACM International Conference on Multimedia: 9299–9305 (2023-10). [[link]](https://doi.org/10.1145/3581783.3612817)
 
 <a id="paper-jump-starting-bandits-with-llm-generated-prior-knowledge"></a>
 
@@ -910,11 +910,11 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-leadre-multi-faceted-knowledge-enhanced-llm-empowered-display-advertisement-recommender-system"></a>
 
-- Li, Fengxin, et al. "LEADRE: Multi-Faceted Knowledge Enhanced LLM Empowered Display Advertisement Recommender System." Proceedings of the VLDB Endowment 18(12): 4763–4776 (2025-09). [[link]](https://doi.org/10.14778/3750601.3750602)
+- Li, Fengxin, Yi Li, Yue Liu, et al. "LEADRE: Multi-Faceted Knowledge Enhanced LLM Empowered Display Advertisement Recommender System." Proceedings of the VLDB Endowment 18(12): 4763–4776 (2025-09). [[link]](https://doi.org/10.14778/3750601.3750602)
 
 <a id="paper-integrating-large-language-models-into-recommendation-via-mutual-augmentation-and-adaptive-aggregation"></a>
 
-- Luo, Sichun, et al. "Integrating Large Language Models Into Recommendation via Mutual Augmentation and Adaptive Aggregation." IEEE Journal of Selected Topics in Signal Processing 20(1): 77–89 (2026-01). [[link]](https://doi.org/10.1109/JSTSP.2026.3653160)
+- Luo, Sichun, Yuxuan Yao, Bowei He, et al. "Integrating Large Language Models Into Recommendation via Mutual Augmentation and Adaptive Aggregation." IEEE Journal of Selected Topics in Signal Processing 20(1): 77–89 (2026-01). [[link]](https://doi.org/10.1109/JSTSP.2026.3653160)
 
 <a id="paper-adgazer-improving-contextual-advertising-with-theory-informed-machine-learning"></a>
 
@@ -926,7 +926,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-predicting-consumer-in-store-purchase-through-real-time-video-analytics-an-advanced-computer-vision-and-deep-learning-approach"></a>
 
-- Li, Rubing, et al. "Predicting Consumer In-Store Purchase Through Real-Time Video Analytics: An Advanced Computer Vision and Deep Learning Approach." Information Systems Research (2026-07). [[link]](https://doi.org/10.1287/isre.2023.0432)
+- Li, Rubing, Wen Wang, Kaiquan Xu, et al. "Predicting Consumer In-Store Purchase Through Real-Time Video Analytics: An Advanced Computer Vision and Deep Learning Approach." Information Systems Research (2026-07). [[link]](https://doi.org/10.1287/isre.2023.0432)
 
 <a id="paper-express-behavioral-research-through-interpretable-dimensionality-reduced-generative-ai-embeddings-bridge-a-method-to-incorporate-real-world-stimuli-in-consumer-experiments"></a>
 
@@ -934,7 +934,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-express-from-chit-chat-to-conversion-cost-efficient-conversational-recommendation-via-retrospective-learning-and-isolated-reflection"></a>
 
-- Wang, Jiahui, et al. "EXPRESS: From Chit-Chat to Conversion: Cost-Efficient Conversational Recommendation via Retrospective Learning and Isolated Reflection." Production and Operations Management (2026-10). [[link]](https://doi.org/10.1177/10591478261502836)
+- Wang, Jiahui, Hongke Zhao, Likang Wu, et al. "EXPRESS: From Chit-Chat to Conversion: Cost-Efficient Conversational Recommendation via Retrospective Learning and Isolated Reflection." Production and Operations Management (2026-10). [[link]](https://doi.org/10.1177/10591478261502836)
 
 <a id="paper-correcting-the-unobserved-textual-confounding-factors-in-regression-by-bert-and-partially-linear-regression"></a>
 
@@ -954,7 +954,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-infusing-organizational-memory-in-marketing-analytics-with-llm-enhanced-automl"></a>
 
-- Lei, Lin, et al. "Infusing Organizational Memory in Marketing Analytics with LLM-Enhanced AutoML." SSRN 5648891 (2025-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5648891)
+- Lei, Lin, Chenyu Huang, Wenzhe Mao, et al. "Infusing Organizational Memory in Marketing Analytics with LLM-Enhanced AutoML." SSRN 5648891 (2025-10). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5648891)
 
 <a id="paper-when-creative-is-cheap-but-attention-is-not-budgeted-creative-testing-policies-for-generative-ai-assisted-marketing-content"></a>
 
@@ -962,7 +962,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-stamp-a-standardized-protocol-and-web-application-for-llm-based-text-classification"></a>
 
-- Lin, Yufan, Sunil Singh, Brady Hodges, and Raymond Yang. "STAMP: A Standardized Protocol and Web Application for LLM-based Text Classification." SSRN 6442279 (2026-04). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6442279)
+- Lin, Yufan, Sunil Singh, Brady Hodges, et al. "STAMP: A Standardized Protocol and Web Application for LLM-based Text Classification." SSRN 6442279 (2026-04). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6442279)
 
 <a id="paper-using-llm-based-priors-to-optimize-choice-designs-in-conjoint-experiments"></a>
 
@@ -986,7 +986,7 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 <a id="paper-mars-technical-report"></a>
 
-- Liu, Tong, et al. "MARS Technical Report." arXiv:2611.24006 (2026-11). [[link]](https://arxiv.org/abs/2611.24006)
+- Liu, Tong, Chaoqun Hou, Longxiang Xiong, et al. "MARS Technical Report." arXiv:2611.24006 (2026-11). [[link]](https://arxiv.org/abs/2611.24006)
 
 ### 3.3 Benchmarks and Datasets
 
@@ -998,12 +998,12 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-kuairec-a-fully-observed-dataset-and-insights-for-evaluating-recommender-systems"></a>
 <a id="dataset-kuairec"></a>
 
-- Gao, Chongming, et al. "KuaiRec: A Fully-Observed Dataset and Insights for Evaluating Recommender Systems." CIKM 2022: 540-550 (2022-10). [[link]](https://doi.org/10.1145/3511808.3557220). Short-video watch feedback, dense user-item data, and video metadata. [[data]](https://zenodo.org/records/18164998)
+- Gao, Chongming, Shijun Li, Wenqiang Lei, et al. "KuaiRec: A Fully-Observed Dataset and Insights for Evaluating Recommender Systems." CIKM 2022: 540-550 (2022-10). [[link]](https://doi.org/10.1145/3511808.3557220). Short-video watch feedback, dense user-item data, and video metadata. [[data]](https://zenodo.org/records/18164998)
 
 <a id="paper-kuairand-an-unbiased-sequential-recommendation-dataset-with-randomly-exposed-videos"></a>
 <a id="dataset-kuairand"></a>
 
-- Gao, Chongming, et al. "KuaiRand: An Unbiased Sequential Recommendation Dataset with Randomly Exposed Videos." CIKM 2022: 3953-3957 (2022-10). [[link]](https://doi.org/10.1145/3511808.3557624). Short-video logs with randomized exposures and 12 feedback signals. [[data]](https://zenodo.org/records/10439422)
+- Gao, Chongming, Shijun Li, Yuan Zhang, et al. "KuaiRand: An Unbiased Sequential Recommendation Dataset with Randomly Exposed Videos." CIKM 2022: 3953-3957 (2022-10). [[link]](https://doi.org/10.1145/3511808.3557624). Short-video logs with randomized exposures and 12 feedback signals. [[data]](https://zenodo.org/records/10439422)
 
 See also [Criteo Uplift](#dataset-criteo-uplift) for advertising-trial data.
 

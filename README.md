@@ -3,8 +3,8 @@
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
 ![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-135-4C70C8?style=for-the-badge)
-![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-52-D98757?style=for-the-badge)
-![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-31-9865C6?style=for-the-badge)
+![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-62-D98757?style=for-the-badge)
+![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-37-9865C6?style=for-the-badge)
 
 </div>
 
@@ -656,6 +656,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Huang, Ming-Hui, and Roland T. Rust. "The Caring Machine: Feeling AI for Customer Care." Journal of Marketing 88(5): 1–23 (2024-03). [[link]](https://doi.org/10.1177/00222429231224748)
 
+<a id="paper-the-power-of-generative-marketing-can-generative-ai-create-superhuman-visual-marketing-content"></a>
+
+- Hartmann, Jochen, Yannick Exner, and Samuel Domdey. "The power of generative marketing: Can generative AI create superhuman visual marketing content?" International Journal of Research in Marketing 42(1): 13–31 (2024-09). [[link]](https://doi.org/10.1016/j.ijresmar.2024.09.002)
+
 <a id="paper-the-direct-effect-of-managerial-responses-when-politeness-backfires"></a>
 
 - Jin, Haofeng, Lili Wang, Yayuan Liu, et al. "The Direct Effect of Managerial Responses: When Politeness Backfires." Production and Operations Management 34(7): 1957–1976 (2025-01). [[link]](https://doi.org/10.1177/10591478241309439)
@@ -667,6 +671,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-frontiers-generative-ai-and-personalized-video-advertisements"></a>
 
 - Kapoor, Anuj, and Madhav Kumar. "Frontiers: Generative AI and Personalized Video Advertisements." Marketing Science 44(4): 733–747 (2025-05). [[link]](https://doi.org/10.1287/mksc.2023.0494)
+
+<a id="paper-is-relevancy-everything-a-deep-learning-approach-to-understand-the-effect-of-image-text-congruence"></a>
+
+- Cao, Jingcun, Xiaolin Li, and Lingling Zhang. "Is Relevancy Everything? A Deep-Learning Approach to Understand the Effect of Image-Text Congruence." Management Science 71(12): 10579–10602 (2025-05). [[link]](https://doi.org/10.1287/mnsc.2022.01896)
 
 <a id="paper-the-impact-of-verbal-and-visual-content-on-consumer-engagement-in-social-media-marketing"></a>
 
@@ -688,9 +696,17 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Kaiser, Maximilian, and Christian Schulze. "Frontiers: ChatGPT Referrals to E-Commerce Websites: How Do LLMs Compare Against Traditional Channels?" Marketing Science 45(4): 699–715 (2026-04). [[link]](https://doi.org/10.1287/mksc.2025.0489)
 
+<a id="paper-frontiers-discrimination-against-femininity-in-headshots-a-field-experiment-with-ai-enabled-controllable-stimuli-generation"></a>
+
+- Luo, Lan E., and Olivier Toubia. "Frontiers: Discrimination Against Femininity in Headshots: A Field Experiment with AI-Enabled Controllable Stimuli Generation." Marketing Science (2026-09). [[link]](https://doi.org/10.1287/mksc.2024.1176)
+
 <a id="paper-generative-ai-and-sales-productivity-field-experiments-in-online-retail"></a>
 
 - Fang, Lu, Zhe Yuan, Kaifu Zhang, et al. "Generative Artificial Intelligence and Sales Productivity: Field Experiments in Online Retail." Management Science (2026-11). [[link]](https://doi.org/10.1287/mnsc.2026.00623)
+
+<a id="paper-unboxing-engagement-in-youtube-influencer-videos-an-attention-based-approach"></a>
+
+- Rajaram, Prashant, and Puneet Manchanda. "Unboxing Engagement in YouTube Influencer Videos: An Attention-Based Approach." arXiv:2012.12311 (2020-12). [[link]](https://arxiv.org/abs/2012.12311)
 
 <a id="paper-generative-artificial-intelligence-and-design-co-creation-in-luxury-new-product-development-the-power-of-discarded-ideas"></a>
 
@@ -720,15 +736,27 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Agarwal, Saharsh, and Ananya Sen. "The Impact of Google AI Overviews on Publisher Traffic and User Experience: Evidence from a Field Experiment." SSRN 6513059 (2026-04). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6513059)
 
+<a id="paper-summarize-or-tease-how-thumbnails-represent-videos-and-shape-viewing-decisions"></a>
+
+- Yang, Jasmine Y., and Oded Netzer. "Summarize or Tease: How Thumbnails Represent Videos and Shape Viewing Decisions." (2026-05). [[link]](https://yyang24.github.io/papers/What_Makes_for_A_Good_Thumbnail.pdf)
+
 <a id="paper-modeling-engagement-with-brand-and-organizational-tiktok-videos-using-machine-assisted-theory-ensemble-annotation"></a>
 
 - Paekivi, Sander, and Andres Karjus. "Modeling Engagement with Brand and Organizational TikTok Videos Using Machine-Assisted Theory-Ensemble Annotation." arXiv:2606.16053 (2026-06). [[link]](https://arxiv.org/abs/2606.16053)
 
 ### 2.2 Methods and Improvements
 
+<a id="paper-complementing-human-effort-in-online-reviews-a-deep-learning-approach-to-automatic-content-generation-and-review-synthesis"></a>
+
+- Carlson, Keith, Praveen K. Kopalle, Allen Riddell, et al. "Complementing human effort in online reviews: A deep learning approach to automatic content generation and review synthesis." International Journal of Research in Marketing 40(1): 54–74 (2022-02). [[link]](https://doi.org/10.1016/j.ijresmar.2022.02.004)
+
 <a id="paper-ipl-leveraging-multimodal-large-language-models-for-intelligent-product-listing"></a>
 
 - Chen, Kang, Qing Heng Zhang, Chengbao Lian, et al. "IPL: Leveraging Multimodal Large Language Models for Intelligent Product Listing." Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track: 697–711 (2024-11). [[link]](https://doi.org/10.18653/v1/2024.emnlp-industry.52)
+
+<a id="paper-hypothesis-generation-with-large-language-models"></a>
+
+- Zhou, Yangqiaoyu, Haokun Liu, Tejes Srivastava, et al. "Hypothesis Generation with Large Language Models." 1st Workshop on NLP for Science (NLP4Science) at EMNLP 2024: 117–139 (2024-11). [[link]](https://doi.org/10.18653/v1/2024.nlp4science-1.10)
 
 <a id="paper-long-term-ad-memorability-understanding-generating-memorable-ads"></a>
 
@@ -737,6 +765,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-collaborating-with-generative-ai-in-consumer-culture-research"></a>
 
 - Epp, Amber M, and Ashlee Humphreys. "Collaborating with Generative AI in Consumer Culture Research." Journal of Consumer Research 52(1): 32–48 (2025-05). [[link]](https://doi.org/10.1093/jcr/ucaf014)
+
+<a id="paper-sparse-autoencoders-for-hypothesis-generation"></a>
+
+- Movva, Rajiv, Kenny Peng, Nikhil Garg, et al. "Sparse Autoencoders for Hypothesis Generation." ICML 2025, PMLR 267: 44997–45023 (2025-07). [[link]](https://proceedings.mlr.press/v267/movva25a.html)
 
 <a id="paper-mindfuse-towards-genai-explainability-in-marketing-strategy-co-creation"></a>
 
@@ -790,6 +822,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Angelopoulos, Panagiotis, Kevin Lee, and Sanjog Misra. "Causal Alignment: Augmenting Language Models with A/B Tests." SSRN 4781850 (2024-04). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4781850)
 
+<a id="paper-words-that-work-using-large-language-models-to-generate-and-refine-hypotheses-from-text"></a>
+
+- Batista, Rafael M., and James Ross. "Words that Work: Using Large Language Models to Generate and Refine Hypotheses from Text." SSRN 4926398 (2024-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4926398)
+
 <a id="paper-transforming-the-voice-of-the-customer-large-language-models-for-identifying-customer-needs"></a>
 
 - Timoshenko, Artem, Chengfeng Mao, and John R. Hauser. "Transforming the Voice of the Customer: Large Language Models for Identifying Customer Needs." arXiv:2503.01870 (2025-02). [[link]](https://arxiv.org/abs/2503.01870)
@@ -801,6 +837,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-generative-personalization-with-textual-and-non-textual-data"></a>
 
 - Yin, Mingzhang, Ruijiang Gao, and Ziwei Cong. "Generative Personalization with Textual and Non-textual Data." SSRN 5329729 (2025-06). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5329729)
+
+<a id="paper-guided-creativity-ai-intermediation-for-enhancing-originality-and-quality-in-visual-design"></a>
+
+- Wu, Xuekang, Guy Aridor, and Artem Timoshenko. "Guided Creativity: AI Intermediation for Enhancing Originality and Quality in Visual Design." SSRN 5371575 (2025-07). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5371575)
 
 <a id="paper-from-what-works-to-why-it-works-knowledge-guided-fine-tuning-for-content-generation"></a>
 <a id="paper-why-it-works-can-llm-hypotheses-improve-ai-generated-marketing-content"></a>
@@ -908,6 +948,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Yang, Qi, Marlo Ongpin, Sergey Nikolenko, et al. "Against Opacity: Explainable AI and Large Language Models for Effective Digital Advertising." Proceedings of the 31st ACM International Conference on Multimedia: 9299–9305 (2023-10). [[link]](https://doi.org/10.1145/3581783.3612817)
 
+<a id="paper-can-ai-and-ai-hybrids-detect-persuasion-skills-salesforce-hiring-with-conversational-video-interviews"></a>
+
+- Chakraborty, Ishita, Khai Chiong, Howard Dover, et al. "Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews." Marketing Science 44(1): 30–53 (2024-09). [[link]](https://doi.org/10.1287/mksc.2023.0149)
+
 <a id="paper-jump-starting-bandits-with-llm-generated-prior-knowledge"></a>
 
 - Alamdari, Parand A., Yanshuai Cao, and Kevin H. Wilson. "Jump Starting Bandits with LLM-Generated Prior Knowledge." EMNLP 2024: 19821–19833 (2024-11). [[link]](https://aclanthology.org/2024.emnlp-main.1107/)
@@ -915,6 +959,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments"></a>
 
 - Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng. "LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments." Marketing Science 44(5): 995–1016 (2025-03). [[link]](https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990)
+
+<a id="paper-ai-for-customer-journeys-a-transformer-approach"></a>
+
+- Lu, Zipei, and P. K. Kannan. "AI for Customer Journeys: A Transformer Approach." Journal of Marketing Research 63(1): 1–26 (2025-05). [[link]](https://doi.org/10.1177/00222437251347268)
 
 <a id="paper-leadre-multi-faceted-knowledge-enhanced-llm-empowered-display-advertisement-recommender-system"></a>
 
@@ -927,6 +975,14 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-adgazer-improving-contextual-advertising-with-theory-informed-machine-learning"></a>
 
 - Ye, Jianping, Michel Wedel, and Rik Pieters. "AdGazer: Improving Contextual Advertising with Theory-Informed Machine Learning." Journal of Marketing 90(4): 122–144 (2026-03). [[link]](https://doi.org/10.1177/00222429251396114)
+
+<a id="paper-demand-estimation-with-text-and-image-data"></a>
+
+- Compiani, Giovanni, Ilya Morozov, and Stephan Seiler. "Demand Estimation with Text and Image Data." RAND Journal of Economics 57(4): 861–877 (2026-03). [[link]](https://doi.org/10.1111/1756-2171.70052)
+
+<a id="paper-modeling-dynamic-consumer-preferences-from-few-shot-data-a-meta-learning-approach"></a>
+
+- Yin, Mingzhang, Khaled Boughanmi, and Anirban Mukherjee. "Modeling Dynamic Consumer Preferences from Few-Shot Data: A Meta-Learning Approach." Journal of Marketing Research (2026-06). [[link]](https://doi.org/10.1177/00222437261458290)
 
 <a id="paper-interpretable-recommendations-and-parameter-grounded-llm-explanations-with-multigraph-attention"></a>
 
@@ -951,6 +1007,14 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-creating-synthetic-experts-with-generative-artificial-intelligence"></a>
 
 - Ringel, Daniel. "Creating Synthetic Experts with Generative Artificial Intelligence." SSRN 4542949 (2023-08). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4542949)
+
+<a id="paper-sequential-choice-in-ordered-bundles"></a>
+
+- Kohli, Rajeev, Kriste Krstovski, Hengyu Kuang, et al. "Sequential choice in ordered bundles." arXiv:2410.21670 (2024-10). [[link]](https://arxiv.org/abs/2410.21670)
+
+<a id="paper-the-market-basket-transformer-a-new-foundation-model-for-retail"></a>
+
+- Gabel, Sebastian, and Daniel M. Ringel. "The Market Basket Transformer: A New Foundation Model for Retail." SSRN 4335141 (2024-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335141)
 
 <a id="paper-generative-brand-choice"></a>
 

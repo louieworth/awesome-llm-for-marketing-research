@@ -19,9 +19,23 @@ Produces one review PR per run. The maintainer approves papers in the PR; `/appl
 python3 scripts/fetch_candidates.py --until "$DATE"
 ```
 
-The script prints a stats JSON. Candidates an earlier scan left over the screening cap are carried in first (`carried_over`); this run's own over-cap candidates are stored as `deferred` in the proposals file in step 4, so nothing over the cap is lost. If `to_screen` is 0, report the stats and stop: no branch, no PR. If the arXiv or Crossref requests fail with HTTP 403 (`host_not_allowed` or a tunnel failure), the cloud environment's network allowlist is missing a host (see `scan/README.md`). Report that and stop.
+The script prints a stats JSON. Candidates an earlier scan left over the screening cap are carried in first (`carried_over`); this run's own over-cap candidates are stored as `deferred` in the proposals file in step 4, so nothing over the cap is lost. If `to_screen` is 0, go on to step 1b, which decides whether to stop. If the arXiv or Crossref requests fail with HTTP 403 (`host_not_allowed` or a tunnel failure), the cloud environment's network allowlist is missing a host (see `scan/README.md`). Report that and stop.
 
 Crossref lacks abstracts for some journals and for most SSRN papers from before 2026, so the script fills them by DOI from OpenAlex, then Semantic Scholar. For SSRN candidates still missing one it also searches OpenAlex for another version of the same work (same title and a shared author), and records where each abstract came from in `abstract_source` (`ssrn_abstracts_missing` and `ssrn_abstracts_filled` in the stats). The fill is optional. If the script prints `openalex abstract fill stopped`, `openalex version search stopped` or `semantic scholar abstract fill stopped`, do not stop: continue with the candidates as fetched, and add one line to the PR body naming the blocked host and the `abstracts_missing` or `ssrn_abstracts_missing` count. Screeners mark a candidate that still has no abstract `uncertain` with a ⚠️ "no abstract" note, unless its title clearly puts it out of scope (`scan/criteria.md`, "Decisions").
+
+## 1b. Sweep the references of newly added papers
+
+```bash
+python3 scripts/reference_sweep.py --append
+```
+
+Run this even when step 1 reported `to_screen` 0. The script takes the papers added to README.md since the last scan date and reads their reference lists: from OpenAlex, or, when OpenAlex has none, from the paper's PDF through `pdftotext`. It adds to `scan/work/candidates.json` the references that are not in the collection, were not screened before, are not already deferred, and date from `reference_sweep.min_year` on. These candidates skip the keyword filter, because they are the papers it misses: working papers on author sites, papers whose marketing setting is only in the evaluation data, and preprints whose abstract names no model term. They carry `found_via: "reference_sweep"` and go through the same steps as keyword candidates. The sweep has its own cap (`reference_sweep.max_screen`); references over it are deferred to the next scan and never take keyword candidates' slots. CIDs are renumbered, so list them only after this step.
+
+The script prints a stats JSON. `total_to_screen` is the number of candidates for step 2. If it is 0, report both stats outputs and stop: no branch, no PR. The per-paper report is in `scan/work/reference_sweep.md`.
+
+- If the script says `pdftotext not found`, install poppler (`apt-get install -y poppler-utils`, with `sudo` if needed) and rerun the step. If that fails, continue: papers whose references OpenAlex lists are still swept.
+- Sources with no references found (`no_references`) are listed with a note, for example an SSRN paper, whose PDF the script never downloads because of SSRN's Cloudflare check. Add one line to the PR body naming them, so that the maintainer can sweep a downloaded PDF by hand.
+- Failed requests to OpenAlex, Crossref or arXiv are listed under `errors`. Do not stop for them: continue, and add one line to the PR body naming the host.
 
 ## 2. Screen (parallel)
 
@@ -93,5 +107,6 @@ Reply with:
 
 - the PR URL;
 - the counts (fetched per source, screened, include / uncertain / exclude);
+- the reference sweep: papers swept, references already in the collection, new candidates, and papers with no references found;
 - one line per proposed paper: cid, section, title;
 - anything the agents flagged as unresolved.

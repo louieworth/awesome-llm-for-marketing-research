@@ -38,7 +38,7 @@ The rules live in [`scan/criteria.md`](criteria.md). They are narrower than [`do
   - **C, marketing methods:** LLMs that generate or analyze marketing content (category 2) or augment marketing models and algorithms (category 3).
 - **Track B bar.** A track B paper must be published in a peer-reviewed venue (a journal, or the main proceedings or Findings of a major conference), have at least 100 citations or 50 a year, or have a business-school author.
 - **Length.** An arXiv preprint needs at least 20 pages (8 on the industry-experiment route).
-- **Journals.** An article in a journal outside the UTD 24, marketing journals and flagship journals (Nature, Science, PNAS, PNAS Nexus, Nature-branded research journals) needs at least 100 citations or 50 a year.
+- **Journals.** An article in a journal outside the UTD 24, marketing journals, flagship journals (Nature, Science, PNAS, PNAS Nexus, Nature-branded research journals) and leading economics journals (AER, Econometrica, JPE, QJE, REStud, RAND) needs at least 100 citations or 50 a year.
 - **Tiers, for tracks A and C:**
   - **Tier 1:** UTD 24 journal articles pass regardless of affiliation.
   - **Tier 2:** other papers pass with at least one business-school author.

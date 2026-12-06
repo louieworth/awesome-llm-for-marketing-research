@@ -146,7 +146,7 @@ CONFERENCE_VENUE = re.compile(
 
 
 def journal_class(venue, cfg):
-    """scan/criteria.md "Journals": utd24, marketing, flagship, general_business or other; None if not a journal article."""
+    """scan/criteria.md "Journals": utd24, marketing, flagship, economics, general_business or other; None if not a journal article."""
     v = html.unescape(venue or "").strip()
     if not v or PREPRINT_VENUE.search(v) or CONFERENCE_VENUE.search(v):
         return None
@@ -160,13 +160,15 @@ def journal_class(venue, cfg):
     if low in {n.lower() for n in rule["flagship"]} or (
             low.startswith("nature ") and not any(low.startswith(x.lower()) for x in rule["nature_branded_excluded"])):
         return "flagship"
+    if low in {n.lower() for n in rule.get("economics", [])}:
+        return "economics"
     if low in {n.lower() for n in rule["general_business"]}:
         return "general_business"
     return "other"
 
 
 def apply_journal_rule(item, cfg):
-    """scan/criteria.md "Journals": a journal outside UTD 24, marketing and the flagship list needs citations.
+    """scan/criteria.md "Journals": a journal outside UTD 24, marketing, the flagship list and the economics list needs citations.
 
     Returns True when excluded. Conference papers, SSRN and arXiv preprints are not affected.
     """

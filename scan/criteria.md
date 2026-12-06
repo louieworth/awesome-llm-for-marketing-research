@@ -2,7 +2,7 @@
 
 This file sets the standard for papers the automatic scan proposes. It is **narrower** than `docs/curation-rules.md`, and both apply; placement and citation format follow `docs/curation-rules.md`. Changes here take effect on the next scan.
 
-In this file, LLM includes transformer models, such as customer-journey or consumption-sequence transformers trained on marketing data.
+In this file, LLM includes transformer models, such as customer-journey, consumption-sequence or market-basket transformers trained on marketing data, encoder models such as BERT, vision-language models such as CLIP, and pretrained text or image embeddings that are core inputs to a marketing model. Visual generative AI with a marketing setting (diffusion or text-to-image models, or image generators steered by text through CLIP) is in scope as well, as `docs/curation-rules.md` describes. Convolutional networks, VAEs or GANs used alone are not.
 
 ## Scope: the marketing gate, or the human-simulation bar
 
@@ -15,6 +15,9 @@ A **marketing setting** must be part of the paper's research question, its data 
 - consumers or customers choosing, buying, rating or reacting to products, brands or services;
 - preferences, choice, conjoint, willingness to pay, pricing or demand;
 - advertising, promotions, marketing content or persuasion aimed at customers;
+- engagement with marketing or media content, such as headline clicks and headline A/B tests, video views, thumbnails or influencer videos;
+- product, logo or packaging design, including design contests;
+- sales force hiring and personal selling;
 - market research: consumer surveys, concept or product tests, customer interviews, perceptual maps, segmentation;
 - recommendation, personalization, search or customer data in a commercial setting.
 
@@ -39,7 +42,7 @@ Unpublished preprints and working papers below the citation bar and without a bu
 
 ## Length
 
-An arXiv preprint needs at least **20 pages** in its full PDF, references and appendices included (`min_pages` in `scripts/scan_config.json`). `scripts/page_count.py` counts the pages after screening, and arXiv papers below the minimum are excluded automatically. Published journal articles and SSRN working papers are exempt. Papers on the industry-experiment route (tier 3 below) need at least **8 pages** (`min_pages.industry_experiment`), because company teams usually post conference-length papers.
+An arXiv preprint needs at least **20 pages** in its full PDF, references and appendices included (`min_pages` in `scripts/scan_config.json`). `scripts/page_count.py` counts the pages after screening, and arXiv papers below the minimum are excluded automatically. Published journal articles, SSRN working papers and working papers hosted on an author's or school's site are exempt. Papers on the industry-experiment route (tier 3 below) need at least **8 pages** (`min_pages.industry_experiment`), because company teams usually post conference-length papers.
 
 ## Journals
 
@@ -47,7 +50,8 @@ Review capacity is limited, so a published journal article must also clear a ven
 
 - a UTD 24 journal (`journal_sets.utd24` in `scripts/scan_config.json`);
 - a marketing journal: marketing, consumer research, advertising, retailing or services, such as IJRM, JAMS, JCP, Journal of Retailing, JRCS, Journal of Advertising, JAR, JIM, Psychology & Marketing, JSR, QME, Marketing Letters or EJM;
-- a flagship multidisciplinary journal: Nature, Science, PNAS, PNAS Nexus, or a Nature-branded research journal such as Nature Human Behaviour, Nature Computational Science or Nature Machine Intelligence. npj, Communications and Scientific Reports journals do not count.
+- a flagship multidisciplinary journal: Nature, Science, PNAS, PNAS Nexus, or a Nature-branded research journal such as Nature Human Behaviour, Nature Computational Science or Nature Machine Intelligence. npj, Communications and Scientific Reports journals do not count;
+- a leading economics journal: American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, Review of Economic Studies or RAND Journal of Economics (`journal_rule.economics`).
 
 An article in any other journal needs at least 100 citations or 50 a year (`influence` in `scan_config.json`); otherwise it is excluded, even with a business-school author. General business journals such as the Journal of Business Research are marked uncertain and decided case by case. The maintainer may keep a clearly important exception. `scripts/build_proposals.py` applies this rule after citation verification (`journal_rule` in `scan_config.json`). Conference papers, SSRN working papers and arXiv preprints are not affected.
 
@@ -68,7 +72,7 @@ Forms include digital twins, synthetic respondents, silicon samples and personas
 
 Meets the `docs/curation-rules.md` requirements for category 2 or category 3, with a marketing task in the data or the evaluation:
 
-- category 2, content generation and content analysis: LLMs that create or personalize marketing content, or that analyze marketing or consumer-generated content to produce insight (customer needs, emotions or sentiment, review attributes, topics, engagement drivers);
+- category 2, content generation and content analysis: LLMs that create or personalize marketing content, or that analyze marketing or consumer-generated content to produce insight (customer needs, emotions or sentiment, review attributes, topics, engagement drivers, and hypotheses generated from text such as headlines);
 - category 3, model and algorithm augmentation: the LLM enhances an existing marketing model or algorithm (choice, demand, conjoint or pricing models, recommenders, ad targeting, bidding or keyword algorithms, bandits, inference with LLM outputs), or is a measurement instrument whose output feeds such a model.
 
 For LLM labeling or measurement, the purpose decides: a general measurement tool feeding downstream models is category 3; insight as the end goal is category 2. A paper that fits neither category is excluded.
@@ -137,4 +141,4 @@ Expect a handful of proposals a week at most. A week with none is normal.
 
 - Papers that treat an LLM only as the product or market being studied, such as pricing theory for LLM platforms or audits of brand exposure in LLM answers. These neither simulate consumers with an LLM nor use one as part of a marketing method.
 - General agent, tool-use, RL or recommender-system engineering papers without commercial data or a marketing outcome.
-- Papers that only carry a "generative AI" label without substantive LLM use, mention AI in passing, or study pre-LLM rule-based chatbots or classic machine learning.
+- Papers that only carry a "generative AI" label without substantive LLM use, mention AI in passing, or study pre-LLM rule-based chatbots or classic machine learning, including convolutional networks, VAEs or GANs used without a transformer or text-conditioned component.

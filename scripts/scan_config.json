@@ -17,9 +17,16 @@
     "language model",
     "language models",
     "generative agent",
-    "generative agents"
+    "generative agents",
+    "BERT",
+    "text-to-image",
+    "diffusion model",
+    "diffusion models",
+    "natural language generation",
+    "AI-generated",
+    "sparse autoencoders"
   ],
-  "llm_regex": "\\b(large language models?|LLMs?|GPT-?\\d\\w*|ChatGPT|Claude|Gemini|Llama|language[- ]model agents?|generative AI|GenAI|foundation models?|transformers?|language models?|generative agents?)\\b",
+  "llm_regex": "\\b(large language models?|LLMs?|GPT-?\\d\\w*|ChatGPT|Claude|Gemini|Llama|language[- ]model agents?|generative AI|GenAI|foundation models?|transformers?|language models?|generative agents?|BERT|RoBERTa|SBERT|vision[- ]language models?|LLaVA|text-to-image|diffusion models?|Stable Diffusion|DALL-?E|Midjourney|generative (artificial intelligence|models?)|AI[- ](generated|enabled|intermediation)|AI[- ](human[- ])?hybrids?|natural language generation|(automatic|automated) (content|text) generation|text generation|embeddings|sparse autoencoders?|attention[- ]based)\\b",
   "domain_terms": [
     "marketing",
     "consumer",
@@ -81,7 +88,26 @@
     "human participants",
     "synthetic participants",
     "human respondents",
-    "human decisions"
+    "human decisions",
+    "A/B tests",
+    "headline",
+    "headlines",
+    "click-through",
+    "influencer",
+    "influencers",
+    "thumbnails",
+    "coupons",
+    "customer journey",
+    "customer journeys",
+    "bundles",
+    "experience goods",
+    "aggregate demand",
+    "logo design",
+    "design contests",
+    "crowdsourced design",
+    "salesforce",
+    "sales force",
+    "salespeople"
   ],
   "strong_terms": [
     "marketing",
@@ -222,14 +248,25 @@
       "LLM digital twins",
       "large language model human participants",
       "LLM persona simulation",
-      "LLM personalization recommendation"
+      "LLM personalization recommendation",
+      "generative AI advertising",
+      "AI-generated ads consumers",
+      "text-to-image marketing",
+      "generative AI design",
+      "transformer customer journey",
+      "transformer marketing",
+      "foundation model retail",
+      "BERT marketing",
+      "embeddings demand estimation",
+      "language model hypothesis generation",
+      "AI hybrid sales"
     ],
     "focus": {
       "human_sim_strong": "\\b(digital twins?|synthetic (respondents?|participants?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|homo silicus|human[- ]surrogates?|surrogates? for (humans?|human participants|human respondents)|human (participants|subjects|respondents)|survey (responses?|respondents?)|public opinion|opinion polls?|replicat\\w* (of )?(human|psycholog\\w*|social science|experiments?))\\b",
       "human_sim":"\\b(simulat\\w*|surrogat\\w*|digital twins?|synthetic (respondents?|participants?|consumers?|samples?|subjects?|panels?)|silicon (samples?|subjects?|participants?)|personas?|homo silicus|human (subjects?|participants?|respondents?)|survey (responses?|respondents?)|respondents?|replicat\\w*)\\b",
       "consumer": "\\b(consumers?|customers?|shoppers?|marketing|purchas\\w*|brands?|willingness[- ]to[- ]pay|conjoint|products?|market research|advertis\\w*|pricing|preferences?|e-commerce|choices?)\\b",
       "public_data": "\\b(OpinionQA|Twin-2K-500|World Values Survey|General Social Survey|American National Election|ANES|American Trends Panel|Pew Research|European Social Survey|Many Labs)\\b",
-      "marketing_core": "\\b(marketing|advertis\\w*|conjoint|willingness[- ]to[- ]pay|market research|brands?|consumer behaviou?r|consumers?|A/B tests?|bandits?)\\b"
+      "marketing_core": "\\b(marketing|advertis\\w*|conjoint|willingness[- ]to[- ]pay|market research|brands?|consumer behaviou?r|consumers?|A/B tests?|bandits?|customers?|marketers?|retail\\w*|purchases?|coupons?|headlines?|click-?through|clicks|influencers?|thumbnails?|bundles?|experience goods|demand estimation|aggregate demand|customer journeys?|salesforce|sales ?force|salespeople|logos?|design contests?|crowdsourc\\w*)\\b"
     }
   },
   "journal_sets": {
@@ -265,7 +302,8 @@
     "marketing_pattern": "\\b(marketing|consumers?|advertising|retailing|retail|brand|customer|services? research|services marketing|service management)\\b",
     "flagship": ["Nature", "Science", "Proceedings of the National Academy of Sciences", "PNAS", "PNAS Nexus"],
     "nature_branded_excluded": ["npj", "Communications", "Nature Communications", "Scientific Reports"],
-    "general_business": ["Journal of Business Research"]
+    "general_business": ["Journal of Business Research"],
+    "economics": ["American Economic Review", "Econometrica", "Journal of Political Economy", "Quarterly Journal of Economics", "Review of Economic Studies", "RAND Journal of Economics"]
   },
   "min_pages": {
     "comment": "Length rule (scan/criteria.md): arXiv preprints need this many pages, references and appendices included. Papers on the industry-experiment route need industry_experiment pages instead.",

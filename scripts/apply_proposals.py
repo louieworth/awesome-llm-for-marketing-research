@@ -186,18 +186,21 @@ def main():
 
         meta, dataset = item["meta"], item.get("dataset")
         anchors = [item["anchor"]]
+        dataset_anchor = item.get("dataset_anchor") or item["anchor"].replace("paper-", "dataset-", 1)
+        # A paper is listed once. A dataset it releases goes on that entry, not in a second entry.
+        extra = bool(ds and ds in DATASET_SECTIONS and ds != sec)
         if sec in DATASET_SECTIONS:
-            anchors.append(item.get("dataset_anchor") or item["anchor"].replace("paper-", "dataset-", 1))
+            anchors.append(dataset_anchor)
             if not dataset:
                 warnings.append(f"{item['cid']}: placed in dataset section {sec} without data description/link")
-        insert_entry(lines, sec, anchors, format_entry(meta, dataset=dataset if sec in DATASET_SECTIONS else None))
-        per_cat[sec[0]] += 1
-        if ds and ds in DATASET_SECTIONS and ds != sec:
+        elif extra:
             if dataset:
-                insert_entry(lines, ds, [item.get("dataset_anchor") or item["anchor"].replace("paper-", "dataset-", 1)],
-                             format_entry(meta, link_title_to=f"#{item['anchor']}", dataset=dataset))
+                anchors.append(dataset_anchor)
             else:
                 warnings.append(f"{item['cid']}: +{ds} requested but no dataset description/link; add it by hand")
+        with_data = sec in DATASET_SECTIONS or extra
+        insert_entry(lines, sec, anchors, format_entry(meta, dataset=dataset if with_data else None))
+        per_cat[sec[0]] += 1
         item.update(status="approved", final_section=sec, final_dataset_section=ds)
         added.append({"cid": item["cid"], "section": sec, "title": meta["title"], "anchor": item["anchor"]})
 

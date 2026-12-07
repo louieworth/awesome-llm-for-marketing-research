@@ -40,7 +40,7 @@ The prompt gives you candidate IDs and an output path such as `scan/work/classif
   - 3.3 — datasets.
 - **2 or 3 for LLM labeling and measurement: decide by the paper's purpose.** If the labels or measures feed a downstream marketing model or research pipeline as a general measurement tool, use 3. If the consumer or content insight itself is the end goal (needs, emotions, topics, attributes, engagement drivers), use 2. A paper that fits neither, such as a conceptual piece or a benchmark of LLMs' general marketing knowledge, should be flagged with low confidence rather than placed in 3 by default.
 - Classify by contribution, not venue.
-- **Datasets.** If the paper releases a dataset or benchmark that others can use, set `dataset_section` to 1.4, 2.3 or 3.3, following its research use, and keep `section` as its thematic subsection. Use 1.4, 2.3 or 3.3 as the main `section` only when the dataset itself is the paper's contribution.
+- **Datasets.** If the paper releases a dataset or benchmark that others can use, set `dataset_section` to 1.4, 2.3 or 3.3, following its research use, and keep `section` as its thematic subsection. The paper is still listed once, in `section`, and that entry carries the data link. Use 1.4, 2.3 or 3.3 as `section` only when the dataset itself is the paper's contribution.
 
 ## Output
 

@@ -137,8 +137,9 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 ### 1.2 Validity and Limitations
 
 <a id="paper-whose-opinions-do-language-models-reflect"></a>
+<a id="dataset-opinionqa"></a>
 
-- Santurkar, Shibani, Esin Durmus, Faisal Ladhak, et al. "Whose Opinions Do Language Models Reflect?" ICML 2023, PMLR 202: 29971–30004 (2023-07). [[link]](https://proceedings.mlr.press/v202/santurkar23a.html)
+- Santurkar, Shibani, Esin Durmus, Faisal Ladhak, et al. "Whose Opinions Do Language Models Reflect?" ICML 2023, PMLR 202: 29971–30004 (2023-07). [[link]](https://proceedings.mlr.press/v202/santurkar23a.html). OpinionQA: 1,498 Pew survey questions with human and model responses. [[data]](https://worksheets.codalab.org/worksheets/0x6fb693719477478aac73fc07db333f69)
 
 <a id="paper-frontiers-can-large-language-models-capture-human-preferences"></a>
 
@@ -292,10 +293,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Miklian, Jason, Kristian Hoelscher, and John E. Katsos. "Stochastic Parrots or Singing in Harmony? Testing Five Leading LLMs for their Ability to Replicate a Human Survey with Synthetic Data." arXiv:2603.00059 (2026-02). [[link]](https://arxiv.org/abs/2603.00059)
 
-<a id="paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench"></a>
-
-- Wang, Tianyu, Jiajun Li, and Jianghao Lin. "Can LLMs Think Like Consumers? Benchmarking Crowd-Level Reaction Reconstruction with ConsumerSimBench." arXiv:2605.17079 (2026-05). [[link]](https://arxiv.org/abs/2605.17079)
-
 <a id="paper-multilingual-large-language-models-and-cultural-diversity-evidence-from-civic-and-moral-judgments"></a>
 
 - Vicario, Eugenio, Ennio Bilancini, and Leonardo Boncinelli. "Multilingual Large Language Models and Cultural Diversity: Evidence from Civic and Moral Judgments." SSRN 6633921 (2026-05). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6633921)
@@ -305,8 +302,9 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 - Jia, Mumin, Yilin Chen, Divya Sharma, et al. "When Can Digital Personas Reliably Approximate Human Survey Findings?" arXiv:2605.10659 (2026-05). [[link]](https://arxiv.org/abs/2605.10659)
 
 <a id="paper-post-training-makes-large-language-models-less-human-like"></a>
+<a id="dataset-post-training-makes-large-language-models-less-human-like"></a>
 
-- Binz, Marcel, Elif Akata, Abdullah Almaatouq, et al. "Post-training makes large language models less human-like." arXiv:2605.07632 (2026-05). [[link]](https://arxiv.org/abs/2605.07632)
+- Binz, Marcel, Elif Akata, Abdullah Almaatouq, et al. "Post-training makes large language models less human-like." arXiv:2605.07632 (2026-05). [[link]](https://arxiv.org/abs/2605.07632). Psych-201: human behavioral data from hundreds of psychology experiments (208,021 participants, 25.9 million responses); test split gated. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-201)
 
 <a id="paper-consumer-preference-transmission-in-agentic-markets"></a>
 
@@ -407,8 +405,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 - He, Zihao, Minh Duc Chu, Rebecca Dorn, et al. "Community-Cross-Instruct: Unsupervised Instruction Generation for Aligning Large Language Models to Online Communities." EMNLP 2024: 17001–17019 (2024-11). [[link]](https://doi.org/10.18653/v1/2024.emnlp-main.945)
 
 <a id="paper-a-foundation-model-to-predict-and-capture-human-cognition"></a>
+<a id="dataset-psych-101-training"></a>
+<a id="dataset-psych-101-test"></a>
 
-- Binz, Marcel, Elif Akata, Matthias Bethge, et al. "A foundation model to predict and capture human cognition." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4)
+- Binz, Marcel, Elif Akata, Matthias Bethge, et al. "A foundation model to predict and capture human cognition." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4). Psych-101: 160 experiments, 60,092 participants, 10.7M choices. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-101/tree/main)
 
 <a id="paper-you-are-what-you-bought-generating-customer-personas-for-e-commerce-applications"></a>
 
@@ -583,15 +583,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Peterson, Joshua C., David D. Bourgin, Mayank Agrawal, et al. "Using large-scale experiments and machine learning to discover theories of human decision-making." Science 372(6547): 1209-1214 (2021-06). [[link]](https://doi.org/10.1126/science.abe2629). Choices13k: human choice frequencies for 13,006 risky-choice problems. [[data]](https://github.com/jcpeterson/choices13k)
 
-<a id="dataset-opinionqa"></a>
-
-- Santurkar, Shibani, Esin Durmus, Faisal Ladhak, et al. "[Whose Opinions Do Language Models Reflect?](#paper-whose-opinions-do-language-models-reflect)" ICML 2023, PMLR 202: 29971–30004 (2023-07). [[link]](https://proceedings.mlr.press/v202/santurkar23a.html). OpinionQA: 1,498 Pew survey questions with human and model responses. [[data]](https://worksheets.codalab.org/worksheets/0x6fb693719477478aac73fc07db333f69)
-
-<a id="dataset-psych-101-training"></a>
-<a id="dataset-psych-101-test"></a>
-
-- Binz, Marcel, Elif Akata, Matthias Bethge, et al. "[A foundation model to predict and capture human cognition](#paper-a-foundation-model-to-predict-and-capture-human-cognition)." Nature 644: 1002–1009 (2025-07). [[link]](https://doi.org/10.1038/s41586-025-09215-4). Psych-101: 160 experiments, 60,092 participants, 10.7M choices. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-101/tree/main)
-
 <a id="paper-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation"></a>
 <a id="dataset-how-far-are-llms-from-being-our-digital-twins-a-benchmark-for-persona-based-behavior-chain-simulation"></a>
 
@@ -626,13 +617,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Savadikar, Chinmay, Mingyu Zhao, Yuanzheng Zhu, et al. "ShopGym: An Integrated Framework for Realistic Simulation and Scalable Benchmarking of E-Commerce Web Agents." NeurIPS 2026, Evaluations and Datasets Track (2026-12). [[link]](https://arxiv.org/abs/2605.16116). Sandbox e-commerce shops built from live storefronts and 224 shopping-agent tasks across six shops (three synthetic, three from real data), with the generation code. [[data]](https://github.com/agentic-foundation-modeling-research/shop-gym)
 
+<a id="paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench"></a>
 <a id="dataset-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench"></a>
 
-- Wang, Tianyu, Jiajun Li, and Jianghao Lin. "[Can LLMs Think Like Consumers? Benchmarking Crowd-Level Reaction Reconstruction with ConsumerSimBench](#paper-can-llms-think-like-consumers-benchmarking-crowd-level-reaction-reconstruction-with-consumersimbench)." arXiv:2605.17079 (2026-05). [[link]](https://arxiv.org/abs/2605.17079). ConsumerSimBench: 1,553 Chinese social-media topics with 23,122 rule-audited consumer-reaction criteria. [[data]](https://huggingface.co/datasets/wty500/ConsumerSimBench)
-
-<a id="dataset-post-training-makes-large-language-models-less-human-like"></a>
-
-- Binz, Marcel, Elif Akata, Abdullah Almaatouq, et al. "[Post-training makes large language models less human-like](#paper-post-training-makes-large-language-models-less-human-like)." arXiv:2605.07632 (2026-05). [[link]](https://arxiv.org/abs/2605.07632). Psych-201: human behavioral data from hundreds of psychology experiments (208,021 participants, 25.9 million responses); test split gated. [[data]](https://huggingface.co/datasets/marcelbinz/Psych-201)
+- Wang, Tianyu, Jiajun Li, and Jianghao Lin. "Can LLMs Think Like Consumers? Benchmarking Crowd-Level Reaction Reconstruction with ConsumerSimBench." arXiv:2605.17079 (2026-05). [[link]](https://arxiv.org/abs/2605.17079). ConsumerSimBench: 1,553 Chinese social-media topics with 23,122 rule-audited consumer-reaction criteria. [[data]](https://huggingface.co/datasets/wty500/ConsumerSimBench)
 
 <a id="paper-matraix-simulating-the-world-with-8-3-billion-persona-agents"></a>
 <a id="dataset-matraix-persona-1m"></a>
@@ -847,10 +835,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Wang, Tong, K. Sudhir, and Hengguang Zhou. "From What Works to Why It Works: Knowledge-Guided Fine-Tuning for Content Generation." SSRN 5437276 (2025-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5437276)
 
-<a id="paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce"></a>
-
-- Bagga, Puneet S., Vivek F. Farias, Tamar Korkotashvili, et al. "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce." arXiv:2511.20867 (2025-11). [[link]](https://arxiv.org/abs/2511.20867)
-
 <a id="paper-from-reviews-to-actionable-insights-an-llm-based-approach-for-attribute-and-feature-extraction"></a>
 
 - Boughanmi, Khaled, Kamel Jedidi, and Nour Jedidi. "From Reviews to Actionable Insights: An LLM-Based Approach for Attribute and Feature Extraction." SSRN 5599772 (2025-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5599772)
@@ -891,10 +875,6 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Mita, Masato, Soichiro Murakami, Akihiko Kato, et al. "Striking Gold in Advertising: Standardization and Exploration of Ad Text Generation." ACL 2024 (Volume 1: Long Papers): 955–972 (2024-08). [[link]](https://doi.org/10.18653/v1/2024.acl-long.54). CAMERA: Japanese search-ad text generation benchmark from real ads, with landing-page descriptions, screenshots/OCR layout and queries as inputs and reference ad titles (12,395 train, 3,098 dev, 872 test inputs); human-written (real) ads. [[data]](https://github.com/CyberAgentAILab/camera)
 
-<a id="dataset-upworthy"></a>
-
-- Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng. "[LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments](#paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments)." Marketing Science 44(5): 995–1016 (2025-03). [[link]](https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990). Upworthy headline A/B tests with impressions and clicks. [[data]](https://osf.io/jd64p/)
-
 <a id="paper-pvp-an-image-dataset-for-personalized-visual-persuasion-with-persuasion-strategies-viewer-characteristics-and-persuasiveness-ratings"></a>
 <a id="dataset-pvp"></a>
 
@@ -910,9 +890,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Diemert, Eustache, Artem Betlei, Christophe Renaudin, et al. "A Large Scale Benchmark for Individual Treatment Effect Prediction and Uplift Modeling." arXiv:2111.10106 (2021-11). [[link]](https://arxiv.org/abs/2111.10106). Criteo Uplift: 14M ad-trial records with treatment, exposure, visits, and conversions. [[data]](https://huggingface.co/datasets/criteo/criteo-uplift/tree/main)
 
+<a id="paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce"></a>
 <a id="dataset-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce"></a>
 
-- Bagga, Puneet S., Vivek F. Farias, Tamar Korkotashvili, et al. "[E-GEO: A Testbed for Generative Engine Optimization in E-Commerce](#paper-e-geo-a-testbed-for-generative-engine-optimization-in-e-commerce)." arXiv:2511.20867 (2025-11). [[link]](https://arxiv.org/abs/2511.20867). 13,746 consumer product queries, each paired with 10 retrieved Amazon listings. [[data]](https://huggingface.co/datasets/psbagga17/E-GEO)
+- Bagga, Puneet S., Vivek F. Farias, Tamar Korkotashvili, et al. "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce." arXiv:2511.20867 (2025-11). [[link]](https://arxiv.org/abs/2511.20867). 13,746 consumer product queries, each paired with 10 retrieved Amazon listings. [[data]](https://huggingface.co/datasets/psbagga17/E-GEO)
 
 ---
 
@@ -957,8 +938,9 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 - Alamdari, Parand A., Yanshuai Cao, and Kevin H. Wilson. "Jump Starting Bandits with LLM-Generated Prior Knowledge." EMNLP 2024: 19821–19833 (2024-11). [[link]](https://aclanthology.org/2024.emnlp-main.1107/)
 
 <a id="paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments"></a>
+<a id="dataset-upworthy"></a>
 
-- Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng. "LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments." Marketing Science 44(5): 995–1016 (2025-03). [[link]](https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990)
+- Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng. "LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments." Marketing Science 44(5): 995–1016 (2025-03). [[link]](https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990). Upworthy headline A/B tests with impressions and clicks. [[data]](https://osf.io/jd64p/)
 
 <a id="paper-ai-for-customer-journeys-a-transformer-approach"></a>
 

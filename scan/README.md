@@ -88,7 +88,7 @@ Point both at this repository and at the environment from step 1. They can also 
 
 1. A PR titled "Paper scan YYYY-MM-DD: N proposed" arrives. For each candidate it shows the proposed README entry, the reason for inclusion, the classification, the inclusion route (track, tier, citations, affiliations) and the verification notes. Large scans show a compact checklist and link to the full details in `scan/proposals/<date>.md`.
 2. **Tick** the papers to include. Ticking a checkbox on a phone is enough.
-3. To move a paper, edit the PR description and change `· 1.2` to another section number. `· +1.4` also lists the paper in the dataset subsection; delete it to keep only the main entry.
+3. To move a paper, edit the PR description and change `· 1.2` to another section number. `· +1.4` adds the paper's data description and data link to its entry; delete it to leave them out. A paper is listed in one subsection only.
 4. Add the **`apply`** label. paper-apply writes the ticked entries into the README, pushes them to the PR, and leaves a summary comment in English.
 5. Check the diff under **Files changed** and **merge**.
 

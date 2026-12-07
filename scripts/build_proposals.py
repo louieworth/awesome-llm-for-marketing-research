@@ -310,8 +310,8 @@ def build(candidates_doc):
 
 
 def render_entry(item):
-    in_dataset = item.get("section") in ("1.4", "2.3", "3.3")
-    return format_entry(item["meta"], dataset=item.get("dataset") if in_dataset else None)
+    with_data = item.get("section") in ("1.4", "2.3", "3.3") or bool(item.get("dataset_section"))
+    return format_entry(item["meta"], dataset=item.get("dataset") if with_data else None)
 
 
 def section_label(sec):
@@ -361,7 +361,7 @@ def render_body(doc, over_cap):
         f"**Proposed {len(inc)} · uncertain {len(unc)} · excluded {len(exc)}**",
         "",
         "**How to review**: tick the papers to include. To move a paper, edit its section number such as `1.2` "
-        "(`+1.4` also lists it in the dataset subsection; delete that to skip it). When done, add the `apply` label to "
+        "(`+1.4` adds its data link to the entry; delete that to leave it out). When done, add the `apply` label to "
         "this PR. Apply writes the ticked entries into the README and pushes them to this PR; check the diff under "
         "Files changed, then merge. Unticked papers are recorded as rejected and will not be proposed again. Merge the "
         "PR even if nothing is included, so the review stays on record; do not just close it.",

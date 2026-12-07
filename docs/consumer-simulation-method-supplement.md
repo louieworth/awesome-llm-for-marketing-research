@@ -1,14 +1,8 @@
 # Consumer Simulation Method Supplement
 
-Papers retained outside the main [1.3 Methods and Improvements](../README.md#13-methods-and-improvements) list. These eight references are preserved as supporting work; they are not counted among the 70 papers in the main Consumer Simulation section.
+Papers retained outside the main [1.3 Methods and Improvements](../README.md#13-methods-and-improvements) list. These six references are preserved as supporting work; they are not counted in the main Consumer Simulation section.
 
 ## Supporting Papers
-
-<a id="paper-ai-human-hybrids-for-marketing-research-leveraging-large-language-models-llms-as-collaborators"></a>
-
-- Arora, Neeraj, Ishita Chakraborty, and Yohei Nishimura. "AI–Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators." Journal of Marketing 89(2): 43–70 (2024-08). [[link]](https://doi.org/10.1177/00222429241276529)
-
-Marketing research workflow. A human-AI collaboration framework and empirical application, outside the strict method list.
 
 <a id="paper-variance-reduction-in-output-from-generative-ai"></a>
 
@@ -39,12 +33,6 @@ Psychological simulation guidance. A general guide to psychological personas, va
 - Krsteski, Stefan, et al. "Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification." ACL 2026, Long Papers: 10887–10906 (2026-07). [[link]](https://aclanthology.org/2026.acl-long.498/)
 
 General survey simulation and rectification. A general panel-survey study, retained as supporting methodology outside the main method list.
-
-<a id="paper-using-llms-for-market-research"></a>
-
-- Brand, James, Ayelet Israeli, and Donald Ngwe. "Using LLMs for market research." Quantitative Marketing and Economics 24(1): Article 14 (2026-12). [[link]](https://doi.org/10.1007/s11129-026-09317-x)
-
-Market-research capabilities and applications. A foundational market-research study retained as supporting work.
 
 ## Pending Manuscript Verification
 

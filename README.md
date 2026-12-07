@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-135-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-137-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-62-D98757?style=for-the-badge)
 ![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-37-9865C6?style=for-the-badge)
 
@@ -50,13 +50,13 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Goli, Ali, and Amandeep Singh. "[Frontiers: Can Large Language Models Capture Human Preferences?](#paper-frontiers-can-large-language-models-capture-human-preferences)" Marketing Science 43(4): 709–722 (2024-04). [[link]](https://doi.org/10.1287/mksc.2023.0306)
 
-- Arora, Neeraj, Ishita Chakraborty, and Yohei Nishimura. "[AI–Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators](docs/consumer-simulation-method-supplement.md#paper-ai-human-hybrids-for-marketing-research-leveraging-large-language-models-llms-as-collaborators)." Journal of Marketing 89(2): 43–70 (2024-08). [[link]](https://doi.org/10.1177/00222429241276529)
+- Arora, Neeraj, Ishita Chakraborty, and Yohei Nishimura. "[AI–Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators](#paper-ai-human-hybrids-for-marketing-research-leveraging-large-language-models-llms-as-collaborators)." Journal of Marketing 89(2): 43–70 (2024-08). [[link]](https://doi.org/10.1177/00222429241276529)
 
 - Ye, Zikun, Hema Yoganarasimhan, and Yufeng Zheng. "[LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments](#paper-lola-llm-assisted-online-learning-algorithm-for-content-experiments)." Marketing Science 44(5): 995–1016 (2025-03). [[link]](https://pubsonline.informs.org/doi/10.1287/mksc.2024.0990)
 
 - Toubia, Olivier, George Z. Gui, Tianyi Peng, et al. "[Database Report: Twin-2K-500: A Data Set for Building Digital Twins of over 2,000 People Based on Their Answers to over 500 Questions](#paper-database-report-twin-2k-500-a-data-set-for-building-digital-twins-of-over-2-000-people-based-on-their-answers-to-over-500-questions)." Marketing Science 44(6): 1446–1455 (2025-08). [[link]](https://doi.org/10.1287/mksc.2025.0262)
 
-- Brand, James, Ayelet Israeli, and Donald Ngwe. "[Using LLMs for market research](docs/consumer-simulation-method-supplement.md#paper-using-llms-for-market-research)." Quantitative Marketing and Economics 24(1): Article 14 (2026-12). [[link]](https://doi.org/10.1007/s11129-026-09317-x)
+- Brand, James, Ayelet Israeli, and Donald Ngwe. "[Using LLMs for market research](#paper-using-llms-for-market-research)." Quantitative Marketing and Economics 24(1): Article 14 (2026-12). [[link]](https://doi.org/10.1007/s11129-026-09317-x)
 
 ---
 
@@ -82,6 +82,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Li, Peiyao, Noah Castelo, Zsolt Katona, et al. "Frontiers: Determining the Validity of Large Language Models for Automated Perceptual Analysis." Marketing Science 43(2): 254–266 (2024-01). [[link]](https://doi.org/10.1287/mksc.2023.0454)
 
+<a id="paper-ai-human-hybrids-for-marketing-research-leveraging-large-language-models-llms-as-collaborators"></a>
+
+- Arora, Neeraj, Ishita Chakraborty, and Yohei Nishimura. "AI–Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators." Journal of Marketing 89(2): 43–70 (2024-08). [[link]](https://doi.org/10.1177/00222429241276529)
+
 <a id="paper-the-case-for-synthetic-data"></a>
 
 - Sambandam, Rajan, and Oded Netzer. "The Case for Synthetic Data." Quirk's Marketing Research Review (2025-11). [[link]](https://business.columbia.edu/faculty/research/case-synthetic-data)
@@ -97,6 +101,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-anamnesis-an-open-source-platform-for-large-scale-backstory-conditioned-survey-simulation"></a>
 
 - Yu, Song-Ze, Joseph Suh, Serina Chang, et al. "Anamnesis: An Open-Source Platform for Large-Scale Backstory-Conditioned Survey Simulation." Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations: 456–465 (2026-10). [[link]](https://doi.org/10.18653/2026.emnlp-demos.44)
+
+<a id="paper-using-llms-for-market-research"></a>
+
+- Brand, James, Ayelet Israeli, and Donald Ngwe. "Using LLMs for market research." Quantitative Marketing and Economics 24(1): Article 14 (2026-12). [[link]](https://doi.org/10.1007/s11129-026-09317-x)
 
 <a id="paper-large-language-models-as-simulated-economic-agents-what-can-we-learn-from-homo-silicus"></a>
 

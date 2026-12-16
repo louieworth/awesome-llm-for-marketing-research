@@ -1,10 +1,12 @@
 """Shared helpers for the paper-scan pipeline. Standard library only."""
 
 import difflib
+import email.utils
 import http.client
 import json
 import re
 import subprocess
+import sys
 import time
 import unicodedata
 import urllib.error
@@ -218,6 +220,21 @@ def format_entry(meta, link_title_to=None, dataset=None):
 
 # ---------- HTTP ----------
 
+def rate_limit_wait(err, attempt):
+    """Seconds to wait after an HTTP 429. Shared cloud addresses can stay throttled for minutes,
+    so honor Retry-After when the server sends it, else back off 30, 60, 120, 240, then 300 s."""
+    after = (err.headers or {}).get("Retry-After", "")
+    if after.strip().isdigit():
+        return min(int(after), 600)
+    if after:
+        try:
+            delta = email.utils.parsedate_to_datetime(after).timestamp() - time.time()
+            return int(min(max(delta, 1), 600))
+        except (TypeError, ValueError):
+            pass
+    return min(30 * 2 ** attempt, 300)
+
+
 def http_get(url, params=None, headers=None, retries=3, timeout=60):
     if params:
         url = f"{url}?{urllib.parse.urlencode(params, quote_via=urllib.parse.quote)}"
@@ -227,7 +244,12 @@ def http_get(url, params=None, headers=None, retries=3, timeout=60):
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read()
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
+            if e.code == 429 and attempt < retries - 1:
+                wait = rate_limit_wait(e, attempt)
+                print(f"HTTP 429 from {urllib.parse.urlsplit(url).netloc}; retrying in {wait}s", file=sys.stderr)
+                time.sleep(wait)
+                continue
+            if e.code in (500, 502, 503, 504) and attempt < retries - 1:
                 time.sleep(5 * (attempt + 1))
                 continue
             raise

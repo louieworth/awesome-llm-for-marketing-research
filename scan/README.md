@@ -9,6 +9,9 @@ Weekly routine: /scan-papers
      │                   another version of the same SSRN work
      │                   keyword filter; dedup against the README, docs and every earlier scan
      │                   (scan/proposals on main and on all origin/scan/* branches)
+     │
+  reference_sweep.py ─── reference lists of the papers added to the README since the last scan: OpenAlex,
+     │                   else the paper's PDF through pdftotext; same dedup, no keyword filter, own cap
      ▼
   paper-screener ×N    in parallel: include / uncertain / exclude, track A, B or C, with a reason
   paper-classifier     subsection 1.1–3.3, plus +1.4 / +2.3 / +3.3 for datasets
@@ -46,6 +49,31 @@ The rules live in [`scan/criteria.md`](criteria.md). They are narrower than [`do
 - **Business school, broadly.** Business schools count, and so do economics, statistics (including biostatistics) and operations research, industrial engineering and management science departments. Computer science, standalone data science, psychology and most other departments do not.
 
 The citation-verifier finds affiliations: from the first page of the arXiv HTML version, from publisher pages, and for SSRN from university and faculty pages found by web search. When an affiliation stays unknown, a track A or C paper is marked uncertain instead of excluded.
+
+## Reference sweep
+
+The keyword filter misses in-scope papers whose records carry none of its terms: working papers hosted on an author's site (no arXiv or SSRN record), papers whose abstract names no marketing term because the marketing setting is only in the evaluation data, and older preprints whose abstract names no model term. Papers already in the collection cite such work, so each weekly scan also sweeps their reference lists (`scripts/reference_sweep.py`, step 1b of `/scan-papers`):
+
+1. **Sources.** The papers added to README.md since the last scan date, found by comparing README.md with the last main-line commit before that date.
+2. **References.** OpenAlex `referenced_works` for each source. When OpenAlex lists none, the script downloads the paper's PDF (arXiv, or an open copy that OpenAlex lists, or the README link when it ends in `.pdf`), extracts the reference list with `pdftotext`, and matches each reference by its DOI, arXiv or SSRN ID, then through Crossref, then by an OpenAlex title search. A reference that matches no record becomes a candidate built from its own text, with the text in `reference` for the screener. SSRN PDFs are never downloaded, because SSRN sits behind a Cloudflare check; the report names those sources so that a downloaded PDF can be swept by hand.
+3. **Filtering.** References already in the README, the review docs or `scan/removed.md` are listed as known and dropped, and so are references screened in an earlier scan, references already waiting as deferred candidates, and references from before `reference_sweep.min_year` (2018). The rest skip the keyword filter and go to the same screener, classifier and verifier as keyword candidates, marked `found_via: "reference_sweep"` with the citing papers in `cited_by`.
+4. **Cap.** The sweep has its own screening cap (`reference_sweep.max_screen`, 60), ranked by model and marketing terms, a marketing venue and the number of citing papers. Over-cap references are deferred to the next scan like keyword candidates, and they never take the slots of keyword candidates.
+
+The per-paper report, with the references found in the collection, goes to `scan/work/reference_sweep.md`. The sweep can also run by hand on any paper, given as a DOI, an arXiv or SSRN ID, a PDF path or a URL. Without `--append` it replaces `scan/work/candidates.json` (`--out` writes elsewhere), applies no cap unless `--max-screen` is given, and its candidates then go through steps 2–5 of `/scan-papers`:
+
+```bash
+python3 scripts/reference_sweep.py https://example.edu/working-paper.pdf
+```
+
+```bash
+python3 scripts/reference_sweep.py 10.1287/mksc.2024.1176 arXiv:2012.12311 ssrn:4865798 ~/Downloads/paper.pdf
+```
+
+```bash
+python3 scripts/reference_sweep.py --since 2026-11-01
+```
+
+OpenAlex shares a small free daily budget among all requests from one IP address, and a title search costs ten times a lookup by ID. The script therefore matches references through Crossref first and caps OpenAlex title searches (`reference_sweep.max_openalex_searches`). Setting `OPENALEX_API_KEY` gives the script its own budget. `pdftotext` comes with poppler (`apt-get install poppler-utils` or `brew install poppler`); without it the script uses `pypdf` if installed, and otherwise sweeps only papers that OpenAlex has references for.
 
 ## One-time setup
 
@@ -136,3 +164,4 @@ python3 scripts/apply_proposals.py --check
 - `backfill`: settings for full-window runs, including the SSRN relevance queries and the topical focus gate applied before screening.
 - `lookback_days`: the scan window. The next run starts two days before the previous scan date, up to `max_lookback_days`.
 - `min_pages`, `journal_rule`, `influence` and `cs_venues`: the length, journal, citation and CS-venue rules described above.
+- `reference_sweep`: the reference sweep's oldest year (`min_year`), its screening cap (`max_screen`), its cap on OpenAlex title searches (`max_openalex_searches`) and the title pattern used only to rank its candidates (`rank_title_regex`).

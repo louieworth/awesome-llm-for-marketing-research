@@ -11,6 +11,8 @@ You verify citations for papers proposed for this collection. The maintainer wil
 
 The prompt gives you candidate IDs and an output path such as `scan/work/verify-01.json`. The candidate records are in `scan/work/candidates.json`. Read `docs/curation-rules.md` steps 2–3, the date rules under the entry format, and "Adding a benchmark or dataset".
 
+Candidates with `found_via: "reference_sweep"` come from the reference list of a paper in the collection. When their `source` is `reference`, no database record matched: the title, authors and year were parsed from the reference text in `reference`, and `url` may be only a Google Scholar search. Find the paper's own page (the author's or school's site, SSRN, arXiv or the publisher) and cite that version. Such a working paper may also be a renamed version of a paper already in the README; when it is, say so in `issues`.
+
 ## For each candidate
 
 1. Run `python3 scripts/lookup.py --cid <CID>`. It returns:

@@ -386,7 +386,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "rejected",
    "section": "2.2",
    "dataset_section": null,
    "classification": "The LLM's role is to generate personalized retention offers from churn-model attributions, so it is personalized generation (2.2) rather than LLM augmentation of the churn model (3.2); low confidence because the contribution is mostly classic ML and it may fail the LLM-substance test.",
@@ -833,7 +833,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "3.2",
    "dataset_section": null,
    "classification": "Transformer and graph encoders of user logs sit inside a policy-learning method for personalized pricing menus validated on a 165k-player experiment, so it is a method that augments a pricing model (3.2); LLM substance is borderline.",
@@ -878,7 +878,9 @@
    "business_school": null,
    "industry": false,
    "tier": 2,
-   "anchor": "paper-funnel-aware-policy-learning-for-online-experiments"
+   "anchor": "paper-funnel-aware-policy-learning-for-online-experiments",
+   "final_section": "3.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C028",
@@ -1811,7 +1813,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Tests how well 13 LLM twin setups replace Twin-2K-500 respondents and applies existing prediction-powered inference for bias correction, so the central contribution is validity rather than a new estimator (1.3, as in 'Valid Inference with Imperfect Synthetic Data').",
@@ -1847,7 +1849,9 @@
    "business_school": null,
    "industry": false,
    "tier": 2,
-   "anchor": "paper-can-ai-twins-replace-survey-respondents-bias-correction-and-the-limited-value-of-llm-synthetic-respondents-in-business-research"
+   "anchor": "paper-can-ai-twins-replace-survey-respondents-bias-correction-and-the-limited-value-of-llm-synthetic-respondents-in-business-research",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C063",
@@ -2074,7 +2078,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Replaces the 2,058 Twin-2K-500 pricing respondents with LLM agents and compares demand curves, finding higher buy rates and demand-law violations, which is a behavioral validity study like 'How price sensitive is AI?' (1.2) with no new method (1.3).",
@@ -2130,7 +2134,9 @@
    "industry": false,
    "pages": 26,
    "tier": 2,
-   "anchor": "paper-agentic-demand-curves-when-large-language-models-become-consumers"
+   "anchor": "paper-agentic-demand-curves-when-large-language-models-become-consumers",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C070",
@@ -2154,7 +2160,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "rejected",
    "section": "1.1",
    "dataset_section": null,
    "classification": "Review with a claim ledger and worked examples of AI-assisted market research workflows (survey files, open-end coding, launch briefs), with no new method or validated model, so placed beside 'Using LLMs for market research' in 1.1 rather than 3 or 2; fits no category cleanly.",
@@ -2698,7 +2704,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "1.1",
    "dataset_section": null,
    "classification": "Design and evaluation framework for generative-agent digital twins of Indian consumers with no results reported, so a use-case proposal in 1.1 rather than a validated method in 1.3 (similar to Park et al. generative agents).",
@@ -2729,7 +2735,9 @@
    "business_school": null,
    "industry": null,
    "tier": 2,
-   "anchor": "paper-generative-agent-simulations-of-indian-consumers-interview-grounded-twins-multilingual-fidelity-and-decision-level-evaluation"
+   "anchor": "paper-generative-agent-simulations-of-indian-consumers-interview-grounded-twins-multilingual-fidelity-and-decision-level-evaluation",
+   "final_section": "1.1",
+   "final_dataset_section": null
   },
   {
    "cid": "C080",

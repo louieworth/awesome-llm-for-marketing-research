@@ -318,5 +318,11 @@
   "influence": {
     "min_citations": 100,
     "min_citations_per_year": 50
+  },
+  "reference_sweep": {
+    "min_year": 2018,
+    "max_screen": 60,
+    "max_openalex_searches": 20,
+    "rank_title_regex": "\\b(generat\\w*|deep[- ]learning|neural|machine[- ]learning|AI|artificial intelligence|transformers?|attention|embeddings?|LLMs?|GPT\\w*|multimodal|image|visual|video|text)\\b"
   }
 }

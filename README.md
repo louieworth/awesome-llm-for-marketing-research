@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-139-4C70C8?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-142-4C70C8?style=for-the-badge)
 ![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-63-D98757?style=for-the-badge)
-![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-38-9865C6?style=for-the-badge)
+![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-39-9865C6?style=for-the-badge)
 
 </div>
 
@@ -141,6 +141,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-customer-digital-twins-in-the-field-cross-sell-micro-personalization-at-scale"></a>
 
 - Casero, Emilio, Guillermo Larrucea, Eduardo Tola Losa, et al. "Customer Digital Twins in the Field: Cross-Sell Micro-Personalization at Scale." Columbia Business School research record (2026-09). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7410898)
+
+<a id="paper-generative-agent-simulations-of-indian-consumers-interview-grounded-twins-multilingual-fidelity-and-decision-level-evaluation"></a>
+
+- Bora, Parshya. "Generative Agent Simulations of Indian Consumers: Interview-grounded Twins, Multilingual Fidelity and Decision-level Evaluation." SSRN 7781058 (2026-12). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781058)
 
 ### 1.2 Validity and Limitations
 
@@ -405,6 +409,14 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-marketingsynth-grounding-and-calibrating-synthetic-audiences-for-marketing-research"></a>
 
 - Ye, Jinyi, Sunav Choudhary, Ishita Dasgupta, et al. "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research." arXiv:2612.05544 (2026-12). [[link]](https://arxiv.org/abs/2612.05544)
+
+<a id="paper-can-ai-twins-replace-survey-respondents-bias-correction-and-the-limited-value-of-llm-synthetic-respondents-in-business-research"></a>
+
+- Muppa, Vamsi Krishna. "Can AI Twins Replace Survey Respondents? Bias correction and the limited value of LLM synthetic respondents in business research." SSRN 7787103 (2026-12). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7787103)
+
+<a id="paper-agentic-demand-curves-when-large-language-models-become-consumers"></a>
+
+- Reusens, Manon, Sofie Goethals, Nathalie Dens, et al. "Agentic Demand Curves: When Large Language Models Become Consumers." arXiv:2612.11150 (2026-12). [[link]](https://arxiv.org/abs/2612.11150)
 
 <a id="paper-measuring-the-digital-twin-separating-individuation-from-population-regularity-in-llm-survey-twins"></a>
 
@@ -1065,6 +1077,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-mars-technical-report"></a>
 
 - Liu, Tong, Chaoqun Hou, Longxiang Xiong, et al. "MARS Technical Report." arXiv:2611.24006 (2026-11). [[link]](https://arxiv.org/abs/2611.24006)
+
+<a id="paper-funnel-aware-policy-learning-for-online-experiments"></a>
+
+- Xu, Haozhe, and Kan Xu. "Funnel-Aware Policy Learning for Online Experiments." SSRN 7773519 (2026-12). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7773519)
 
 ### 3.3 Benchmarks and Datasets
 

@@ -184,7 +184,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "2.1",
    "dataset_section": null,
    "classification": "No abstract; a Journal of Advertising conceptual piece on GenAI and advertising theory, placed in 2.1 (advertising evidence and boundary conditions) as the nearest fit, not 2.2 since it presents no method.",
@@ -225,7 +225,9 @@
    "business_school": true,
    "industry": false,
    "tier": 2,
-   "anchor": "paper-generative-ai-and-advertising-building-new-theoretical-frontiers"
+   "anchor": "paper-generative-ai-and-advertising-building-new-theoretical-frontiers",
+   "final_section": "2.1",
+   "final_dataset_section": null
   },
   {
    "cid": "C008",
@@ -931,7 +933,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Compares prompt variants on individual and distributional fit against GSS data, which is a validity comparison and not a new method, so 1.2 rather than 1.3.",
@@ -973,7 +975,9 @@
    "industry": false,
    "pages": 73,
    "tier": "B-business-school",
-   "anchor": "paper-prompt-changes-that-raise-individual-level-agreement-in-language-model-survey-simulations-can-worsen-distributional-fit"
+   "anchor": "paper-prompt-changes-that-raise-individual-level-agreement-in-language-model-survey-simulations-can-worsen-distributional-fit",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C021",
@@ -996,7 +1000,7 @@
    "notable_reason": "",
    "delivery_system": true,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "rejected",
    "section": "3.2",
    "dataset_section": null,
    "classification": "Proposes the Antidote defense for agentic LLM recommenders (and builds ARSBench), so 3.2 rather than 3.1; a benchmark release is not verified, so dataset_section is left null.",
@@ -1227,7 +1231,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "1.2",
    "dataset_section": null,
    "classification": "MarketingSynth tests how much and what kind of human data grounds and calibrates synthetic audiences, which compares data depth and so does not qualify for 1.3; closest to 'Do Richer Personas Improve LLM Survey Simulation?' in 1.2.",
@@ -1286,7 +1290,9 @@
    "industry": true,
    "pages": 21,
    "tier": 2,
-   "anchor": "paper-marketingsynth-grounding-and-calibrating-synthetic-audiences-for-marketing-research"
+   "anchor": "paper-marketingsynth-grounding-and-calibrating-synthetic-audiences-for-marketing-research",
+   "final_section": "1.2",
+   "final_dataset_section": null
   },
   {
    "cid": "C027",
@@ -2138,7 +2144,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "rejected",
    "section": "1.1",
    "dataset_section": null,
    "classification": "LLM purchasing agents in a payment-service choice experiment with WTP estimation is a demonstration with no human comparison, so 1.1 rather than 1.2, but whether agents stand in for consumers is unclear.",
@@ -2192,7 +2198,7 @@
    "notable_reason": "",
    "delivery_system": true,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "approved",
    "section": "3.1",
    "dataset_section": null,
    "classification": "Evaluates a zero-shot LLM on review text against collaborative filtering and finds the representations complementary, an evaluation of an augmented recommender rather than a new method (3.2).",
@@ -2251,7 +2257,9 @@
    "business_school": true,
    "industry": false,
    "tier": 2,
-   "anchor": "paper-a-description-is-worth-a-million-clicks"
+   "anchor": "paper-a-description-is-worth-a-million-clicks",
+   "final_section": "3.1",
+   "final_dataset_section": null
   },
   {
    "cid": "C052",
@@ -3100,7 +3108,7 @@
    "notable_reason": "",
    "delivery_system": false,
    "experiment_validation": false,
-   "status": "proposed",
+   "status": "rejected",
    "section": "1.2",
    "dataset_section": null,
    "classification": "Human-grounded behavioral comparison showing LLMs under-register source reliability relative to Turkish human participants, with no new method, so 1.2 rather than 1.3; data released only as supporting material.",

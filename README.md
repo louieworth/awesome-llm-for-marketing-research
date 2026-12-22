@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Synthetic consumers and data networks" width="800">
 
-![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-135-4C70C8?style=for-the-badge)
-![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-62-D98757?style=for-the-badge)
-![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-37-9865C6?style=for-the-badge)
+![Consumer Simulation](https://img.shields.io/badge/Consumer_Simulation-137-4C70C8?style=for-the-badge)
+![Content Generation and Personalization](https://img.shields.io/badge/Content_Generation_and_Personalization-63-D98757?style=for-the-badge)
+![Model and Algorithm Augmentation](https://img.shields.io/badge/Model_%26_Algorithm_Augmentation-38-9865C6?style=for-the-badge)
 
 </div>
 
@@ -390,6 +390,14 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Thelen, Claudius. "Do AI Shopping Advisors Respond to Price Presentation as People Do? A Preregistered Audit with a Human Benchmark." SSRN 7701758 (2026-11). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7701758)
 
+<a id="paper-prompt-changes-that-raise-individual-level-agreement-in-language-model-survey-simulations-can-worsen-distributional-fit"></a>
+
+- Huang, Yi-Wei, and Hsuan-Wei Lee. "Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit." arXiv:2611.38418 (2026-11). [[link]](https://arxiv.org/abs/2611.38418)
+
+<a id="paper-marketingsynth-grounding-and-calibrating-synthetic-audiences-for-marketing-research"></a>
+
+- Ye, Jinyi, Sunav Choudhary, Ishita Dasgupta, et al. "MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research." arXiv:2612.05544 (2026-12). [[link]](https://arxiv.org/abs/2612.05544)
+
 <a id="paper-measuring-the-digital-twin-separating-individuation-from-population-regularity-in-llm-survey-twins"></a>
 
 - Miller, Moses. "Measuring the Digital Twin: Separating Individuation from Population Regularity in LLM Survey Twins." Working paper, Reichman University (2026), no public copy yet; link goes to its citation in Netzer and Sambandam, arXiv 2609.13995 [[link]](https://arxiv.org/pdf/2609.13995#page=31)
@@ -692,6 +700,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 
 - Fang, Lu, Zhe Yuan, Kaifu Zhang, et al. "Generative Artificial Intelligence and Sales Productivity: Field Experiments in Online Retail." Management Science (2026-11). [[link]](https://doi.org/10.1287/mnsc.2026.00623)
 
+<a id="paper-generative-ai-and-advertising-building-new-theoretical-frontiers"></a>
+
+- Campbell, Colin, and Jisu Huh. "Generative AI and Advertising—Building New Theoretical Frontiers." Journal of Advertising 55(5): 605–610 (2026-12). [[link]](https://doi.org/10.1080/00913367.2026.2741008)
+
 <a id="paper-unboxing-engagement-in-youtube-influencer-videos-an-attention-based-approach"></a>
 
 - Rajaram, Prashant, and Puneet Manchanda. "Unboxing Engagement in YouTube Influencer Videos: An Attention-Based Approach." arXiv:2012.12311 (2020-12). [[link]](https://arxiv.org/abs/2012.12311)
@@ -918,6 +930,10 @@ Suggestions and corrections are welcome; see [Contributing](#contributing).
 <a id="paper-jump-start-or-false-start-a-theoretical-and-empirical-evaluation-of-llm-initialized-bandits"></a>
 
 - Bayley, Adam, Xiaodan Zhu, Raquel Aoki, et al. "Jump Start or False Start? A Theoretical and Empirical Evaluation of LLM-initialized Bandits." arXiv:2604.02527 (2026-04). [[link]](https://arxiv.org/abs/2604.02527)
+
+<a id="paper-a-description-is-worth-a-million-clicks"></a>
+
+- Cruz, André F., Andreas Bjerre-Nielsen, Jon Kleinberg, et al. "A Description is Worth a Million Clicks." SSRN 7733660 (2026-12). [[link]](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7733660)
 
 ### 3.2 Methods and Improvements
 
